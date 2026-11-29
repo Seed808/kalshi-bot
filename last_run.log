@@ -1,15 +1,6 @@
-Settled 0 paper trade(s); labeled 40 training snapshot(s).
   no ESPN score yet: North Carolina St. vs LSU (KXNCAAWBGAME, 2026-11-28T21:30:00+00:00)
 Scores: 0 of 1 found on ESPN
-Trained on 4144 samples | model logloss 0.5413 vs consensus 0.5386 -> inactive (using consensus)
-Scan: 10000 open markets, 66 pass volume/time filters, 7 flagged
-  KXJLEAGUESPREAD-26NOV29MACVER-MAC4: spread 0.10 | vol24 2264
-  KXESOCCERGAME-26NOV290259ELLINICO-NICO: spread 0.46 | vol24 2112
-  KXESOCCERGAME-26NOV290259ELLINICO-TIE: spread 0.34 | vol24 1190
-  KXEBASKETBALLGAME-26NOV290248KYLEMELO-MELO: spread 0.39 | vol24 810
-  KXITFMATCH-26NOV29MATLAW-MAT: spread 0.10 | vol24 606
-  KXITFMATCH-26NOV29MATLAW-LAW: spread 0.15 | vol24 527
-  KXNBAPTS-26NOV29BOSSAS-SASSCASTLE5-15: spread 0.15 | vol24 511
+Scan: 10000 open markets, 45 pass volume/time filters, 0 flagged
 [KXCFLGAME] no open markets
 [KXWNBAGAME] no open markets
 [KXMLBGAME] no open markets
@@ -20,16 +11,16 @@ Scan: 10000 open markets, 66 pass volume/time filters, 7 flagged
 [KXATPMATCH] no open markets
 [KXWTAMATCH] no open markets
 [KXNCAAWVMATCH] no open markets
-[KXSERIEAGAME] 72 mkts | 16 odds events | matched 6 | kalshi-only 0 | unmatched 9 | ambiguous 0 | odds: fresh, 1 credit(s), 67 left
-[KXEPLGAME] 105 mkts | 16 odds events | matched 6 | kalshi-only 0 | unmatched 19 | ambiguous 0 | odds: fresh, 1 credit(s), 66 left
-[KXLALIGAGAME] 81 mkts | 17 odds events | matched 4 | kalshi-only 1 | unmatched 11 | ambiguous 0 | odds: fresh, 1 credit(s), 65 left
+[KXSERIEAGAME] 72 mkts | 16 odds events | matched 6 | kalshi-only 0 | unmatched 9 | ambiguous 0 | odds: cached 128m
+[KXEPLGAME] 105 mkts | 16 odds events | matched 6 | kalshi-only 0 | unmatched 19 | ambiguous 0 | odds: cached 128m
+[KXLALIGAGAME] 81 mkts | 17 odds events | matched 4 | kalshi-only 1 | unmatched 11 | ambiguous 0 | odds: cached 128m
 [KXLIGUE1GAME] 60 mkts | 12 odds events | matched 2 | kalshi-only 1 | unmatched 11 | ambiguous 0 | odds: daily odds allowance reached (15/15.0)
 [KXBUNDESLIGAGAME] 63 mkts | 12 odds events | matched 3 | kalshi-only 0 | unmatched 10 | ambiguous 0 | odds: daily odds allowance reached (15/15.0)
-[KXNCAAWBGAME] 308 mkts | 0 odds events | matched 0 | kalshi-only 45 | unmatched 109 | ambiguous 0 | odds: basketball_wncaab isn't in season at the sportsbooks
+[KXNCAAWBGAME] 310 mkts | 0 odds events | matched 0 | kalshi-only 46 | unmatched 109 | ambiguous 0 | odds: basketball_wncaab isn't in season at the sportsbooks
 [KXNCAAMBGAME] 350 mkts | 55 odds events | matched 38 | kalshi-only 5 | unmatched 132 | ambiguous 0 | odds: daily odds allowance reached (15/15.0)
 [KXNFLGAME] 50 mkts | 22 odds events | matched 9 | kalshi-only 1 | unmatched 3 | ambiguous 0 | odds: daily odds allowance reached (15/15.0)
 [KXNHLGAME] 96 mkts | 14 odds events | matched 2 | kalshi-only 1 | unmatched 45 | ambiguous 0 | odds: daily odds allowance reached (15/15.0)
-[KXNCAAHGAME] 10 mkts | 0 odds events | matched 0 | kalshi-only 3 | unmatched 2 | ambiguous 0 | odds: no sportsbook feed for this sport
+[KXNCAAHGAME] 10 mkts | 0 odds events | matched 0 | kalshi-only 5 | unmatched 0 | ambiguous 0 | odds: no sportsbook feed for this sport
 [KXNBAGAME] 74 mkts | 13 odds events | matched 5 | kalshi-only 5 | unmatched 27 | ambiguous 0 | odds: daily odds allowance reached (15/15.0)
 [KXLIGAMXGAME] 6 mkts | 4 odds events | matched 0 | kalshi-only 2 | unmatched 0 | ambiguous 0 | odds: daily odds allowance reached (15/15.0)
 [KXMLSGAME] 9 mkts | 0 odds events | matched 0 | kalshi-only 0 | unmatched 3 | ambiguous 0 | odds: no games ending within 36h, no odds bought
@@ -37,56 +28,72 @@ Scan: 10000 open markets, 66 pass volume/time filters, 7 flagged
 [KXUFCFIGHT] 48 mkts | 0 odds events | matched 0 | kalshi-only 0 | unmatched 24 | ambiguous 0 | odds: no games ending within 36h, no odds bought
 [KXUCLGAME] 54 mkts | 0 odds events | matched 0 | kalshi-only 0 | unmatched 18 | ambiguous 0 | odds: no games ending within 36h, no odds bought
 Clock check: OK, within 1s of Kalshi's server clock
-  not opened Monmouth vs FDU: daily pick limit (15) reached
-  not opened Radford vs Norfolk St.: daily pick limit (15) reached
-  not opened Quinnipiac Bobcats @ Yale Bulldogs: daily pick limit (15) reached
-  not opened North Dakota St Bison @ Boise State Broncos: daily pick limit (15) reached
-  not opened Deportivo De La Coruna vs Barcelona: daily pick limit (15) reached
-  not opened Monza @ AS Roma: daily pick limit (15) reached
-  not opened Hampton Pirates @ American Eagles: daily pick limit (15) reached
-  not opened North Dakota Fighting Hawks @ Green Bay Phoenix: daily pick limit (15) reached
-  not opened Louisiana vs Jackson St.: daily pick limit (15) reached
-  not opened Sacramento St. vs Arizona: daily pick limit (15) reached
-  not opened North Dakota vs Northern Illinois: daily pick limit (15) reached
-  not opened NJIT Highlanders @ Sacred Heart Pioneers: daily pick limit (15) reached
-  not opened Valparaiso vs Loyola Chicago: daily pick limit (15) reached
-  not opened Grambling St Tigers @ Southern Miss Golden Eagles: daily pick limit (15) reached
-  not opened Sacramento vs Minnesota: daily pick limit (15) reached
-  not opened Washington Commanders @ Arizona Cardinals: daily pick limit (15) reached
-  not opened Howard Bison @ Charleston Cougars: daily pick limit (15) reached
-  not opened Atlanta Falcons @ Minnesota Vikings: daily pick limit (15) reached
-  not opened Marquette vs Belmont: daily pick limit (15) reached
-  not opened Robert Morris vs Ball St.: daily pick limit (15) reached
-  not opened William & Mary Tribe @ James Madison Dukes: daily pick limit (15) reached
-  not opened Memphis Tigers @ Dayton Flyers: daily pick limit (15) reached
-  not opened Toledo vs Milwaukee: daily pick limit (15) reached
-  not opened Vancouver Canucks @ Boston Bruins: daily pick limit (15) reached
-  not opened LIU vs Bentley: daily pick limit (15) reached
-  not opened Gonzaga vs Eastern Washington: daily pick limit (15) reached
-  not opened UC Davis vs New Mexico St.: daily pick limit (15) reached
-  not opened Las Vegas vs Cleveland: daily pick limit (15) reached
-  not opened Atlanta Hawks @ New York Knicks: daily pick limit (15) reached
-  not opened Minnesota Wild @ Chicago Blackhawks: daily pick limit (15) reached
-  not opened Le Moyne Dolphins @ Lafayette Leopards: daily pick limit (15) reached
-  not opened Quinnipiac vs Cal State Bakersfield: daily pick limit (15) reached
-  not opened Utah vs Phoenix: daily pick limit (15) reached
-  not opened South Florida Bulls @ Saint Louis Billikens: daily pick limit (15) reached
-  not opened Boston Celtics @ San Antonio Spurs: daily pick limit (15) reached
-  not opened Newcastle United @ Brighton and Hove Albion: daily pick limit (15) reached
-  not opened Youngstown St. vs Kent St.: daily pick limit (15) reached
-  not opened Northeastern vs Dartmouth: daily pick limit (15) reached
-  not opened Los Angeles Lakers @ Memphis Grizzlies: daily pick limit (15) reached
-  not opened New England Patriots @ Los Angeles Chargers: daily pick limit (15) reached
-  not opened Denver Nuggets @ Toronto Raptors: daily pick limit (15) reached
-  not opened Seattle vs Montana: daily pick limit (15) reached
-  not opened High Point vs Army: daily pick limit (15) reached
-  not opened St. Bonaventure vs Canisius: daily pick limit (15) reached
-  not opened Georgia Southern vs Furman: daily pick limit (15) reached
-  not opened Utah State Aggies @ New Mexico Lobos: daily pick limit (15) reached
-  not opened Reg Time: Leon vs Reg Time: Cruz Azul: daily pick limit (15) reached
-  not opened Colgate Raiders @ Merrimack Warriors: daily pick limit (15) reached
-  not opened West Georgia vs Samford: daily pick limit (15) reached
-  not opened Augsburg @ TSG Hoffenheim: daily pick limit (15) reached
-  not opened South Dakota St Jackrabbits @ Fresno St Bulldogs: daily pick limit (15) reached
-  not opened Liverpool @ Everton: daily pick limit (15) reached
-Sat 11/28 10:06 PM HST | pick mode | 139 games matched, 0 new pick(s), 12 open, 18 skipped
+  not opened North Dakota St Bison @ Boise State Broncos: open-pick limit (15) reached
+  not opened Deportivo De La Coruna vs Barcelona: open-pick limit (15) reached
+  not opened Monza @ AS Roma: open-pick limit (15) reached
+  not opened Hampton Pirates @ American Eagles: open-pick limit (15) reached
+  not opened North Dakota Fighting Hawks @ Green Bay Phoenix: open-pick limit (15) reached
+  not opened Louisiana vs Jackson St.: open-pick limit (15) reached
+  not opened Sacramento St. vs Arizona: open-pick limit (15) reached
+  not opened Quinnipiac vs Princeton: open-pick limit (15) reached
+  not opened NJIT Highlanders @ Sacred Heart Pioneers: open-pick limit (15) reached
+  not opened North Dakota vs Northern Illinois: open-pick limit (15) reached
+  not opened Grambling St Tigers @ Southern Miss Golden Eagles: open-pick limit (15) reached
+  not opened Toledo vs Milwaukee: open-pick limit (15) reached
+  not opened Sacramento vs Minnesota: open-pick limit (15) reached
+  not opened Washington Commanders @ Arizona Cardinals: open-pick limit (15) reached
+  not opened Howard Bison @ Charleston Cougars: open-pick limit (15) reached
+  not opened Robert Morris vs Ball St.: open-pick limit (15) reached
+  not opened Atlanta Falcons @ Minnesota Vikings: open-pick limit (15) reached
+  not opened Marquette vs Belmont: open-pick limit (15) reached
+  not opened William & Mary Tribe @ James Madison Dukes: open-pick limit (15) reached
+  not opened Memphis Tigers @ Dayton Flyers: open-pick limit (15) reached
+  not opened LIU vs Bentley: open-pick limit (15) reached
+  not opened Vancouver Canucks @ Boston Bruins: open-pick limit (15) reached
+  not opened Gonzaga vs Eastern Washington: open-pick limit (15) reached
+  not opened UC Davis vs New Mexico St.: open-pick limit (15) reached
+  not opened Las Vegas vs Cleveland: open-pick limit (15) reached
+  not opened Harvard vs Boston College: open-pick limit (15) reached
+  not opened Atlanta Hawks @ New York Knicks: open-pick limit (15) reached
+  not opened Minnesota Wild @ Chicago Blackhawks: open-pick limit (15) reached
+  not opened Le Moyne Dolphins @ Lafayette Leopards: open-pick limit (15) reached
+  not opened Quinnipiac vs Cal State Bakersfield: open-pick limit (15) reached
+  not opened Utah vs Phoenix: open-pick limit (15) reached
+  not opened South Florida Bulls @ Saint Louis Billikens: open-pick limit (15) reached
+  not opened Northeastern vs Dartmouth: open-pick limit (15) reached
+  not opened Boston Celtics @ San Antonio Spurs: open-pick limit (15) reached
+  not opened Newcastle United @ Brighton and Hove Albion: open-pick limit (15) reached
+  not opened Los Angeles Lakers @ Memphis Grizzlies: open-pick limit (15) reached
+  not opened Youngstown St. vs Kent St.: open-pick limit (15) reached
+  not opened New England Patriots @ Los Angeles Chargers: open-pick limit (15) reached
+  not opened Denver Nuggets @ Toronto Raptors: open-pick limit (15) reached
+  not opened St. Bonaventure vs Canisius: open-pick limit (15) reached
+  not opened High Point vs Army: open-pick limit (15) reached
+  not opened Seattle vs Montana: open-pick limit (15) reached
+  not opened Reg Time: Leon vs Reg Time: Cruz Azul: open-pick limit (15) reached
+  not opened Utah State Aggies @ New Mexico Lobos: open-pick limit (15) reached
+  not opened Colgate Raiders @ Merrimack Warriors: open-pick limit (15) reached
+  not opened Louisiana Tech vs Arkansas: open-pick limit (15) reached
+  not opened Augsburg @ TSG Hoffenheim: open-pick limit (15) reached
+  not opened South Dakota St Jackrabbits @ Fresno St Bulldogs: open-pick limit (15) reached
+  not opened Liverpool @ Everton: open-pick limit (15) reached
+  not opened West Georgia vs Samford: open-pick limit (15) reached
+NEW PICKS (3)
+
+Sun 11/29 08:00 AM HST (estimated from Kalshi)
+[NCAA Women's Basketball] Monmouth to beat FDU
+Favorite. Kalshi prices give Monmouth 83%.
+Paper: buy YES on "Monmouth" at 85¢, 11 contracts ($9.45). Pays $11.00 if Monmouth wins.
+
+Sun 11/29 09:00 AM HST (estimated from Kalshi)
+[NCAA Women's Basketball] Radford to beat Norfolk St.
+Favorite. Kalshi prices give Radford 83%.
+Paper: buy YES on "Radford" at 83¢, 11 contracts ($9.24). Pays $11.00 if Radford wins.
+
+Sun 11/29 09:00 AM HST
+[NCAA Men's Basketball] Quinnipiac Bobcats to beat Yale Bulldogs
+Underdog (upset coin). Sportsbooks give Quinnipiac Bobcats 21%.
+Paper: buy YES on "Quinnipiac" at 18¢, 52 contracts ($9.90). Pays $52.00 if Quinnipiac Bobcats wins.
+
+https://seed808.github.io/kalshi-bot/
+Sun 11/29 12:14 AM HST | pick mode | 142 games matched, 3 new pick(s), 15 open, 17 skipped
