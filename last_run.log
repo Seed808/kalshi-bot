@@ -1,6 +1,4 @@
-Settled 0 paper trade(s); labeled 2 training snapshot(s).
-Trained on 4290 samples | model logloss 0.5397 vs consensus 0.5383 -> inactive (using consensus)
-Scan: 10000 open markets, 108 pass volume/time filters, 0 flagged
+Scan: 10000 open markets, 121 pass volume/time filters, 0 flagged
 [KXCFLGAME] no open markets
 [KXWNBAGAME] no open markets
 [KXMLBGAME] no open markets
@@ -12,14 +10,14 @@ Scan: 10000 open markets, 108 pass volume/time filters, 0 flagged
 [KXATPMATCH] no open markets
 [KXWTAMATCH] no open markets
 [KXNCAAWVMATCH] no open markets
-[KXNCAAMBGAME] 308 mkts | 9 odds events | matched 7 | kalshi-only 6 | unmatched 141 | ambiguous 0 | odds: fresh, 1 credit(s), 57 left
-[KXSERIEAGAME] 66 mkts | 22 odds events | matched 2 | kalshi-only 0 | unmatched 2 | ambiguous 0 | odds: fresh, 1 credit(s), 56 left
-[KXNHLGAME] 104 mkts | 6 odds events | matched 6 | kalshi-only 0 | unmatched 46 | ambiguous 0 | odds: fresh, 1 credit(s), 55 left
-[KXLALIGAGAME] 72 mkts | 19 odds events | matched 1 | kalshi-only 0 | unmatched 6 | ambiguous 0 | odds: fresh, 1 credit(s), 54 left
+[KXNCAAMBGAME] 308 mkts | 9 odds events | matched 7 | kalshi-only 8 | unmatched 139 | ambiguous 0 | odds: cached 27m
+[KXSERIEAGAME] 66 mkts | 22 odds events | matched 2 | kalshi-only 0 | unmatched 2 | ambiguous 0 | odds: cached 27m
+[KXNHLGAME] 104 mkts | 6 odds events | matched 6 | kalshi-only 0 | unmatched 46 | ambiguous 0 | odds: cached 27m
+[KXLALIGAGAME] 72 mkts | 19 odds events | matched 1 | kalshi-only 0 | unmatched 6 | ambiguous 0 | odds: cached 27m
 [KXNCAAWBGAME] 312 mkts | 0 odds events | matched 0 | kalshi-only 16 | unmatched 140 | ambiguous 0 | odds: basketball_wncaab isn't in season at the sportsbooks
-[KXNBAGAME] 62 mkts | 11 odds events | matched 7 | kalshi-only 0 | unmatched 24 | ambiguous 0 | odds: fresh, 1 credit(s), 53 left
-[KXNFLGAME] 30 mkts | 15 odds events | matched 1 | kalshi-only 0 | unmatched 0 | ambiguous 0 | odds: fresh, 1 credit(s), 52 left
-[KXEPLGAME] 90 mkts | 20 odds events | matched 1 | kalshi-only 0 | unmatched 10 | ambiguous 0 | odds: fresh, 1 credit(s), 51 left
+[KXNBAGAME] 62 mkts | 11 odds events | matched 7 | kalshi-only 0 | unmatched 24 | ambiguous 0 | odds: cached 27m
+[KXNFLGAME] 30 mkts | 15 odds events | matched 1 | kalshi-only 0 | unmatched 0 | ambiguous 0 | odds: cached 27m
+[KXEPLGAME] 90 mkts | 20 odds events | matched 1 | kalshi-only 0 | unmatched 10 | ambiguous 0 | odds: cached 27m
 [KXNCAAHGAME] 2 mkts | 0 odds events | matched 0 | kalshi-only 0 | unmatched 1 | ambiguous 0 | odds: no sportsbook feed for this sport
 [KXMLSGAME] 9 mkts | 0 odds events | matched 0 | kalshi-only 0 | unmatched 3 | ambiguous 0 | odds: no games ending within 36h, no odds bought
 [KXBUNDESLIGAGAME] 54 mkts | 0 odds events | matched 0 | kalshi-only 0 | unmatched 18 | ambiguous 0 | odds: no games ending within 36h, no odds bought
@@ -28,37 +26,10 @@ Scan: 10000 open markets, 108 pass volume/time filters, 0 flagged
 [KXUFCFIGHT] 48 mkts | 0 odds events | matched 0 | kalshi-only 0 | unmatched 24 | ambiguous 0 | odds: no games ending within 36h, no odds bought
 [KXUCLGAME] 54 mkts | 0 odds events | matched 0 | kalshi-only 0 | unmatched 18 | ambiguous 0 | odds: no games ending within 36h, no odds bought
 Clock check: OK, within 0s of Kalshi's server clock
+  not opened Villanova vs Temple: open-pick limit (15) reached
   not opened West Georgia vs Southern Indiana: open-pick limit (15) reached
   not opened New Orleans Pelicans @ Sacramento Kings: open-pick limit (15) reached
   not opened San Francisco vs Grand Canyon: open-pick limit (15) reached
   not opened Philadelphia Flyers @ Toronto Maple Leafs: open-pick limit (15) reached
   not opened Ottawa Senators @ Nashville Predators: open-pick limit (15) reached
-NEW PICKS (5)
-
-Mon 11/30 02:09 PM HST
-[NHL] Carolina Hurricanes to beat New York Rangers
-Favorite. Sportsbooks give Carolina Hurricanes 65%.
-Paper: buy YES on "Carolina" at 66¢, 14 contracts ($9.46). Pays $14.00 if Carolina Hurricanes wins.
-
-Mon 11/30 03:10 PM HST
-[NBA] Boston Celtics to beat Dallas Mavericks
-Favorite. Sportsbooks give Boston Celtics 57%.
-Paper: buy YES on "Boston" at 58¢, 16 contracts ($9.55). Pays $16.00 if Boston Celtics wins.
-
-Tue 12/01 07:00 AM HST (estimated from Kalshi)
-[NCAA Women's Basketball] Murray St. to beat UAB
-Favorite. Kalshi prices give Murray St. 89%.
-Paper: buy YES on "Murray St." at 90¢, 11 contracts ($9.97). Pays $11.00 if Murray St. wins.
-
-Tue 12/01 12:00 PM HST (estimated from Kalshi)
-[NCAA Men's Basketball] Georgia to beat Boston College
-Favorite. Kalshi prices give Georgia 78%.
-Paper: buy YES on "Georgia" at 80¢, 12 contracts ($9.73). Pays $12.00 if Georgia wins.
-
-Tue 12/01 01:00 PM HST (estimated from Kalshi)
-[NCAA Men's Basketball] VMI to beat UNC Greensboro
-Favorite. Kalshi prices give VMI 59%.
-Paper: buy NO on "UNC Greensboro" (same as backing VMI) at 60¢, 16 contracts ($9.87). Pays $16.00 if VMI wins.
-
-https://seed808.github.io/kalshi-bot/
-Mon 11/30 01:28 AM HST | pick mode | 47 games matched, 5 new pick(s), 15 open, 7 skipped
+Mon 11/30 01:55 AM HST | pick mode | 49 games matched, 0 new pick(s), 15 open, 8 skipped
