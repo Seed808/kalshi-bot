@@ -1,13 +1,12 @@
-Settled 1 paper trade(s); labeled 2 training snapshot(s).
-Scores: 1 of 1 found on ESPN
-RESULTS
-Won: Murray St. (UAB vs Murray St.) +$1.03
-https://seed808.github.io/kalshi-bot/
-Trained on 4340 samples | model logloss 0.5419 vs consensus 0.5388 -> inactive (using consensus)
-Scan: 10000 open markets, 179 pass volume/time filters, 3 flagged
-  KXSVKCUPTOTAL-26DEC01POHSLO-7: spread 0.27 | vol24 2178
-  KXNCAAMBWINMARGIN-26DEC01CLMBSJU-SJU16TO25: spread 0.18 | vol24 800
-  KXNCAAMBWINMARGIN-26DEC01CLMBSJU-SJU11TO15: spread 0.16 | vol24 800
+Scan: 10000 open markets, 147 pass volume/time filters, 8 flagged
+  KXEPLSOA-26DEC01COVIPS-IPSJENCIS10: spread 0.73 | vol24 3433
+  KXCOPADELREYTOTAL-26DEC01EURRVC-7: spread 0.22 | vol24 3174
+  KXSVKCUPTOTAL-26DEC01POHSLO-7: spread 0.18 | vol24 2202
+  KXDFBPOKALTEAMTOTAL-26DEC01BMUBSC-BMU7: spread 0.10 | vol24 1075
+  KXNCAAMBWINMARGIN-26DEC01CLMBSJU-SJU16TO25: spread 0.16 | vol24 800
+  KXNCAAMBWINMARGIN-26DEC01CLMBSJU-SJU11TO15: spread 0.15 | vol24 800
+  KXEPLSOA-26DEC01COVIPS-COVJRUDON5: spread 0.68 | vol24 720
+  KXCS2GAME-26DEC011545DISRUS-DIS: spread 0.18 | vol24 537
 [KXCFLGAME] no open markets
 [KXWNBAGAME] no open markets
 [KXMLBGAME] no open markets
@@ -17,16 +16,16 @@ Scan: 10000 open markets, 179 pass volume/time filters, 3 flagged
 [KXBOXINGFIGHT] no open markets
 [KXATPMATCH] no open markets
 [KXWTAMATCH] no open markets
-[KXNCAAWVMATCH] no open markets
-[KXEPLGAME] 90 mkts | 20 odds events | matched 9 | kalshi-only 0 | unmatched 10 | ambiguous 0 | odds: fresh, 1 credit(s), 489 left
-[KXNCAAMBGAME] 388 mkts | 44 odds events | matched 42 | kalshi-only 63 | unmatched 89 | ambiguous 0 | odds: fresh, 1 credit(s), 488 left
-[KXNCAAWBGAME] 348 mkts | 0 odds events | matched 0 | kalshi-only 61 | unmatched 113 | ambiguous 0 | odds: no usable games last time, not re-bought yet
-[KXNBAGAME] 74 mkts | 12 odds events | matched 8 | kalshi-only 11 | unmatched 14 | ambiguous 0 | odds: fresh, 1 credit(s), 487 left
-[KXNHLGAME] 100 mkts | 12 odds events | matched 12 | kalshi-only 0 | unmatched 38 | ambiguous 0 | odds: fresh, 1 credit(s), 486 left
+[KXEPLGAME] 90 mkts | 20 odds events | matched 8 | kalshi-only 0 | unmatched 10 | ambiguous 0 | odds: cached 149m
+[KXNCAAMBGAME] 454 mkts | 44 odds events | matched 42 | kalshi-only 63 | unmatched 122 | ambiguous 0 | odds: cached 149m
+[KXNCAAWBGAME] 394 mkts | 0 odds events | matched 0 | kalshi-only 59 | unmatched 138 | ambiguous 0 | odds: no usable games last time, not re-bought yet
+[KXNBAGAME] 74 mkts | 12 odds events | matched 8 | kalshi-only 11 | unmatched 14 | ambiguous 0 | odds: cached 149m
+[KXNHLGAME] 100 mkts | 12 odds events | matched 12 | kalshi-only 0 | unmatched 38 | ambiguous 0 | odds: cached 149m
 [KXNCAAHGAME] 2 mkts | 0 odds events | matched 0 | kalshi-only 1 | unmatched 0 | ambiguous 0 | odds: no sportsbook feed for this sport
-[KXLALIGAGAME] 69 mkts | 22 odds events | matched 2 | kalshi-only 0 | unmatched 3 | ambiguous 0 | odds: fresh, 1 credit(s), 485 left
+[KXLALIGAGAME] 69 mkts | 22 odds events | matched 2 | kalshi-only 0 | unmatched 3 | ambiguous 0 | odds: cached 149m
 [KXMLSGAME] 12 mkts | 3 odds events | matched 0 | kalshi-only 3 | unmatched 1 | ambiguous 0 | odds: daily odds allowance reached (15/14.5)
 [KXLIGAMXGAME] 6 mkts | 2 odds events | matched 0 | kalshi-only 1 | unmatched 1 | ambiguous 0 | odds: daily odds allowance reached (15/14.5)
+[KXNCAAWVMATCH] 8 mkts | 0 odds events | matched 0 | kalshi-only 0 | unmatched 4 | ambiguous 0 | odds: no sportsbook feed for this sport
 [KXNFLGAME] 58 mkts | 0 odds events | matched 0 | kalshi-only 0 | unmatched 29 | ambiguous 0 | odds: no games ending within 36h, no odds bought
 [KXBUNDESLIGAGAME] 54 mkts | 0 odds events | matched 0 | kalshi-only 0 | unmatched 18 | ambiguous 0 | odds: no games ending within 36h, no odds bought
 [KXSERIEAGAME] 60 mkts | 0 odds events | matched 0 | kalshi-only 0 | unmatched 20 | ambiguous 0 | odds: no games ending within 36h, no odds bought
@@ -34,123 +33,102 @@ Scan: 10000 open markets, 179 pass volume/time filters, 3 flagged
 [KXNCAAFGAME] 40 mkts | 0 odds events | matched 0 | kalshi-only 0 | unmatched 20 | ambiguous 0 | odds: no games ending within 36h, no odds bought
 [KXUFCFIGHT] 48 mkts | 0 odds events | matched 0 | kalshi-only 0 | unmatched 24 | ambiguous 0 | odds: no games ending within 36h, no odds bought
 [KXUCLGAME] 54 mkts | 0 odds events | matched 0 | kalshi-only 0 | unmatched 18 | ambiguous 0 | odds: no games ending within 36h, no odds bought
-Clock check: OK, within 1s of Kalshi's server clock
-  not opened Washington vs USC: open-pick limit (15) reached
+Clock check: OK, within 0s of Kalshi's server clock
+  not opened Ball St. vs Akron: open-pick limit (15) reached
   not opened Kennesaw St. vs Charlotte: open-pick limit (15) reached
   not opened Northeastern vs Holy Cross: open-pick limit (15) reached
-  not opened East Carolina vs Coastal Carolina: open-pick limit (15) reached
-  not opened North Carolina vs LSU: open-pick limit (15) reached
-  not opened Texas St. vs Louisiana Tech: open-pick limit (15) reached
-  not opened NJIT vs Monmouth: open-pick limit (15) reached
   not opened Virginia vs Kentucky: open-pick limit (15) reached
+  not opened Washington vs USC: open-pick limit (15) reached
+  not opened East Carolina vs Coastal Carolina: open-pick limit (15) reached
+  not opened Texas St. vs Louisiana Tech: open-pick limit (15) reached
+  not opened North Carolina vs LSU: open-pick limit (15) reached
+  not opened NJIT vs Monmouth: open-pick limit (15) reached
+  not opened Purdue Fort Wayne vs Detroit Mercy: open-pick limit (15) reached
   not opened Saint Mary's vs New Mexico St.: open-pick limit (15) reached
-  not opened Ball St. vs Akron: open-pick limit (15) reached
   not opened Pacific vs Nevada: open-pick limit (15) reached
   not opened Fordham vs Davidson: open-pick limit (15) reached
-  not opened Wofford vs Charleston Southern: open-pick limit (15) reached
-  not opened Purdue Fort Wayne vs Detroit Mercy: open-pick limit (15) reached
   not opened Charlotte vs Boston: open-pick limit (15) reached
   not opened Oklahoma City vs Brooklyn: open-pick limit (15) reached
   not opened Toronto vs San Antonio: open-pick limit (15) reached
   not opened Western Kentucky vs Campbell: open-pick limit (15) reached
-  not opened Little Rock vs Arkansas St.: open-pick limit (15) reached
   not opened Penn St. vs James Madison: open-pick limit (15) reached
   not opened George Washington vs Duquesne: open-pick limit (15) reached
+  not opened Little Rock vs Arkansas St.: open-pick limit (15) reached
   not opened Michigan St. vs Minnesota: open-pick limit (15) reached
   not opened Stephen F. Austin vs Northwestern St.: open-pick limit (15) reached
   not opened Stanford vs Auburn: open-pick limit (15) reached
-  not opened Delaware vs Bucknell: open-pick limit (15) reached
+  not opened Western Michigan vs Buffalo: open-pick limit (15) reached
   not opened Sacramento vs Phoenix: open-pick limit (15) reached
+  not opened Delaware vs Bucknell: open-pick limit (15) reached
   not opened New Orleans vs Los Angeles L: open-pick limit (15) reached
+  not opened Ohio St. vs Nebraska: open-pick limit (15) reached
   not opened Western Illinois vs Valparaiso: open-pick limit (15) reached
   not opened Vancouver Canucks @ Washington Capitals: open-pick limit (15) reached
   not opened UTEP Miners @ Colorado Buffaloes: open-pick limit (15) reached
-  not opened UNC Asheville vs Lipscomb: open-pick limit (15) reached
-  not opened Western Michigan vs Buffalo: open-pick limit (15) reached
   not opened South Carolina Gamecocks @ NC State Wolfpack: open-pick limit (15) reached
-  not opened Ohio St. vs Nebraska: open-pick limit (15) reached
+  not opened UNC Asheville vs Lipscomb: open-pick limit (15) reached
   not opened Belmont Bruins @ Western Kentucky Hilltoppers: open-pick limit (15) reached
+  not opened High Point vs Furman: open-pick limit (15) reached
   not opened New York Knicks @ Chicago Bulls: open-pick limit (15) reached
   not opened Sunderland @ Liverpool: open-pick limit (15) reached
-  not opened Miami (FL) vs Alabama: open-pick limit (15) reached
   not opened Pittsburgh Panthers @ Missouri Tigers: open-pick limit (15) reached
+  not opened Lafayette vs FDU: open-pick limit (15) reached
   not opened Marist vs Brown: open-pick limit (15) reached
-  not opened UAB vs Samford: open-pick limit (15) reached
-  not opened High Point vs Furman: open-pick limit (15) reached
-  not opened Mercer vs Jacksonville St.: open-pick limit (15) reached
   not opened Vanderbilt vs Notre Dame: open-pick limit (15) reached
+  not opened Mercer vs Jacksonville St.: open-pick limit (15) reached
   not opened Indiana vs Atlanta: open-pick limit (15) reached
-  not opened Southern Illinois vs Southeast Missouri St.: open-pick limit (15) reached
+  not opened Miami (FL) vs Alabama: open-pick limit (15) reached
   not opened Oklahoma St. vs Grand Canyon: open-pick limit (15) reached
+  not opened Southern Illinois vs Southeast Missouri St.: open-pick limit (15) reached
+  not opened USC Upstate vs Queens University: open-pick limit (15) reached
   not opened Queens University vs Coastal Carolina: open-pick limit (15) reached
-  not opened Memphis vs Detroit: open-pick limit (15) reached
   not opened Mercyhurst vs Colgate: open-pick limit (15) reached
+  not opened Memphis vs Detroit: open-pick limit (15) reached
+  not opened Oakland vs Northern Kentucky: open-pick limit (15) reached
   not opened Los Angeles Clippers @ Phoenix Suns: open-pick limit (15) reached
   not opened Atlético Madrid @ Barcelona: open-pick limit (15) reached
-  not opened Valparaiso vs UIC: open-pick limit (15) reached
-  not opened SIU Edwardsville vs Indiana St.: open-pick limit (15) reached
+  not opened USC Upstate vs Georgia Southern: open-pick limit (15) reached
+  not opened San Jose St. vs Pepperdine: open-pick limit (15) reached
   not opened Real Madrid @ Real Sociedad: open-pick limit (15) reached
   not opened Florida St Seminoles @ Tennessee Volunteers: open-pick limit (15) reached
-  not opened USC Upstate vs Georgia Southern: open-pick limit (15) reached
-  not opened Charleston vs Charlotte: open-pick limit (15) reached
   not opened Hawai'i Rainbow Warriors @ San Diego Toreros: open-pick limit (15) reached
-  not opened Oakland vs Northern Kentucky: open-pick limit (15) reached
+  not opened Charleston vs Charlotte: open-pick limit (15) reached
   not opened Toronto Raptors @ Houston Rockets: open-pick limit (15) reached
-  not opened USC Upstate vs Queens University: open-pick limit (15) reached
+  not opened UAB vs Samford: open-pick limit (15) reached
   not opened Texas Longhorns @ Louisville Cardinals: open-pick limit (15) reached
-  not opened Georgia vs SMU: open-pick limit (15) reached
   not opened High Point vs George Mason: open-pick limit (15) reached
+  not opened Valparaiso vs UIC: open-pick limit (15) reached
   not opened Syracuse Orange @ Oklahoma Sooners: open-pick limit (15) reached
-  not opened Wofford Terriers @ La Salle Explorers: open-pick limit (15) reached
   not opened SIU Edwardsville vs Indiana St.: open-pick limit (15) reached
+  not opened Wofford Terriers @ La Salle Explorers: open-pick limit (15) reached
   not opened North Carolina St. vs Ole Miss: open-pick limit (15) reached
   not opened Philadelphia vs Denver: open-pick limit (15) reached
-  not opened San Jose St. vs Pepperdine: open-pick limit (15) reached
+  not opened SIU Edwardsville vs Indiana St.: open-pick limit (15) reached
   not opened Denver Pioneers @ Air Force Falcons: open-pick limit (15) reached
   not opened Dallas Stars @ Seattle Kraken: open-pick limit (15) reached
   not opened Memphis Grizzlies @ Philadelphia 76ers: open-pick limit (15) reached
   not opened New Hampshire vs Harvard: open-pick limit (15) reached
-  not opened Saint Louis vs St. Bonaventure: open-pick limit (15) reached
   not opened Furman Paladins @ Troy Trojans: open-pick limit (15) reached
+  not opened Saint Louis vs St. Bonaventure: open-pick limit (15) reached
   not opened Duke Blue Devils @ Florida Gators: open-pick limit (15) reached
-  not opened Sacred Heart vs Brown: open-pick limit (15) reached
+  not opened UMBC vs Army: open-pick limit (15) reached
   not opened Minnesota Wild @ Anaheim Ducks: open-pick limit (15) reached
-  not opened Utah vs California: open-pick limit (15) reached
+  not opened Sacred Heart vs Brown: open-pick limit (15) reached
   not opened Auburn Tigers @ Clemson Tigers: open-pick limit (15) reached
   not opened Indiana Pacers @ Cleveland Cavaliers: open-pick limit (15) reached
-  not opened Tennessee Tech Golden Eagles @ Middle Tennessee Blue Raiders: open-pick limit (15) reached
   not opened Robert Morris vs IU Indy: open-pick limit (15) reached
   not opened Radford vs East Tennessee St.: open-pick limit (15) reached
-  not opened Leeds United @ Manchester City: open-pick limit (15) reached
-  not opened UNLV vs San Francisco: open-pick limit (15) reached
-  not opened Portland Pilots @ UC Davis Aggies: open-pick limit (15) reached
-  not opened Calgary Flames @ Detroit Red Wings: open-pick limit (15) reached
-  not opened Siena vs Dartmouth: open-pick limit (15) reached
-  not opened UNC Greensboro vs Longwood: open-pick limit (15) reached
-  not opened Vermont vs Stony Brook: open-pick limit (15) reached
+  not opened Tennessee Tech Golden Eagles @ Middle Tennessee Blue Raiders: open-pick limit (15) reached
   not opened NJIT vs Navy: open-pick limit (15) reached
-  not opened Southern Miss vs Tulane: open-pick limit (15) reached
+  not opened Leeds United @ Manchester City: open-pick limit (15) reached
+  not opened New Mexico vs Loyola Marymount: open-pick limit (15) reached
+  not opened Portland Pilots @ UC Davis Aggies: open-pick limit (15) reached
+  not opened Siena vs Dartmouth: open-pick limit (15) reached
+  not opened Calgary Flames @ Detroit Red Wings: open-pick limit (15) reached
   not opened Buffalo Sabres @ Edmonton Oilers: open-pick limit (15) reached
   not opened Louisiana vs Morehead St.: open-pick limit (15) reached
-  not opened UMBC vs Army: open-pick limit (15) reached
+  not opened Southern Miss vs Tulane: open-pick limit (15) reached
   not opened Minnesota Timberwolves @ Portland Trail Blazers: open-pick limit (15) reached
   not opened VCU vs Dayton: open-pick limit (15) reached
-NEW PICKS (3)
-
-Wed 12/02 01:00 PM HST (estimated from Kalshi)
-[NCAA Women's Basketball] Cornell to beat Niagara
-Favorite. Kalshi prices give Cornell 91%.
-Paper: buy YES on "Cornell" at 90¢, 11 contracts ($9.97). Pays $11.00 if Cornell wins.
-
-Wed 12/02 04:15 PM HST (estimated from Kalshi)
-[NCAA Men's Basketball] Mississippi St. to beat Georgia Tech
-Favorite. Kalshi prices give Mississippi St. 88%.
-Paper: buy YES on "Mississippi St." at 90¢, 11 contracts ($9.97). Pays $11.00 if Mississippi St. wins.
-
-Wed 12/02 05:00 PM HST (estimated from Kalshi)
-[NCAA Men's Basketball] Santa Clara to beat Fresno St.
-Favorite. Kalshi prices give Santa Clara 90%.
-Paper: buy YES on "Santa Clara" at 90¢, 11 contracts ($9.97). Pays $11.00 if Santa Clara wins.
-
-https://seed808.github.io/kalshi-bot/
-Tue 12/01 09:08 AM HST | pick mode | 213 games matched, 3 new pick(s), 15 open, 31 skipped
+  not opened Oregon Ducks @ UCLA Bruins: open-pick limit (15) reached
+Tue 12/01 11:37 AM HST | pick mode | 210 games matched, 0 new pick(s), 15 open, 32 skipped
