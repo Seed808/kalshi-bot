@@ -1,33 +1,21 @@
-Settled 13 paper trade(s); labeled 72 training snapshot(s).
+Settled 1 paper trade(s); labeled 6 training snapshot(s).
+  no ESPN score yet: North Carolina St. vs Davidson (KXNCAAWBGAME, 2026-12-06T23:00:00+00:00)
   no ESPN score yet: Villanova vs Drexel (KXNCAAWBGAME, 2026-12-06T17:00:00+00:00)
-Scores: 12 of 13 found on ESPN
+Scores: 0 of 2 found on ESPN
 RESULTS
-Won: Miami (OH) (Miami (OH) vs Indiana St.) +$1.03
-Won: UCF (UCF vs American) +$1.03
-Won: Middle Tennessee (Wichita St. vs Middle Tennessee) +$1.03
-Lost: Atlanta Falcons (Detroit Lions @ Atlanta Falcons) -$9.85
-Lost: Duke (Virginia Tech vs Duke) -$9.87
-Won: Minnesota (Purdue vs Minnesota) +$1.23
-Won: East Tennessee St. (Morehead St. vs East Tennessee St.) +$1.03
-Won: Arkansas (Arkansas St. vs Arkansas) +$1.23
-Won: Syracuse (Syracuse vs SMU) +$1.34
-Settled at 86c: Villanova (Villanova vs Drexel) -$0.10
-Won: Wake Forest (Wake Forest vs UMass) +$1.44
-Won: Missouri St. (Missouri St. vs Central Arkansas) +$1.44
-Won: Western Kentucky (Western Kentucky vs Evansville) +$1.55
+Won: North Carolina St. (North Carolina St. vs Davidson) +$1.13
 https://seed808.github.io/kalshi-bot/
-Trained on 5124 samples | model logloss 0.5480 vs consensus 0.5454 -> inactive (using consensus)
-Scan: 10000 open markets, 111 pass volume/time filters, 14 flagged
-  KXNBAREB-26DEC06ORLCLE-CLETPROCTOR24-4: spread 0.66 | vol24 5509
-  KXNBAAST-26DEC06WASNYK-NYKLSHAMET44-4: spread 0.32 | vol24 3971
-  KXNBAPTS-26DEC06WASNYK-WASADAVIS23-40: spread 0.19 | vol24 2612
-  KXNCAAWBTOTAL-26DEC06WEBBCLEM-106: spread 0.17 | vol24 2516
-  KXNBA3PT-26DEC06WASNYK-NYKLSHAMET44-3: spread 0.16 | vol24 1785
-  KXNBAPRA-26DEC06ORLCLE-CLEJALLEN31-25: spread 0.32 | vol24 903
-  KXNBAPTS-26DEC06WASNYK-WASADYBANTSA4-30: spread 0.17 | vol24 835
-  KXNBAREB-26DEC06ORLCLE-CLEJALLEN31-12: spread 0.31 | vol24 727
-  KXNBAREB-26DEC06ORLCLE-CLEJALLEN31-10: spread 0.51 | vol24 725
-  KXNBAREB-26DEC06ORLCLE-CLETPROCTOR24-2: spread 0.76 | vol24 695
+Scan: 10000 open markets, 295 pass volume/time filters, 68 flagged
+  KXNCAAMBTOTAL-26DEC06TLSAMOSU-116: spread 0.11 | vol24 12913
+  KXNHLGOAL-26DEC06WPGANA-ANABSENNECKE45-3: spread 0.10 | vol24 12445
+  KXNCAAMBTOTAL-26DEC06TLSAMOSU-111: spread 0.11 | vol24 10957
+  KXNHLPTS-26DEC06EDMCHI-EDMEBOUCHARD2-2: spread 0.66 | vol24 9940
+  KXNBAPTS-26DEC06WASNYK-NYKLSHAMET44-15: spread 0.17 | vol24 7200
+  KXNBA3PT-26DEC06LALOKC-OKCACARUSO9-2: spread 0.14 | vol24 6720
+  KXNHLGOAL-26DEC06BUFSEA-BUFTTHOMPSON72-1: spread 0.16 | vol24 6355
+  KXNCAAMBTOTAL-26DEC06TLSAMOSU-101: spread 0.11 | vol24 5884
+  KXMLSGOAL-26DEC06VANSJ-SJPJUDD19-2: spread 0.16 | vol24 4356
+  KXNHLPTS-26DEC06BUFSEA-SEAMSAMOSKEVICH11-2: spread 0.50 | vol24 4281
 [KXCFLGAME] no open markets
 [KXWNBAGAME] no open markets
 [KXMLBGAME] no open markets
@@ -38,15 +26,15 @@ Scan: 10000 open markets, 111 pass volume/time filters, 14 flagged
 [KXATPMATCH] no open markets
 [KXWTAMATCH] no open markets
 [KXNCAAWVMATCH] no open markets
-[KXNHLGAME] 104 mkts | 9 odds events | matched 6 | kalshi-only 0 | unmatched 43 | ambiguous 0 | odds: fresh, 1 credit(s), 409 left
-[KXNBAGAME] 54 mkts | 7 odds events | matched 1 | kalshi-only 4 | unmatched 16 | ambiguous 0 | odds: fresh, 1 credit(s), 408 left
-[KXNCAAWBGAME] 182 mkts | 0 odds events | matched 0 | kalshi-only 14 | unmatched 77 | ambiguous 0 | odds: no usable games last time, not re-bought yet
-[KXMLSGAME] 6 mkts | 1 odds events | matched 0 | kalshi-only 0 | unmatched 2 | ambiguous 0 | odds: fresh, 1 credit(s), 407 left
-[KXNCAAMBGAME] 226 mkts | 4 odds events | matched 2 | kalshi-only 12 | unmatched 97 | ambiguous 0 | odds: fresh, 1 credit(s), 406 left
-[KXNFLGAME] 34 mkts | 18 odds events | matched 2 | kalshi-only 0 | unmatched 0 | ambiguous 0 | odds: fresh, 1 credit(s), 405 left
-[KXLIGAMXGAME] 3 mkts | 1 odds events | matched 0 | kalshi-only 1 | unmatched 0 | ambiguous 0 | odds: fresh, 1 credit(s), 404 left
-[KXSERIEAGAME] 66 mkts | 22 odds events | matched 2 | kalshi-only 0 | unmatched 2 | ambiguous 0 | odds: fresh, 1 credit(s), 403 left
-[KXLALIGAGAME] 66 mkts | 21 odds events | matched 1 | kalshi-only 0 | unmatched 3 | ambiguous 0 | odds: fresh, 1 credit(s), 402 left
+[KXNBAGAME] 54 mkts | 7 odds events | matched 1 | kalshi-only 4 | unmatched 16 | ambiguous 0 | odds: cached 51m
+[KXMLSGAME] 6 mkts | 1 odds events | matched 0 | kalshi-only 0 | unmatched 2 | ambiguous 0 | odds: cached 51m
+[KXNCAAMBGAME] 236 mkts | 4 odds events | matched 1 | kalshi-only 12 | unmatched 102 | ambiguous 0 | odds: cached 51m
+[KXNCAAWBGAME] 188 mkts | 0 odds events | matched 0 | kalshi-only 14 | unmatched 80 | ambiguous 0 | odds: no usable games last time, not re-bought yet
+[KXNHLGAME] 102 mkts | 9 odds events | matched 4 | kalshi-only 0 | unmatched 43 | ambiguous 0 | odds: cached 51m
+[KXNFLGAME] 34 mkts | 18 odds events | matched 1 | kalshi-only 0 | unmatched 0 | ambiguous 0 | odds: cached 51m
+[KXLIGAMXGAME] 3 mkts | 1 odds events | matched 0 | kalshi-only 1 | unmatched 0 | ambiguous 0 | odds: cached 51m
+[KXSERIEAGAME] 66 mkts | 22 odds events | matched 2 | kalshi-only 0 | unmatched 2 | ambiguous 0 | odds: cached 51m
+[KXLALIGAGAME] 66 mkts | 21 odds events | matched 1 | kalshi-only 0 | unmatched 3 | ambiguous 0 | odds: cached 51m
 [KXUCLGAME] 54 mkts | 0 odds events | matched 0 | kalshi-only 0 | unmatched 18 | ambiguous 0 | odds: no games ending within 36h, no odds bought
 [KXNCAAHGAME] 2 mkts | 0 odds events | matched 0 | kalshi-only 0 | unmatched 1 | ambiguous 0 | odds: no sportsbook feed for this sport
 [KXBUNDESLIGAGAME] 54 mkts | 0 odds events | matched 0 | kalshi-only 0 | unmatched 18 | ambiguous 0 | odds: no games ending within 36h, no odds bought
@@ -55,64 +43,6 @@ Scan: 10000 open markets, 111 pass volume/time filters, 14 flagged
 [KXEPLGAME] 60 mkts | 0 odds events | matched 0 | kalshi-only 0 | unmatched 20 | ambiguous 0 | odds: no games ending within 36h, no odds bought
 [KXUFCFIGHT] 24 mkts | 0 odds events | matched 0 | kalshi-only 0 | unmatched 12 | ambiguous 0 | odds: no games ending within 36h, no odds bought
 Clock check: OK, within 1s of Kalshi's server clock
-  not opened Mercyhurst vs Coppin St.: daily pick limit (15) reached
   not opened New Jersey Devils @ New York Rangers: daily pick limit (15) reached
-NEW PICKS (11)
-
-Sun 12/06 03:00 PM HST
-[NCAA Men's Basketball] Vanderbilt Commodores to beat California Golden Bears
-Favorite. Sportsbooks give Vanderbilt Commodores 79%.
-Paper: buy YES on "Vanderbilt" at 80¢, 12 contracts ($9.73). Pays $12.00 if Vanderbilt Commodores wins.
-
-Mon 12/07 01:00 PM HST (estimated from Kalshi)
-[NCAA Women's Basketball] George Mason to beat Navy
-Favorite. Kalshi prices give George Mason 74%.
-Paper: buy YES on "George Mason" at 77¢, 12 contracts ($9.39). Pays $12.00 if George Mason wins.
-
-Mon 12/07 02:00 PM HST (estimated from Kalshi)
-[NCAA Men's Basketball] Lamar to beat East Texas A&M
-Favorite. Kalshi prices give Lamar 82%.
-Paper: buy NO on "East Texas A&M" (same as backing Lamar) at 83¢, 11 contracts ($9.24). Pays $11.00 if Lamar wins.
-
-Mon 12/07 02:00 PM HST (estimated from Kalshi)
-[NCAA Men's Basketball] Penn to beat Lafayette
-Favorite. Kalshi prices give Penn 60%.
-Paper: buy YES on "Penn" at 61¢, 15 contracts ($9.40). Pays $15.00 if Penn wins.
-
-Mon 12/07 02:10 PM HST
-[NHL] Tampa Bay Lightning to beat Columbus Blue Jackets
-Favorite. Sportsbooks give Tampa Bay Lightning 59%.
-Paper: buy NO on "Columbus" (same as backing Tampa Bay Lightning) at 58¢, 16 contracts ($9.55). Pays $16.00 if Tampa Bay Lightning wins.
-
-Mon 12/07 02:30 PM HST (estimated from Kalshi)
-[NCAA Women's Basketball] Louisiana Tech to beat Memphis
-Favorite. Kalshi prices give Louisiana Tech 70%.
-Paper: buy YES on "Louisiana Tech" at 71¢, 13 contracts ($9.42). Pays $13.00 if Louisiana Tech wins.
-
-Mon 12/07 02:30 PM HST (estimated from Kalshi)
-[NCAA Men's Basketball] Loyola Marymount to beat Florida Gulf Coast
-Favorite. Kalshi prices give Loyola Marymount 69%.
-Paper: buy NO on "Florida Gulf Coast" (same as backing Loyola Marymount) at 70¢, 13 contracts ($9.29). Pays $13.00 if Loyola Marymount wins.
-
-Mon 12/07 02:30 PM HST (estimated from Kalshi)
-[NBA] Toronto to beat Charlotte
-Favorite. Kalshi prices give Toronto 68%.
-Paper: buy NO on "Charlotte" (same as backing Toronto) at 68¢, 14 contracts ($9.73). Pays $14.00 if Toronto wins.
-
-Mon 12/07 02:30 PM HST (estimated from Kalshi)
-[NCAA Men's Basketball] Texas A&M-Corpus Christi to beat New Orleans
-Favorite. Kalshi prices give Texas A&M-Corpus Christi 64%.
-Paper: buy YES on "Texas A&M-Corpus Christi" at 66¢, 14 contracts ($9.46). Pays $14.00 if Texas A&M-Corpus Christi wins.
-
-Mon 12/07 03:00 PM HST (estimated from Kalshi)
-[NBA] Chicago to beat Brooklyn
-Favorite. Kalshi prices give Chicago 60%.
-Paper: buy YES on "Chicago" at 60¢, 16 contracts ($9.87). Pays $16.00 if Chicago wins.
-
-Mon 12/07 05:30 PM HST (estimated from Kalshi)
-[NCAA Women's Basketball] California to beat Loyola Marymount
-Favorite. Kalshi prices give California 77%.
-Paper: buy YES on "California" at 79¢, 12 contracts ($9.62). Pays $12.00 if California wins.
-
-https://seed808.github.io/kalshi-bot/
-Sun 12/06 02:39 PM HST | pick mode | 45 games matched, 11 new pick(s), 13 open, 6 skipped
+  not opened Mercyhurst vs Coppin St.: daily pick limit (15) reached
+Sun 12/06 03:30 PM HST | pick mode | 41 games matched, 0 new pick(s), 12 open, 6 skipped
