@@ -1,14 +1,14 @@
-Scan: 10000 open markets, 313 pass volume/time filters, 21 flagged
-  KXCS2MAP-26DEC081400UNKLN-2-UNK: spread 0.10 | vol24 90850
-  KXATPCHALLENGERSETWINNER-26DEC08PALLOG-2-LOG: spread 0.19 | vol24 11788
-  KXCBASPREAD-26DEC080635ZHESHA-SHA7: spread 0.24 | vol24 4844
-  KXCBATOTAL-26DEC080635ZHESHA-185: spread 0.23 | vol24 3487
-  KXCBASPREAD-26DEC080635ZHESHA-SHA3: spread 0.22 | vol24 2549
-  KXITFWDOUBLES-26DEC08SAHSLAEISEIS-SAHSLA: spread 0.26 | vol24 2458
-  KXNCAAMBRACE-26DEC08HOUALA-10-ALA: spread 0.11 | vol24 2338
-  KXATPCHALLENGERSETWINNER-26DEC08PALLOG-2-PAL: spread 0.20 | vol24 2331
-  KXATPCHALLENGERSETWINNER-26DEC08MARFOR-1-MAR: spread 0.29 | vol24 2311
-  KXCBATOTAL-26DEC080635ZHESHA-180: spread 0.42 | vol24 1683
+Scan: 10000 open markets, 348 pass volume/time filters, 11 flagged
+  KXITFWDOUBLES-26DEC08SAHSLAEISEIS-SAHSLA: spread 0.29 | vol24 2458
+  KXAAAGASD-26DEC09-3.4500: spread 0.22 | vol24 2430
+  KXAAAGASD-26DEC09-3.4550: spread 0.13 | vol24 1793
+  KXNCAAWBTOTAL-26DEC08NCCUTENN-155: spread 0.17 | vol24 1714
+  KXNCAAWBTOTAL-26DEC08LMDGW-150: spread 0.17 | vol24 1558
+  KXNCAAWBSPREAD-26DEC08GRAMUSC-USC41: spread 0.18 | vol24 1494
+  KXITFDOUBLES-26DEC08BELVALCHRKAA-BELVAL: spread 0.30 | vol24 1334
+  KXNCAAWBTOTAL-26DEC08NCCUTENN-116: spread 0.17 | vol24 1316
+  KXITFWDOUBLES-26DEC08SOFMOYRAIROD-SOFMOY: spread 0.18 | vol24 1056
+  KXITFDOUBLES-26DEC08BOBPETMONJOS-BOBPET: spread 0.16 | vol24 816
 [KXCFLGAME] no open markets
 [KXWNBAGAME] no open markets
 [KXMLBGAME] no open markets
@@ -19,13 +19,13 @@ Scan: 10000 open markets, 313 pass volume/time filters, 21 flagged
 [KXWTAMATCH] no open markets
 [KXNCAAWVMATCH] no open markets
 [KXNCAAWBGAME] 182 mkts | 0 odds events | matched 0 | kalshi-only 42 | unmatched 49 | ambiguous 0 | odds: no usable games last time, not re-bought yet
-[KXUCLGAME] 54 mkts | 18 odds events | matched 13 | kalshi-only 5 | unmatched 0 | ambiguous 0 | odds: fresh, 1 credit(s), 383 left
-[KXNCAAMBGAME] 230 mkts | 35 odds events | matched 31 | kalshi-only 29 | unmatched 55 | ambiguous 0 | odds: fresh, 1 credit(s), 382 left
-[KXNBAGAME] 40 mkts | 2 odds events | matched 2 | kalshi-only 0 | unmatched 18 | ambiguous 0 | odds: fresh, 1 credit(s), 381 left
-[KXNHLGAME] 100 mkts | 10 odds events | matched 10 | kalshi-only 2 | unmatched 38 | ambiguous 0 | odds: fresh, 1 credit(s), 380 left
+[KXUCLGAME] 54 mkts | 18 odds events | matched 13 | kalshi-only 5 | unmatched 0 | ambiguous 0 | odds: cached 22m
+[KXNCAAMBGAME] 230 mkts | 35 odds events | matched 31 | kalshi-only 29 | unmatched 55 | ambiguous 0 | odds: cached 22m
+[KXNBAGAME] 40 mkts | 2 odds events | matched 2 | kalshi-only 0 | unmatched 18 | ambiguous 0 | odds: cached 22m
+[KXNHLGAME] 100 mkts | 10 odds events | matched 10 | kalshi-only 2 | unmatched 38 | ambiguous 0 | odds: cached 22m
 [KXNCAAHGAME] 4 mkts | 0 odds events | matched 0 | kalshi-only 1 | unmatched 1 | ambiguous 0 | odds: no sportsbook feed for this sport
 [KXATPMATCH] 24 mkts | 0 odds events | matched 0 | kalshi-only 4 | unmatched 8 | ambiguous 0 | odds: tennis_atp_* isn't in season at the sportsbooks
-[KXLALIGAGAME] 63 mkts | 20 odds events | matched 0 | kalshi-only 1 | unmatched 2 | ambiguous 0 | odds: cached 104m
+[KXLALIGAGAME] 63 mkts | 20 odds events | matched 0 | kalshi-only 1 | unmatched 2 | ambiguous 0 | odds: cached 126m
 [KXNFLGAME] 62 mkts | 0 odds events | matched 0 | kalshi-only 0 | unmatched 31 | ambiguous 0 | odds: no games ending within 36h, no odds bought
 [KXLIGAMXGAME] 3 mkts | 0 odds events | matched 0 | kalshi-only 0 | unmatched 1 | ambiguous 0 | odds: no games ending within 36h, no odds bought
 [KXBUNDESLIGAGAME] 54 mkts | 0 odds events | matched 0 | kalshi-only 0 | unmatched 18 | ambiguous 0 | odds: no games ending within 36h, no odds bought
@@ -35,27 +35,28 @@ Scan: 10000 open markets, 313 pass volume/time filters, 21 flagged
 [KXEPLGAME] 60 mkts | 0 odds events | matched 0 | kalshi-only 0 | unmatched 20 | ambiguous 0 | odds: no games ending within 36h, no odds bought
 [KXMLSGAME] 6 mkts | 0 odds events | matched 0 | kalshi-only 0 | unmatched 2 | ambiguous 0 | odds: no games ending within 36h, no odds bought
 [KXUFCFIGHT] 26 mkts | 0 odds events | matched 0 | kalshi-only 0 | unmatched 13 | ambiguous 0 | odds: no games ending within 36h, no odds bought
-Clock check: OK, within 1s of Kalshi's server clock
+Clock check: OK, within 0s of Kalshi's server clock
   not opened George Washington vs American: open-pick limit (15) reached
+  not opened UT Rio Grande Valley Vaqueros @ Texas State Bobcats: open-pick limit (15) reached
   not opened Davidson vs Campbell: open-pick limit (15) reached
   not opened Saint Mary's vs San Diego St.: open-pick limit (15) reached
-  not opened Utah Valley vs Utah St.: open-pick limit (15) reached
   not opened Southern Illinois vs Southeast Missouri St.: open-pick limit (15) reached
+  not opened Utah Valley vs Utah St.: open-pick limit (15) reached
   not opened Eastern Michigan vs Duquesne: open-pick limit (15) reached
-  not opened Holy Cross vs Cornell: open-pick limit (15) reached
-  not opened Rutgers vs Seton Hall: open-pick limit (15) reached
+  not opened UT Arlington vs Stephen F. Austin: open-pick limit (15) reached
   not opened Nebraska Cornhuskers @ Penn State Nittany Lions: open-pick limit (15) reached
   not opened Little Rock vs Southern Illinois: open-pick limit (15) reached
-  not opened UT Arlington vs Stephen F. Austin: open-pick limit (15) reached
   not opened San Antonio Spurs @ Memphis Grizzlies: open-pick limit (15) reached
+  not opened Rutgers vs Seton Hall: open-pick limit (15) reached
+  not opened Holy Cross vs Cornell: open-pick limit (15) reached
   not opened New York Rangers @ Carolina Hurricanes: open-pick limit (15) reached
   not opened NJIT vs FDU: open-pick limit (15) reached
   not opened Washington St. vs Weber St.: open-pick limit (15) reached
   not opened LIU vs Coppin St.: open-pick limit (15) reached
   not opened Washington St. vs Eastern Washington: open-pick limit (15) reached
   not opened Presbyterian Blue Hose @ East Tennessee St Buccaneers: open-pick limit (15) reached
-  not opened Sam Houston vs Denver: open-pick limit (15) reached
   not opened Milwaukee Panthers @ South Dakota St Jackrabbits: open-pick limit (15) reached
+  not opened Sam Houston vs Denver: open-pick limit (15) reached
   not opened Belmont Bruins @ UAB Blazers: open-pick limit (15) reached
   not opened Wofford vs Georgia Southern: open-pick limit (15) reached
   not opened Manhattan vs Loyola Maryland: open-pick limit (15) reached
@@ -65,14 +66,14 @@ Clock check: OK, within 1s of Kalshi's server clock
   not opened Joel Schwaerzler vs Martin Landaluce: open-pick limit (15) reached
   not opened Porto @ Liverpool: open-pick limit (15) reached
   not opened Rutgers vs Michigan: open-pick limit (15) reached
-  not opened NJIT vs New Haven: open-pick limit (15) reached
   not opened Bucknell Bison @ UMBC Retrievers: open-pick limit (15) reached
+  not opened NJIT vs New Haven: open-pick limit (15) reached
   not opened Toledo vs Eastern Michigan: open-pick limit (15) reached
   not opened South Dakota Coyotes @ Montana Grizzlies: open-pick limit (15) reached
   not opened Rei Sakamoto vs Jan Kumstat: open-pick limit (15) reached
   not opened Kent St. vs Central Michigan: open-pick limit (15) reached
-  not opened Tennessee-Martin vs North Alabama: open-pick limit (15) reached
   not opened North Dakota vs SIU Edwardsville: open-pick limit (15) reached
+  not opened Tennessee-Martin vs North Alabama: open-pick limit (15) reached
   not opened Edmonton Oilers @ Minnesota Wild: open-pick limit (15) reached
   not opened Shakhtar Donetsk @ ŠK Slovan Bratislava: open-pick limit (15) reached
   not opened Boston Bruins @ Florida Panthers: open-pick limit (15) reached
@@ -83,4 +84,4 @@ Clock check: OK, within 1s of Kalshi's server clock
   not opened Philadelphia Flyers @ Winnipeg Jets: open-pick limit (15) reached
   not opened Stony Brook vs Florida Atlantic: open-pick limit (15) reached
   not opened Siena vs St. Bonaventure: open-pick limit (15) reached
-Tue 12/08 03:06 AM HST | pick mode | 140 games matched, 0 new pick(s), 15 open, 23 skipped
+Tue 12/08 03:28 AM HST | pick mode | 140 games matched, 0 new pick(s), 15 open, 23 skipped
