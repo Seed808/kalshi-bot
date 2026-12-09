@@ -1,20 +1,8 @@
-Settled 10 paper trade(s); labeled 86 training snapshot(s).
   no ESPN score yet: Cornell vs University at Albany (KXNCAAMBGAME, 2026-12-09T00:00:00+00:00)
-Scores: 9 of 10 found on ESPN
-RESULTS
-Won: Cornell (Cornell vs University at Albany) +$1.34
-Won: Colorado St. (Queens University vs Colorado St.) +$1.34
-Won: Duke Blue Devils (Georgia Bulldogs @ Duke Blue Devils) +$1.34
-Won: George Washington (Loyola Maryland vs George Washington) +$1.44
-Won: Temple (Temple vs Binghamton) +$1.65
-Won: Houston Cougars (Alabama Crimson Tide @ Houston Cougars) +$1.55
-Won: USC Trojans (USC Trojans @ San Diego Toreros) +$1.65
-Won: San José St Spartans (Long Beach St 49ers @ San José St Spartans) +$2.03
-Won: Saint Joseph's Hawks (Boston Univ. Terriers @ Saint Joseph's Hawks) +$2.26
-Won: Texas State Bobcats (UT Rio Grande Valley Vaqueros @ Texas State Bobcats) +$1.13
-https://seed808.github.io/kalshi-bot/
-Trained on 5296 samples | model logloss 0.5452 vs consensus 0.5428 -> inactive (using consensus)
-Scan: 10000 open markets, 37 pass volume/time filters, 0 flagged
+Scores: 0 of 1 found on ESPN
+Scan: 10000 open markets, 57 pass volume/time filters, 2 flagged
+  KXEBASKETBALLGAME-26DEC090152ICEKJASO-JASO: spread 0.12 | vol24 14738
+  KXITFWDOUBLES-26DEC09CARCASCANGAR-CANGAR: spread 0.31 | vol24 1774
 [KXCFLGAME] no open markets
 [KXWNBAGAME] no open markets
 [KXMLBGAME] no open markets
@@ -23,13 +11,13 @@ Scan: 10000 open markets, 37 pass volume/time filters, 0 flagged
 [KXNWSLGAME] no open markets
 [KXBOXINGFIGHT] no open markets
 [KXWTAMATCH] no open markets
-[KXATPMATCH] 24 mkts | 0 odds events | matched 0 | kalshi-only 10 | unmatched 2 | ambiguous 0 | odds: tennis_atp_* isn't in season at the sportsbooks
-[KXNCAAMBGAME] 326 mkts | 35 odds events | matched 26 | kalshi-only 9 | unmatched 128 | ambiguous 0 | odds: fresh, 1 credit(s), 373 left
+[KXATPMATCH] 24 mkts | 0 odds events | matched 0 | kalshi-only 9 | unmatched 3 | ambiguous 0 | odds: tennis_atp_* isn't in season at the sportsbooks
+[KXNCAAMBGAME] 326 mkts | 35 odds events | matched 26 | kalshi-only 10 | unmatched 127 | ambiguous 0 | odds: cached 65m
 [KXNCAAWBGAME] 236 mkts | 0 odds events | matched 0 | kalshi-only 33 | unmatched 85 | ambiguous 0 | odds: no usable games last time, not re-bought yet
-[KXUCLGAME] 27 mkts | 9 odds events | matched 8 | kalshi-only 1 | unmatched 0 | ambiguous 0 | odds: fresh, 1 credit(s), 372 left
-[KXLALIGAGAME] 63 mkts | 20 odds events | matched 0 | kalshi-only 1 | unmatched 2 | ambiguous 0 | odds: fresh, 1 credit(s), 371 left
-[KXNHLGAME] 80 mkts | 3 odds events | matched 3 | kalshi-only 0 | unmatched 37 | ambiguous 0 | odds: fresh, 1 credit(s), 370 left
-[KXNCAAWVMATCH] 8 mkts | 0 odds events | matched 0 | kalshi-only 0 | unmatched 4 | ambiguous 0 | odds: no sportsbook feed for this sport
+[KXUCLGAME] 27 mkts | 9 odds events | matched 8 | kalshi-only 1 | unmatched 0 | ambiguous 0 | odds: cached 65m
+[KXLALIGAGAME] 63 mkts | 20 odds events | matched 0 | kalshi-only 1 | unmatched 2 | ambiguous 0 | odds: cached 65m
+[KXNHLGAME] 80 mkts | 3 odds events | matched 3 | kalshi-only 0 | unmatched 37 | ambiguous 0 | odds: cached 65m
+[KXNCAAWVMATCH] 8 mkts | 0 odds events | matched 0 | kalshi-only 1 | unmatched 3 | ambiguous 0 | odds: no sportsbook feed for this sport
 [KXNCAAHGAME] 8 mkts | 0 odds events | matched 0 | kalshi-only 0 | unmatched 4 | ambiguous 0 | odds: no sportsbook feed for this sport
 [KXNBAGAME] 58 mkts | 0 odds events | matched 0 | kalshi-only 0 | unmatched 29 | ambiguous 0 | odds: no games ending within 36h, no odds bought
 [KXNFLGAME] 62 mkts | 0 odds events | matched 0 | kalshi-only 0 | unmatched 31 | ambiguous 0 | odds: no games ending within 36h, no odds bought
@@ -48,82 +36,29 @@ Clock check: OK, within 0s of Kalshi's server clock
   not opened Denver Pioneers @ Sam Houston St Bearkats: open-pick limit (15) reached
   not opened Rei Sakamoto vs Pierluigi Basile: open-pick limit (15) reached
   not opened Utah State Aggies @ BYU Cougars: open-pick limit (15) reached
-  not opened Georgia Southern Eagles @ Wofford Terriers: open-pick limit (15) reached
-  not opened Pepperdine vs California Baptist: open-pick limit (15) reached
   not opened New Haven vs Boston University: open-pick limit (15) reached
+  not opened Georgia Southern Eagles @ Wofford Terriers: open-pick limit (15) reached
   not opened Michigan Wolverines @ Rutgers Scarlet Knights: open-pick limit (15) reached
+  not opened Pepperdine vs California Baptist: open-pick limit (15) reached
   not opened Detroit Red Wings @ New Jersey Devils: open-pick limit (15) reached
   not opened San Jose Sharks @ Los Angeles Kings: open-pick limit (15) reached
   not opened Porto @ Liverpool: open-pick limit (15) reached
-  not opened Joel Schwaerzler vs Martin Landaluce: open-pick limit (15) reached
   not opened Michigan St Spartans @ Maryland Terrapins: open-pick limit (15) reached
+  not opened Kentucky vs Louisville: open-pick limit (15) reached
+  not opened Joel Schwaerzler vs Martin Landaluce: open-pick limit (15) reached
+  not opened Saint Joseph's vs Columbia: open-pick limit (15) reached
   not opened Rei Sakamoto vs Jan Kumstat: open-pick limit (15) reached
   not opened Kent State Golden Flashes @ Central Michigan Chippewas: open-pick limit (15) reached
-  not opened LIU vs Coppin St.: open-pick limit (15) reached
-  not opened Saint Joseph's vs Columbia: open-pick limit (15) reached
-  not opened Kentucky vs Louisville: open-pick limit (15) reached
   not opened Tennessee-Martin vs North Alabama: open-pick limit (15) reached
+  not opened LIU vs Coppin St.: open-pick limit (15) reached
   not opened Joel Schwaerzler vs Federico Cina: open-pick limit (15) reached
+  not opened Southern Methodist vs Arizona State: open-pick limit (15) reached
   not opened Eastern Michigan Eagles @ Toledo Rockets: open-pick limit (15) reached
   not opened NJIT Highlanders @ New Haven Chargers: open-pick limit (15) reached
-  not opened Joel Schwaerzler vs Darwin Blanch: open-pick limit (15) reached
   not opened Shakhtar Donetsk @ ŠK Slovan Bratislava: open-pick limit (15) reached
   not opened North Dakota Fighting Hawks @ SIU-Edwardsville Cougars: open-pick limit (15) reached
   not opened St. Bonaventure Bonnies @ Siena Saints: open-pick limit (15) reached
   not opened Fresno St. vs Cal State Northridge: open-pick limit (15) reached
   not opened Martin Landaluce vs Darwin Blanch: open-pick limit (15) reached
   not opened Martin Landaluce vs Federico Cina: open-pick limit (15) reached
-NEW PICKS (10)
-
-Wed 12/09 09:00 AM HST (estimated from Kalshi)
-[NCAA Women's Basketball] Southern Illinois to beat Little Rock
-Favorite. Kalshi prices give Southern Illinois 78%.
-Paper: buy NO on "Little Rock" (same as backing Southern Illinois) at 78¢, 12 contracts ($9.50). Pays $12.00 if Southern Illinois wins.
-
-Wed 12/09 12:00 PM HST (estimated from Kalshi)
-[NCAA Women's Basketball] San Diego St. to beat Saint Mary's
-Favorite. Kalshi prices give San Diego St. 85%.
-Paper: buy YES on "San Diego St." at 86¢, 11 contracts ($9.55). Pays $11.00 if San Diego St. wins.
-
-Wed 12/09 01:00 PM HST (estimated from Kalshi)
-[NCAA Women's Basketball] Duquesne to beat Eastern Michigan
-Favorite. Kalshi prices give Duquesne 81%.
-Paper: buy YES on "Duquesne" at 81¢, 12 contracts ($9.85). Pays $12.00 if Duquesne wins.
-
-Wed 12/09 02:30 PM HST
-[NCAA Men's Basketball] Davidson Wildcats to beat Campbell Fighting Camels
-Favorite. Sportsbooks give Davidson Wildcats 84%.
-Paper: buy YES on "Davidson" at 86¢, 11 contracts ($9.55). Pays $11.00 if Davidson Wildcats wins.
-
-Wed 12/09 03:00 PM HST (estimated from Kalshi)
-[NCAA Men's Basketball] Southern Illinois to beat Southeast Missouri St.
-Favorite. Kalshi prices give Southern Illinois 85%.
-Paper: buy YES on "Southern Illinois" at 86¢, 11 contracts ($9.55). Pays $11.00 if Southern Illinois wins.
-
-Wed 12/09 03:00 PM HST (estimated from Kalshi)
-[NCAA Women's Basketball] Utah Valley to beat Utah St.
-Favorite. Kalshi prices give Utah Valley 81%.
-Paper: buy YES on "Utah Valley" at 82¢, 12 contracts ($9.96). Pays $12.00 if Utah Valley wins.
-
-Wed 12/09 03:30 PM HST
-[NCAA Men's Basketball] Duquesne Dukes to beat Robert Morris Colonials
-Favorite. Sportsbooks give Duquesne Dukes 82%.
-Paper: buy YES on "Duquesne" at 84¢, 11 contracts ($9.34). Pays $11.00 if Duquesne Dukes wins.
-
-Wed 12/09 03:30 PM HST (estimated from Kalshi)
-[NCAA Women's Basketball] Air Force to beat Kansas City
-Favorite. Kalshi prices give Air Force 76%.
-Paper: buy NO on "Kansas City" (same as backing Air Force) at 77¢, 12 contracts ($9.39). Pays $12.00 if Air Force wins.
-
-Thu 12/10 06:00 AM HST (estimated from Kalshi)
-[NCAA Women's Basketball] Boston College to beat Bryant
-Favorite. Kalshi prices give Boston College 77%.
-Paper: buy NO on "Bryant" (same as backing Boston College) at 78¢, 12 contracts ($9.50). Pays $12.00 if Boston College wins.
-
-Thu 12/10 06:00 AM HST (estimated from Kalshi)
-[NCAA Women's Basketball] Seton Hall to beat Providence
-Favorite. Kalshi prices give Seton Hall 77%.
-Paper: buy YES on "Seton Hall" at 78¢, 12 contracts ($9.50). Pays $12.00 if Seton Hall wins.
-
-https://seed808.github.io/kalshi-bot/
-Tue 12/08 08:09 PM HST | pick mode | 91 games matched, 10 new pick(s), 15 open, 18 skipped
+Tue 12/08 09:15 PM HST | pick mode | 92 games matched, 0 new pick(s), 15 open, 18 skipped
