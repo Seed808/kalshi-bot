@@ -1,20 +1,33 @@
-Settled 1 paper trade(s); labeled 4 training snapshot(s).
+Settled 13 paper trade(s); labeled 56 training snapshot(s).
   no ESPN score yet: Southeastern Louisiana vs Hawai'i (KXNCAAMBGAME, 2026-12-13T05:00:00+00:00)
-Scores: 1 of 2 found on ESPN
+Scores: 13 of 14 found on ESPN
 RESULTS
-Won: Davidson (Radford vs Davidson) +$1.13
+Won: American (Maryland-Eastern Shore vs American) +$1.03
+Won: Utah (Utah vs Abilene Christian) +$1.13
+Lost: VCU (VCU vs New Hampshire) -$9.97
+Won: Boston College (Quinnipiac vs Boston College) +$1.23
+Won: Murray St. (Austin Peay vs Murray St.) +$1.13
+Won: Indiana (Indiana vs Illinois St.) +$1.23
+Won: Eastern Michigan (Valparaiso vs Eastern Michigan) +$1.13
+Won: Missouri (Saint Louis vs Missouri) +$1.23
+Won: Drake (North Dakota vs Drake) +$1.34
+Won: Real Madrid (CA Osasuna @ Real Madrid) +$1.23
+Won: James Madison (James Madison vs High Point) +$1.34
+Won: UNC Wilmington (UNC Wilmington vs Queens University) +$1.34
+Lost: Houston Cougars (LSU Tigers @ Houston Cougars) -$9.35
 https://seed808.github.io/kalshi-bot/
-Scan: 10000 open markets, 228 pass volume/time filters, 28 flagged
-  KXNBA3PT-26DEC13BOSBKN-BKNNCLOWNEY21-2: spread 0.47 | vol24 10488
-  KXNBA3PT-26DEC13BOSBKN-BOSSHAUSER30-3: spread 0.26 | vol24 6080
-  KXNBAREB-26DEC13BOSBKN-BOSHGONZALEZ28-4: spread 0.27 | vol24 3525
-  KXNHLSPREAD-26DEC13BOSCAR-CAR5: spread 0.12 | vol24 2987
-  KXNBA3PT-26DEC13BOSBKN-BOSSHAUSER30-4: spread 0.37 | vol24 2718
-  KXLALIGASPREAD-26DEC13RMAOSA-RMA5: spread 0.11 | vol24 2052
-  KXNFLRSHYDS-26DEC13KCCIN-KCPMAHOMES15-5: spread 0.22 | vol24 2034
-  KXNFL3QSPREAD-26DEC13TENDET-DET15: spread 0.24 | vol24 1863
-  KXNFLRRYDS-26DEC13KCCIN-KCKWALKER9-75: spread 0.70 | vol24 1828
-  KXNHLSPREAD-26DEC13BOSCAR-CAR4: spread 0.28 | vol24 1759
+Trained on 5786 samples | model logloss 0.5442 vs consensus 0.5446 -> inactive (using consensus)
+Scan: 10000 open markets, 515 pass volume/time filters, 41 flagged
+  KXNBAREB-26DEC13LACSAS-LACMSTRUSSF-4: spread 0.39 | vol24 31887
+  KXNBA3D-26DEC13HOUCHI-HOUASENGUN28: spread 0.16 | vol24 11754
+  KXCODMAP-26DEC131830FAZPAR-2-PAR: spread 0.25 | vol24 6806
+  KXNBAPRA-26DEC13LACSAS-SASLKORNET7-10: spread 0.15 | vol24 4160
+  KXNHLPTS-26DEC13ANATOR-ANASSOLBERG50-1: spread 0.21 | vol24 3429
+  KXNBA2D-26DEC13HOUCHI-HOUASENGUN28: spread 0.63 | vol24 3289
+  KXNBAESCALATORPTS-26DEC13DETIND-INDPSIAKAM43: spread 0.13 | vol24 3259
+  KXNHLPTS-26DEC13CBJNYR-NYRVTARASENKO91-2: spread 0.85 | vol24 3061
+  KXNHLGOAL-26DEC13CBJNYR-NYRALAFRENIERE13-1: spread 0.11 | vol24 2902
+  KXNHLGOAL-26DEC13CBJNYR-NYRWCUYLLE50-1: spread 0.47 | vol24 2332
 [KXCFLGAME] no open markets
 [KXWNBAGAME] no open markets
 [KXMLBGAME] no open markets
@@ -22,73 +35,100 @@ Scan: 10000 open markets, 228 pass volume/time filters, 28 flagged
 [KXNCAASBGAME] no open markets
 [KXNWSLGAME] no open markets
 [KXUCLGAME] no open markets
+[KXLIGUE1GAME] no open markets
 [KXUFCFIGHT] no open markets
 [KXBOXINGFIGHT] no open markets
 [KXATPMATCH] no open markets
 [KXWTAMATCH] no open markets
-[KXNFLGAME] 60 mkts | 30 odds events | matched 5 | kalshi-only 0 | unmatched 0 | ambiguous 0 | odds: daily odds allowance reached (15/14.2)
-[KXNCAAWBGAME] 284 mkts | 0 odds events | matched 0 | kalshi-only 26 | unmatched 116 | ambiguous 0 | odds: daily odds allowance reached (15/14.2)
-[KXNHLGAME] 18 mkts | 8 odds events | matched 3 | kalshi-only 5 | unmatched 0 | ambiguous 0 | odds: daily odds allowance reached (15/14.2)
-[KXNCAAWVMATCH] 4 mkts | 0 odds events | matched 0 | kalshi-only 1 | unmatched 1 | ambiguous 0 | odds: no sportsbook feed for this sport
-[KXBUNDESLIGAGAME] 30 mkts | 12 odds events | matched 0 | kalshi-only 0 | unmatched 1 | ambiguous 0 | odds: daily odds allowance reached (15/14.2)
-[KXNCAAMBGAME] 248 mkts | 20 odds events | matched 8 | kalshi-only 15 | unmatched 98 | ambiguous 0 | odds: daily odds allowance reached (15/14.2)
-[KXEPLGAME] 66 mkts | 21 odds events | matched 1 | kalshi-only 0 | unmatched 5 | ambiguous 0 | odds: daily odds allowance reached (15/14.2)
-[KXSERIEAGAME] 39 mkts | 16 odds events | matched 2 | kalshi-only 0 | unmatched 1 | ambiguous 0 | odds: daily odds allowance reached (15/14.2)
-[KXLIGUE1GAME] 3 mkts | 3 odds events | matched 0 | kalshi-only 0 | unmatched 0 | ambiguous 0 | odds: daily odds allowance reached (15/14.2)
-[KXNBAGAME] 68 mkts | 10 odds events | matched 5 | kalshi-only 11 | unmatched 17 | ambiguous 0 | odds: daily odds allowance reached (15/14.2)
-[KXNCAAHGAME] 2 mkts | 0 odds events | matched 0 | kalshi-only 0 | unmatched 1 | ambiguous 0 | odds: no sportsbook feed for this sport
-[KXLALIGAGAME] 36 mkts | 15 odds events | matched 1 | kalshi-only 0 | unmatched 1 | ambiguous 0 | odds: daily odds allowance reached (15/14.2)
-[KXLIGAMXGAME] 3 mkts | 1 odds events | matched 0 | kalshi-only 1 | unmatched 0 | ambiguous 0 | odds: daily odds allowance reached (15/14.2)
+[KXNCAAWVMATCH] no open markets
+[KXNBAGAME] 64 mkts | 4 odds events | matched 2 | kalshi-only 10 | unmatched 18 | ambiguous 0 | odds: fresh, 1 credit(s), 304 left
+[KXNCAAMBGAME] 218 mkts | 12 odds events | matched 8 | kalshi-only 3 | unmatched 97 | ambiguous 0 | odds: fresh, 1 credit(s), 303 left
+[KXNCAAWBGAME] 206 mkts | 0 odds events | matched 0 | kalshi-only 10 | unmatched 93 | ambiguous 0 | odds: fresh, 1 credit(s), 302 left
+[KXNHLGAME] 16 mkts | 8 odds events | matched 6 | kalshi-only 0 | unmatched 0 | ambiguous 0 | odds: fresh, 1 credit(s), 301 left
+[KXNFLGAME] 36 mkts | 18 odds events | matched 2 | kalshi-only 0 | unmatched 0 | ambiguous 0 | odds: fresh, 1 credit(s), 300 left
+[KXLIGAMXGAME] 3 mkts | 1 odds events | matched 0 | kalshi-only 1 | unmatched 0 | ambiguous 0 | odds: fresh, 1 credit(s), 299 left
+[KXSERIEAGAME] 36 mkts | 12 odds events | matched 2 | kalshi-only 0 | unmatched 1 | ambiguous 0 | odds: fresh, 1 credit(s), 298 left
+[KXEPLGAME] 63 mkts | 21 odds events | matched 1 | kalshi-only 0 | unmatched 0 | ambiguous 0 | odds: fresh, 1 credit(s), 297 left
+[KXLALIGAGAME] 33 mkts | 21 odds events | matched 1 | kalshi-only 0 | unmatched 1 | ambiguous 0 | odds: fresh, 1 credit(s), 296 left
 [KXNCAAFGAME] 84 mkts | 0 odds events | matched 0 | kalshi-only 0 | unmatched 42 | ambiguous 0 | odds: no games ending within 36h, no odds bought
+[KXNCAAHGAME] 2 mkts | 0 odds events | matched 0 | kalshi-only 0 | unmatched 1 | ambiguous 0 | odds: no sportsbook feed for this sport
+[KXBUNDESLIGAGAME] 27 mkts | 0 odds events | matched 0 | kalshi-only 0 | unmatched 9 | ambiguous 0 | odds: no games ending within 36h, no odds bought
 [KXMLSGAME] 3 mkts | 0 odds events | matched 0 | kalshi-only 0 | unmatched 1 | ambiguous 0 | odds: no games ending within 36h, no odds bought
 Clock check: OK, within 0s of Kalshi's server clock
-  not opened Texas Southern vs Tarleton St.: open-pick limit (15) reached
-  not opened UC San Diego vs Pacific: open-pick limit (15) reached
-  not opened West Florida vs New Orleans: open-pick limit (15) reached
-  not opened Oregon St. vs Oregon: open-pick limit (15) reached
-  not opened Santa Clara vs Boise St.: open-pick limit (15) reached
-  not opened Tennessee-Martin vs Northwestern St.: open-pick limit (15) reached
-  not opened New Orleans vs Los Angeles L: open-pick limit (15) reached
-  not opened UC Irvine vs New Mexico St.: open-pick limit (15) reached
-  not opened New York Giants @ Seattle Seahawks: open-pick limit (15) reached
-  not opened Houston Rockets @ Chicago Bulls: open-pick limit (15) reached
-  not opened Milwaukee vs Dallas: open-pick limit (15) reached
-  not opened Southern Indiana vs East Tennessee St.: open-pick limit (15) reached
-  not opened UNLV vs UC Santa Barbara: open-pick limit (15) reached
-  not opened Detroit vs Brooklyn: open-pick limit (15) reached
-  not opened Pittsburgh Steelers @ Jacksonville Jaguars: open-pick limit (15) reached
-  not opened Miami vs Chicago: open-pick limit (15) reached
-  not opened UC Davis vs Montana: open-pick limit (15) reached
-  not opened Los Angeles Rams @ San Francisco 49ers: open-pick limit (15) reached
-  not opened Southeastern Louisiana vs Alabama St.: open-pick limit (15) reached
-  not opened Los Angeles Clippers @ San Antonio Spurs: open-pick limit (15) reached
-  not opened Vancouver vs San Jose: open-pick limit (15) reached
-  not opened Sacred Heart vs Queens University: open-pick limit (15) reached
-  not opened Cleveland St. vs Akron: open-pick limit (15) reached
-  not opened Santa Clara vs McNeese: open-pick limit (15) reached
-  not opened Utah vs Minnesota: open-pick limit (15) reached
-  not opened Denver vs Cal State Fullerton: open-pick limit (15) reached
-  not opened Ottawa vs Buffalo: open-pick limit (15) reached
-  not opened Toronto Raptors @ Oklahoma City Thunder: open-pick limit (15) reached
-  not opened NJIT vs Drexel: open-pick limit (15) reached
-  not opened UTEP vs Cal State Bakersfield: open-pick limit (15) reached
-  not opened Eastern Washington Eagles @ Portland Pilots: open-pick limit (15) reached
-  not opened Los Angeles Chargers @ Las Vegas Raiders: open-pick limit (15) reached
-  not opened New Orleans Pelicans @ Sacramento Kings: open-pick limit (15) reached
-  not opened Utah vs Colorado: open-pick limit (15) reached
-  not opened New York vs Houston: open-pick limit (15) reached
-  not opened UC Davis vs California Baptist: open-pick limit (15) reached
-  not opened Buffalo Bills @ Green Bay Packers: open-pick limit (15) reached
-  not opened Texas State Bobcats @ North Texas Mean Green: open-pick limit (15) reached
-  not opened Utah Tech vs Denver: open-pick limit (15) reached
-  not opened South Dakota St. vs Montana St.: open-pick limit (15) reached
-  not opened Samford vs Lipscomb: open-pick limit (15) reached
-NEW PICKS (1)
+  not opened Vancouver Canucks @ San Jose Sharks: daily pick limit (15) reached
+  not opened New Orleans Pelicans @ Sacramento Kings: daily pick limit (15) reached
+  not opened McNeese Cowboys @ Santa Clara Broncos: daily pick limit (15) reached
+  not opened UTEP vs Cal State Bakersfield: daily pick limit (15) reached
+  not opened Buffalo Sabres @ Ottawa Senators: daily pick limit (15) reached
+  not opened Phoenix vs Atlanta: daily pick limit (15) reached
+  not opened UC Davis vs California Baptist: daily pick limit (15) reached
+  not opened Utah Mammoth @ Colorado Avalanche: daily pick limit (15) reached
+  not opened Buffalo Bills @ Green Bay Packers: daily pick limit (15) reached
+  not opened New York vs Houston: daily pick limit (15) reached
+  not opened Philadelphia 76ers @ Orlando Magic: daily pick limit (15) reached
+  not opened Samford vs Lipscomb: daily pick limit (15) reached
+  not opened Denver Pioneers @ Utah Tech Trailblazers: daily pick limit (15) reached
+NEW PICKS (12)
 
-Sun 12/13 10:30 AM HST
-[NCAA Men's Basketball] Houston Cougars to beat LSU Tigers
-Favorite. Sportsbooks give Houston Cougars 85%.
-Paper: buy YES on "Houston" at 84¢, 11 contracts ($9.34). Pays $11.00 if Houston Cougars wins.
+Mon 12/14 06:00 AM HST
+[NCAA Men's Basketball] Queens University Royals to beat Sacred Heart Pioneers
+Favorite. Sportsbooks give Queens University Royals 67%.
+Paper: buy YES on "Queens University" at 68¢, 14 contracts ($9.73). Pays $14.00 if Queens University Royals wins.
+
+Mon 12/14 01:00 PM HST (estimated from Kalshi)
+[NCAA Women's Basketball] Akron to beat Cleveland St.
+Favorite. Kalshi prices give Akron 66%.
+Paper: buy YES on "Akron" at 67¢, 14 contracts ($9.60). Pays $14.00 if Akron wins.
+
+Mon 12/14 02:00 PM HST (estimated from Kalshi)
+[NCAA Men's Basketball] Tennessee-Martin to beat Northwestern St.
+Favorite. Kalshi prices give Tennessee-Martin 81%.
+Paper: buy YES on "Tennessee-Martin" at 82¢, 12 contracts ($9.96). Pays $12.00 if Tennessee-Martin wins.
+
+Mon 12/14 02:00 PM HST (estimated from Kalshi)
+[NBA] Detroit to beat Brooklyn
+Favorite. Kalshi prices give Detroit 72%.
+Paper: buy YES on "Detroit" at 73¢, 13 contracts ($9.67). Pays $13.00 if Detroit wins.
+
+Mon 12/14 02:00 PM HST (estimated from Kalshi)
+[NCAA Women's Basketball] Southeastern Louisiana to beat Alabama St.
+Favorite. Kalshi prices give Southeastern Louisiana 68%.
+Paper: buy YES on "Southeastern Louisiana" at 69¢, 14 contracts ($9.87). Pays $14.00 if Southeastern Louisiana wins.
+
+Mon 12/14 03:00 PM HST (estimated from Kalshi)
+[NBA] Miami to beat Chicago
+Favorite. Kalshi prices give Miami 73%.
+Paper: buy YES on "Miami" at 74¢, 13 contracts ($9.80). Pays $13.00 if Miami wins.
+
+Mon 12/14 03:00 PM HST (estimated from Kalshi)
+[NBA] Dallas to beat Milwaukee
+Favorite. Kalshi prices give Dallas 72%.
+Paper: buy NO on "Milwaukee" (same as backing Dallas) at 72¢, 13 contracts ($9.54). Pays $13.00 if Dallas wins.
+
+Mon 12/14 03:15 PM HST
+[NFL] Jacksonville Jaguars to beat Pittsburgh Steelers
+Favorite. Sportsbooks give Jacksonville Jaguars 72%.
+Paper: buy YES on "Jacksonville" at 73¢, 13 contracts ($9.67). Pays $13.00 if Jacksonville Jaguars wins.
+
+Mon 12/14 04:00 PM HST (estimated from Kalshi)
+[NCAA Women's Basketball] UC San Diego to beat Pacific
+Favorite. Kalshi prices give UC San Diego 83%.
+Paper: buy YES on "UC San Diego" at 82¢, 12 contracts ($9.96). Pays $12.00 if UC San Diego wins.
+
+Mon 12/14 04:00 PM HST (estimated from Kalshi)
+[NCAA Women's Basketball] UC Irvine to beat New Mexico St.
+Favorite. Kalshi prices give UC Irvine 78%.
+Paper: buy YES on "UC Irvine" at 78¢, 12 contracts ($9.50). Pays $12.00 if UC Irvine wins.
+
+Mon 12/14 04:00 PM HST (estimated from Kalshi)
+[NBA] Minnesota to beat Utah
+Favorite. Kalshi prices give Minnesota 67%.
+Paper: buy YES on "Minnesota" at 67¢, 14 contracts ($9.60). Pays $14.00 if Minnesota wins.
+
+Mon 12/14 05:00 PM HST (estimated from Kalshi)
+[NBA] Los Angeles L to beat New Orleans
+Favorite. Kalshi prices give Los Angeles L 76%.
+Paper: buy YES on "Los Angeles L" at 77¢, 12 contracts ($9.39). Pays $12.00 if Los Angeles L wins.
 
 https://seed808.github.io/kalshi-bot/
-Sun 12/13 10:22 AM HST | pick mode | 84 games matched, 1 new pick(s), 15 open, 13 skipped
+Sun 12/13 02:47 PM HST | pick mode | 46 games matched, 12 new pick(s), 14 open, 6 skipped
