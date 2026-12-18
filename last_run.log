@@ -1,10 +1,9 @@
-Scan: 10000 open markets, 64 pass volume/time filters, 6 flagged
-  KXTEMPMIAH-26DEC1720-T71.99: spread 0.20 | vol24 7116
-  KXDOTA2MAP-26DEC180800PCKCPIC-2-PCKCP: spread 0.13 | vol24 4183
-  KXDOTA2MAP-26DEC180800PCKCPIC-2-IC: spread 0.14 | vol24 3337
-  KXNBAPRA-26DEC17PORIND-INDTMCCONNELL9-15: spread 0.35 | vol24 1852
+Scan: 10000 open markets, 55 pass volume/time filters, 5 flagged
+  KXESOCCERGAME-26DEC171954MILLDEMI-DEMI: spread 0.25 | vol24 10737
+  KXESOCCERGAME-26DEC171954MILLDEMI-TIE: spread 0.16 | vol24 2270
+  KXNCAAMBSPREAD-26DEC17MSMNEB-NEB62: spread 0.31 | vol24 2255
   KXNHLSAVE-26DEC17CGYTB-CGYDWOLF32-27: spread 0.26 | vol24 672
-  KXNBAPTS-26DEC17PORIND-INDTMCCONNELL9-5: spread 0.31 | vol24 660
+  KXNBAPTS-26DEC17PORIND-INDTMCCONNELL9-5: spread 0.13 | vol24 663
 [KXCFLGAME] no open markets
 [KXWNBAGAME] no open markets
 [KXMLBGAME] no open markets
@@ -18,20 +17,20 @@ Scan: 10000 open markets, 64 pass volume/time filters, 6 flagged
 [KXBOXINGFIGHT] no open markets
 [KXATPMATCH] no open markets
 [KXWTAMATCH] no open markets
-[KXNCAAMBGAME] 422 mkts | 32 odds events | matched 25 | kalshi-only 9 | unmatched 172 | ambiguous 0 | odds: fresh, 1 credit(s), 253 left
-[KXNCAAWBGAME] 458 mkts | 4 odds events | matched 2 | kalshi-only 23 | unmatched 203 | ambiguous 0 | odds: fresh, 1 credit(s), 252 left
+[KXNCAAMBGAME] 422 mkts | 32 odds events | matched 25 | kalshi-only 9 | unmatched 172 | ambiguous 0 | odds: cached 3m
+[KXNCAAWBGAME] 456 mkts | 4 odds events | matched 2 | kalshi-only 23 | unmatched 202 | ambiguous 0 | odds: cached 3m
 [KXNCAAWVMATCH] 4 mkts | 0 odds events | matched 0 | kalshi-only 1 | unmatched 1 | ambiguous 0 | odds: no sportsbook feed for this sport
-[KXNBAGAME] 70 mkts | 15 odds events | matched 13 | kalshi-only 0 | unmatched 20 | ambiguous 0 | odds: fresh, 1 credit(s), 251 left
-[KXNHLGAME] 100 mkts | 16 odds events | matched 10 | kalshi-only 0 | unmatched 34 | ambiguous 0 | odds: fresh, 1 credit(s), 250 left
-[KXNFLGAME] 64 mkts | 32 odds events | matched 1 | kalshi-only 0 | unmatched 0 | ambiguous 0 | odds: fresh, 1 credit(s), 249 left
-[KXNCAAFGAME] 78 mkts | 44 odds events | matched 3 | kalshi-only 0 | unmatched 3 | ambiguous 0 | odds: fresh, 1 credit(s), 248 left
-[KXSERIEAGAME] 30 mkts | 20 odds events | matched 2 | kalshi-only 0 | unmatched 1 | ambiguous 0 | odds: fresh, 1 credit(s), 247 left
-[KXBUNDESLIGAGAME] 27 mkts | 18 odds events | matched 1 | kalshi-only 0 | unmatched 1 | ambiguous 0 | odds: fresh, 1 credit(s), 246 left
+[KXNBAGAME] 70 mkts | 15 odds events | matched 13 | kalshi-only 0 | unmatched 20 | ambiguous 0 | odds: cached 3m
+[KXNHLGAME] 100 mkts | 16 odds events | matched 10 | kalshi-only 0 | unmatched 34 | ambiguous 0 | odds: cached 3m
+[KXNFLGAME] 64 mkts | 32 odds events | matched 1 | kalshi-only 0 | unmatched 0 | ambiguous 0 | odds: cached 3m
+[KXNCAAFGAME] 78 mkts | 44 odds events | matched 3 | kalshi-only 0 | unmatched 3 | ambiguous 0 | odds: cached 3m
+[KXSERIEAGAME] 30 mkts | 20 odds events | matched 2 | kalshi-only 0 | unmatched 1 | ambiguous 0 | odds: cached 3m
+[KXBUNDESLIGAGAME] 27 mkts | 18 odds events | matched 1 | kalshi-only 0 | unmatched 1 | ambiguous 0 | odds: cached 3m
 [KXNCAAHGAME] 8 mkts | 0 odds events | matched 0 | kalshi-only 0 | unmatched 4 | ambiguous 0 | odds: no sportsbook feed for this sport
-[KXMLSGAME] 3 mkts | 1 odds events | matched 1 | kalshi-only 0 | unmatched 0 | ambiguous 0 | odds: fresh, 1 credit(s), 245 left
+[KXMLSGAME] 3 mkts | 1 odds events | matched 1 | kalshi-only 0 | unmatched 0 | ambiguous 0 | odds: cached 3m
 [KXEPLGAME] 93 mkts | 0 odds events | matched 0 | kalshi-only 0 | unmatched 31 | ambiguous 0 | odds: no games ending within 36h, no odds bought
 [KXLALIGAGAME] 30 mkts | 0 odds events | matched 0 | kalshi-only 0 | unmatched 10 | ambiguous 0 | odds: no games ending within 36h, no odds bought
-Clock check: OK, within 0s of Kalshi's server clock
+Clock check: OK, within 1s of Kalshi's server clock
   not opened North Carolina Central vs Hampton: open-pick limit (15) reached
   not opened Utah Jazz @ Boston Celtics: open-pick limit (15) reached
   not opened Chicago Bulls @ San Antonio Spurs: open-pick limit (15) reached
@@ -47,8 +46,8 @@ Clock check: OK, within 0s of Kalshi's server clock
   not opened Howard vs California Baptist: open-pick limit (15) reached
   not opened Werder Bremen @ Bayern Munich: open-pick limit (15) reached
   not opened Northwestern vs George Washington: open-pick limit (15) reached
-  not opened New York Knicks @ Washington Wizards: open-pick limit (15) reached
   not opened Pacific vs Nevada: open-pick limit (15) reached
+  not opened New York Knicks @ Washington Wizards: open-pick limit (15) reached
   not opened Phoenix Suns @ Milwaukee Bucks: open-pick limit (15) reached
   not opened Saint Peter's vs Le Moyne: open-pick limit (15) reached
   not opened Utah Tech Trailblazers @ UC Riverside Highlanders: open-pick limit (15) reached
@@ -67,4 +66,4 @@ Clock check: OK, within 0s of Kalshi's server clock
   not opened Loyola Maryland vs FDU: open-pick limit (15) reached
   not opened Loyola Chicago vs Florida Atlantic: open-pick limit (15) reached
   not opened Northern Illinois vs Omaha: open-pick limit (15) reached
-Thu 12/17 03:00 PM HST | pick mode | 91 games matched, 0 new pick(s), 15 open, 13 skipped
+Thu 12/17 03:02 PM HST | pick mode | 91 games matched, 0 new pick(s), 15 open, 13 skipped
