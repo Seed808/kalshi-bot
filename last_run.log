@@ -1,26 +1,17 @@
-Settled 6 paper trade(s); labeled 34 training snapshot(s).
+Settled 0 paper trade(s); labeled 2 training snapshot(s).
   no ESPN score yet: LIU vs Lehigh (KXNCAAWBGAME, 2026-12-19T19:00:00+00:00)
-Scores: 5 of 6 found on ESPN
-RESULTS
-Won: Michigan St. (Michigan St. vs Gonzaga) +$1.23
-Won: Lehigh (LIU vs Lehigh) +$1.34
-Won: Oral Roberts (Texas Southern vs Oral Roberts) +$1.44
-Won: UNC Wilmington (UNC Wilmington vs Radford) +$1.34
-Won: Hampton (Maryland-Eastern Shore vs Hampton) +$1.03
-Won: Houston Christian (New Orleans vs Houston Christian) +$1.23
-https://seed808.github.io/kalshi-bot/
-Trained on 6264 samples | model logloss 0.5404 vs consensus 0.5409 -> inactive (using consensus)
-Scan: 10000 open markets, 368 pass volume/time filters, 23 flagged
-  KXNHLPTS-26DEC19UTAEDM-EDMCMCDAVID97-2: spread 0.55 | vol24 5480
-  KXNHLPTS-26DEC19UTAEDM-UTAMSERGACHEV98-1: spread 0.72 | vol24 3594
+Scores: 0 of 1 found on ESPN
+Scan: 10000 open markets, 440 pass volume/time filters, 19 flagged
+  KXNHLPTS-26DEC19UTAEDM-EDMCMCDAVID97-2: spread 0.13 | vol24 5516
   KXSWISSLEAGUETOTAL-26DEC19FCBFCZ-8: spread 0.13 | vol24 3276
-  KXNCAAWBSPREAD-26DEC19GCNAU-GC17: spread 0.12 | vol24 2323
-  KXNHLSAVE-26DEC19UTAEDM-EDMTJARRY35-24: spread 0.60 | vol24 2241
-  KXNHLPTS-26DEC19UTAEDM-EDMRNUGENTHOPKINS93-1: spread 0.26 | vol24 2071
-  KXNHLAST-26DEC19UTAEDM-EDMCMCDAVID97-2: spread 0.45 | vol24 1726
-  KXNCAAFTEAMRECTD-26DEC19BSUTEX-TEX5: spread 0.23 | vol24 1422
-  KXNCAAMBSPREAD-26DEC20ILLMIZZ-ILL22: spread 0.10 | vol24 1239
-  KXNCAAFTEAMRECTD-26DEC19BSUTEX-BSU1: spread 0.11 | vol24 1190
+  KXNCAAFTEAMRECTD-26DEC19BSUTEX-TEX5: spread 0.19 | vol24 2392
+  KXNCAAWBSPREAD-26DEC19GCNAU-GC17: spread 0.16 | vol24 2324
+  KXNHLSAVE-26DEC19UTAEDM-EDMTJARRY35-24: spread 0.59 | vol24 2283
+  KXNHLPTS-26DEC19UTAEDM-EDMRNUGENTHOPKINS93-1: spread 0.16 | vol24 2071
+  KXNCAAWBTOTAL-26DEC19NMSUCSN-106: spread 0.10 | vol24 1769
+  KXNHLAST-26DEC19UTAEDM-EDMCMCDAVID97-2: spread 0.29 | vol24 1748
+  KXBTCMAXH-BTC-26DEC1918-4740000: spread 0.17 | vol24 1564
+  KXNCAAFTEAMRECTD-26DEC19BSUTEX-BSU1: spread 0.13 | vol24 1404
 [KXCFLGAME] no open markets
 [KXWNBAGAME] no open markets
 [KXMLBGAME] no open markets
@@ -34,9 +25,9 @@ Scan: 10000 open markets, 368 pass volume/time filters, 23 flagged
 [KXBOXINGFIGHT] no open markets
 [KXATPMATCH] no open markets
 [KXWTAMATCH] no open markets
-[KXNCAAMBGAME] 454 mkts | 80 odds events | matched 16 | kalshi-only 33 | unmatched 164 | ambiguous 0 | odds: daily odds allowance reached (15/14.5)
-[KXNCAAWBGAME] 352 mkts | 0 odds events | matched 0 | kalshi-only 62 | unmatched 114 | ambiguous 0 | odds: daily odds allowance reached (15/14.5)
 [KXNCAAFGAME] 72 mkts | 40 odds events | matched 0 | kalshi-only 2 | unmatched 1 | ambiguous 0 | odds: daily odds allowance reached (15/14.5)
+[KXNCAAMBGAME] 450 mkts | 80 odds events | matched 14 | kalshi-only 32 | unmatched 164 | ambiguous 0 | odds: daily odds allowance reached (15/14.5)
+[KXNCAAWBGAME] 348 mkts | 0 odds events | matched 0 | kalshi-only 62 | unmatched 112 | ambiguous 0 | odds: daily odds allowance reached (15/14.5)
 [KXNHLGAME] 64 mkts | 16 odds events | matched 6 | kalshi-only 9 | unmatched 16 | ambiguous 0 | odds: daily odds allowance reached (15/14.5)
 [KXNCAAHGAME] 6 mkts | 0 odds events | matched 0 | kalshi-only 1 | unmatched 2 | ambiguous 0 | odds: no sportsbook feed for this sport
 [KXNFLGAME] 62 mkts | 31 odds events | matched 13 | kalshi-only 0 | unmatched 0 | ambiguous 0 | odds: daily odds allowance reached (15/14.5)
@@ -47,10 +38,10 @@ Scan: 10000 open markets, 368 pass volume/time filters, 23 flagged
 [KXBUNDESLIGAGAME] 9 mkts | 17 odds events | matched 2 | kalshi-only 1 | unmatched 0 | ambiguous 0 | odds: daily odds allowance reached (15/14.5)
 [KXNCAAWVMATCH] 2 mkts | 0 odds events | matched 0 | kalshi-only 1 | unmatched 0 | ambiguous 0 | odds: no sportsbook feed for this sport
 [KXLIGUE1GAME] 15 mkts | 0 odds events | matched 0 | kalshi-only 0 | unmatched 5 | ambiguous 0 | odds: no games ending within 36h, no odds bought
-Clock check: OK, within 0s of Kalshi's server clock
+Clock check: OK, within 1s of Kalshi's server clock
   not opened San Antonio vs New Orleans: open-pick limit (15) reached
-  not opened Pittsburgh vs Duquesne: open-pick limit (15) reached
   not opened Sacramento vs Miami: open-pick limit (15) reached
+  not opened Pittsburgh vs Duquesne: open-pick limit (15) reached
   not opened Austin Peay vs Missouri: open-pick limit (15) reached
   not opened San Francisco vs Idaho St.: open-pick limit (15) reached
   not opened North Texas vs Bethune-Cookman: open-pick limit (15) reached
@@ -58,8 +49,8 @@ Clock check: OK, within 0s of Kalshi's server clock
   not opened Robert Morris vs Mercyhurst: open-pick limit (15) reached
   not opened Omaha vs Kent St.: open-pick limit (15) reached
   not opened Mississippi St. vs Davidson: open-pick limit (15) reached
-  not opened Wyoming Cowboys @ Portland Pilots: open-pick limit (15) reached
   not opened Texas vs Duke: open-pick limit (15) reached
+  not opened Wyoming Cowboys @ Portland Pilots: open-pick limit (15) reached
   not opened Kent St. vs Florida Atlantic: open-pick limit (15) reached
   not opened Wichita St. vs Sam Houston: open-pick limit (15) reached
   not opened Baylor Bears @ Washington Huskies: open-pick limit (15) reached
@@ -74,22 +65,22 @@ Clock check: OK, within 0s of Kalshi's server clock
   not opened Denver Broncos @ Las Vegas Raiders: open-pick limit (15) reached
   not opened New Orleans Saints @ Tampa Bay Buccaneers: open-pick limit (15) reached
   not opened Xavier Musketeers @ Marquette Golden Eagles: open-pick limit (15) reached
-  not opened Alaska vs Augustana: open-pick limit (15) reached
-  not opened San Francisco vs George Washington: open-pick limit (15) reached
   not opened Toronto vs Houston: open-pick limit (15) reached
+  not opened San Francisco vs George Washington: open-pick limit (15) reached
+  not opened Alaska vs Augustana: open-pick limit (15) reached
   not opened William & Mary vs Loyola Maryland: open-pick limit (15) reached
   not opened Ottawa vs Chicago: open-pick limit (15) reached
   not opened North Florida vs SIU Edwardsville: open-pick limit (15) reached
   not opened Atlanta Falcons @ Washington Commanders: open-pick limit (15) reached
-  not opened Oregon St. vs Ball St.: open-pick limit (15) reached
   not opened Dallas vs Chicago: open-pick limit (15) reached
+  not opened Oregon St. vs Ball St.: open-pick limit (15) reached
   not opened NC State Wolfpack @ Ole Miss Rebels: open-pick limit (15) reached
   not opened New York Jets @ Arizona Cardinals: open-pick limit (15) reached
   not opened Detroit vs Boston: open-pick limit (15) reached
-  not opened Florida Atlantic vs Colorado St.: open-pick limit (15) reached
   not opened Pittsburgh vs Louisville: open-pick limit (15) reached
   not opened Villanova Wildcats @ Creighton Bluejays: open-pick limit (15) reached
   not opened Seattle Redhawks @ Washington St Cougars: open-pick limit (15) reached
+  not opened Florida Atlantic vs Colorado St.: open-pick limit (15) reached
   not opened Sacred Heart vs Dartmouth: open-pick limit (15) reached
   not opened USC vs Duke: open-pick limit (15) reached
   not opened Dallas Cowboys @ Los Angeles Rams: open-pick limit (15) reached
@@ -111,37 +102,4 @@ Clock check: OK, within 0s of Kalshi's server clock
   not opened Virginia vs UConn: open-pick limit (15) reached
   not opened Tampa Bay Lightning @ Toronto Maple Leafs: open-pick limit (15) reached
   not opened Winnipeg vs Dallas: open-pick limit (15) reached
-NEW PICKS (6)
-
-Sat 12/19 01:00 PM HST (estimated from Kalshi)
-[NCAA Women's Basketball] Siena to beat Merrimack
-Favorite. Kalshi prices give Siena 86%.
-Paper: buy YES on "Siena" at 87¢, 11 contracts ($9.66). Pays $11.00 if Siena wins.
-
-Sun 12/20 06:00 AM HST (estimated from Kalshi)
-[NCAA Women's Basketball] North Dakota St. to beat Saint Louis
-Favorite. Kalshi prices give North Dakota St. 84%.
-Paper: buy NO on "Saint Louis" (same as backing North Dakota St.) at 84¢, 11 contracts ($9.34). Pays $11.00 if North Dakota St. wins.
-
-Sun 12/20 07:00 AM HST (estimated from Kalshi)
-[NCAA Women's Basketball] Richmond to beat Charleston
-Favorite. Kalshi prices give Richmond 85%.
-Paper: buy YES on "Richmond" at 86¢, 11 contracts ($9.55). Pays $11.00 if Richmond wins.
-
-Sun 12/20 08:00 AM HST (estimated from Kalshi)
-[NCAA Women's Basketball] Samford to beat Tennessee-Martin
-Favorite. Kalshi prices give Samford 83%.
-Paper: buy YES on "Samford" at 85¢, 11 contracts ($9.45). Pays $11.00 if Samford wins.
-
-Sun 12/20 09:00 AM HST (estimated from Kalshi)
-[NCAA Women's Basketball] Jacksonville St. to beat Presbyterian
-Favorite. Kalshi prices give Jacksonville St. 87%.
-Paper: buy YES on "Jacksonville St." at 89¢, 11 contracts ($9.87). Pays $11.00 if Jacksonville St. wins.
-
-Sun 12/20 02:00 PM HST (estimated from Kalshi)
-[NCAA Men's Basketball] Arizona St. to beat San Diego
-Favorite. Kalshi prices give Arizona St. 86%.
-Paper: buy YES on "Arizona St." at 85¢, 11 contracts ($9.45). Pays $11.00 if Arizona St. wins.
-
-https://seed808.github.io/kalshi-bot/
-Sat 12/19 12:21 PM HST | pick mode | 174 games matched, 6 new pick(s), 15 open, 19 skipped
+Sat 12/19 12:32 PM HST | pick mode | 171 games matched, 0 new pick(s), 15 open, 19 skipped
