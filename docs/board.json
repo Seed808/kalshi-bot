@@ -1,612 +1,7 @@
 {
- "updated": "2026-12-18T23:11:06.223239+00:00",
+ "updated": "2026-12-19T00:26:36.689926+00:00",
  "mode": "picks",
  "board": [
-  {
-   "series": "KXNCAAMBGAME",
-   "event_ticker": "KXNCAAMBGAME-26DEC18NHCSTON",
-   "matchup": "New Haven Chargers @ Stony Brook Seawolves",
-   "start": "2026-12-18T23:30:00+00:00",
-   "books": 5,
-   "odds_age_min": 958.85110615,
-   "sides": [
-    {
-     "name": "Stony Brook Seawolves",
-     "fair": 0.9076159757945303,
-     "ask": 0.93
-    },
-    {
-     "name": "New Haven Chargers",
-     "fair": 0.09238402420546958,
-     "ask": 0.08
-    }
-   ],
-   "pick": null,
-   "why": "priced 93\u00a2: risks $10 to win too little",
-   "source": "sportsbooks",
-   "three_way": false
-  },
-  {
-   "series": "KXNCAAMBGAME",
-   "event_ticker": "KXNCAAMBGAME-26DEC18BINGNIAG",
-   "matchup": "Binghamton Bearcats @ Niagara Purple Eagles",
-   "start": "2026-12-18T23:30:00+00:00",
-   "books": 5,
-   "odds_age_min": 958.85110615,
-   "sides": [
-    {
-     "name": "Niagara Purple Eagles",
-     "fair": 0.5573455917508396,
-     "ask": 0.62
-    },
-    {
-     "name": "Binghamton Bearcats",
-     "fair": 0.44265440824916036,
-     "ask": 0.38
-    }
-   ],
-   "pick": {
-    "team": "Niagara Purple Eagles",
-    "type": "favorite",
-    "prob": 0.5573455917508396,
-    "price": 0.62,
-    "contracts": null,
-    "status": "blocked"
-   },
-   "why": "open-pick limit (15) reached",
-   "source": "sportsbooks",
-   "three_way": false
-  },
-  {
-   "series": "KXNCAAMBGAME",
-   "event_ticker": "KXNCAAMBGAME-26DEC18FDULMD",
-   "matchup": "Loyola Maryland vs FDU",
-   "start": "2026-12-19T00:00:00+00:00",
-   "books": 0,
-   "odds_age_min": null,
-   "sides": [
-    {
-     "name": "Loyola Maryland",
-     "fair": 0.475,
-     "ask": 0.48
-    },
-    {
-     "name": "FDU",
-     "fair": 0.525,
-     "ask": 0.53
-    }
-   ],
-   "pick": null,
-   "why": "under 55% win chance, too close to call",
-   "source": "kalshi",
-   "three_way": false
-  },
-  {
-   "series": "KXNCAAMBGAME",
-   "event_ticker": "KXNCAAMBGAME-26DEC18UNCOCOFC",
-   "matchup": "Northern Colorado vs Charleston",
-   "start": "2026-12-19T00:00:00+00:00",
-   "books": 0,
-   "odds_age_min": null,
-   "sides": [
-    {
-     "name": "Northern Colorado",
-     "fair": 0.13366336633663367,
-     "ask": 0.13
-    },
-    {
-     "name": "Charleston",
-     "fair": 0.8663366336633663,
-     "ask": 0.87
-    }
-   ],
-   "pick": null,
-   "why": "underdog under 15%: a long shot, not a pick",
-   "source": "kalshi",
-   "three_way": false
-  },
-  {
-   "series": "KXNCAAMBGAME",
-   "event_ticker": "KXNCAAMBGAME-26DEC18SDSTEKY",
-   "matchup": "South Dakota St Jackrabbits @ Eastern Kentucky Colonels",
-   "start": "2026-12-19T00:00:00+00:00",
-   "books": 8,
-   "odds_age_min": 958.65110615,
-   "sides": [
-    {
-     "name": "South Dakota St Jackrabbits",
-     "fair": 0.59041250371485,
-     "ask": 0.6
-    },
-    {
-     "name": "Eastern Kentucky Colonels",
-     "fair": 0.40958749628515,
-     "ask": 0.41
-    }
-   ],
-   "pick": {
-    "team": "South Dakota St Jackrabbits",
-    "type": "favorite",
-    "prob": 0.59041250371485,
-    "price": 0.6,
-    "contracts": null,
-    "status": "blocked"
-   },
-   "why": "open-pick limit (15) reached",
-   "source": "sportsbooks",
-   "three_way": false
-  },
-  {
-   "series": "KXNCAAMBGAME",
-   "event_ticker": "KXNCAAMBGAME-26DEC18LMCSPC",
-   "matchup": "Le Moyne Dolphins @ Saint Peter's Peacocks",
-   "start": "2026-12-19T00:00:00+00:00",
-   "books": 5,
-   "odds_age_min": 958.85110615,
-   "sides": [
-    {
-     "name": "Saint Peter's Peacocks",
-     "fair": 0.6613775092305231,
-     "ask": 0.67
-    },
-    {
-     "name": "Le Moyne Dolphins",
-     "fair": 0.3386224907694769,
-     "ask": 0.34
-    }
-   ],
-   "pick": {
-    "team": "Saint Peter's Peacocks",
-    "type": "favorite",
-    "prob": 0.6613775092305231,
-    "price": 0.67,
-    "contracts": null,
-    "status": "blocked"
-   },
-   "why": "open-pick limit (15) reached",
-   "source": "sportsbooks",
-   "three_way": false
-  },
-  {
-   "series": "KXNCAAMBGAME",
-   "event_ticker": "KXNCAAMBGAME-26DEC18SIUEVALP",
-   "matchup": "SIU-Edwardsville Cougars @ Valparaiso Beacons",
-   "start": "2026-12-19T00:00:00+00:00",
-   "books": 8,
-   "odds_age_min": 958.65110615,
-   "sides": [
-    {
-     "name": "Valparaiso Beacons",
-     "fair": 0.8675253481716794,
-     "ask": 0.88
-    },
-    {
-     "name": "SIU-Edwardsville Cougars",
-     "fair": 0.13247465182832063,
-     "ask": 0.13
-    }
-   ],
-   "pick": null,
-   "why": "underdog under 15%: a long shot, not a pick",
-   "source": "sportsbooks",
-   "three_way": false
-  },
-  {
-   "series": "KXNCAAMBGAME",
-   "event_ticker": "KXNCAAMBGAME-26DEC18CAMPECU",
-   "matchup": "Campbell Fighting Camels @ East Carolina Pirates",
-   "start": "2026-12-19T00:00:00+00:00",
-   "books": 6,
-   "odds_age_min": 959.1261061499999,
-   "sides": [
-    {
-     "name": "East Carolina Pirates",
-     "fair": 0.5091628858801921,
-     "ask": 0.49
-    },
-    {
-     "name": "Campbell Fighting Camels",
-     "fair": 0.49083711411980796,
-     "ask": 0.52
-    }
-   ],
-   "pick": null,
-   "why": "under 55% win chance, too close to call",
-   "source": "sportsbooks",
-   "three_way": false
-  },
-  {
-   "series": "KXNCAAMBGAME",
-   "event_ticker": "KXNCAAMBGAME-26DEC18WMRICH",
-   "matchup": "William & Mary Tribe @ Richmond Spiders",
-   "start": "2026-12-19T00:00:00+00:00",
-   "books": 8,
-   "odds_age_min": 958.65110615,
-   "sides": [
-    {
-     "name": "William & Mary Tribe",
-     "fair": 0.294242734099128,
-     "ask": 0.3
-    },
-    {
-     "name": "Richmond Spiders",
-     "fair": 0.7057572659008721,
-     "ask": 0.71
-    }
-   ],
-   "pick": {
-    "team": "Richmond Spiders",
-    "type": "favorite",
-    "prob": 0.7057572659008721,
-    "price": 0.71,
-    "contracts": null,
-    "status": "blocked"
-   },
-   "why": "open-pick limit (15) reached",
-   "source": "sportsbooks",
-   "three_way": false
-  },
-  {
-   "series": "KXNCAAMBGAME",
-   "event_ticker": "KXNCAAMBGAME-26DEC18GASTPITT",
-   "matchup": "Georgia St Panthers @ Pittsburgh Panthers",
-   "start": "2026-12-19T00:00:00+00:00",
-   "books": 7,
-   "odds_age_min": 958.45110615,
-   "sides": [
-    {
-     "name": "Pittsburgh Panthers",
-     "fair": 0.9341410527819399,
-     "ask": 0.97
-    },
-    {
-     "name": "Georgia St Panthers",
-     "fair": 0.06585894721806011,
-     "ask": 0.04
-    }
-   ],
-   "pick": null,
-   "why": "underdog under 15%: a long shot, not a pick",
-   "source": "sportsbooks",
-   "three_way": false
-  },
-  {
-   "series": "KXNCAAMBGAME",
-   "event_ticker": "KXNCAAMBGAME-26DEC18DAVDRKE",
-   "matchup": "Drake Bulldogs @ Davidson Wildcats",
-   "start": "2026-12-19T00:00:00+00:00",
-   "books": 8,
-   "odds_age_min": 958.65110615,
-   "sides": [
-    {
-     "name": "Drake Bulldogs",
-     "fair": 0.3866136204007441,
-     "ask": 0.39
-    },
-    {
-     "name": "Davidson Wildcats",
-     "fair": 0.6133863795992559,
-     "ask": 0.61
-    }
-   ],
-   "pick": {
-    "team": "Davidson Wildcats",
-    "type": "favorite",
-    "prob": 0.6133863795992559,
-    "price": 0.61,
-    "contracts": null,
-    "status": "blocked"
-   },
-   "why": "open-pick limit (15) reached",
-   "source": "sportsbooks",
-   "three_way": false
-  },
-  {
-   "series": "KXNCAAWBGAME",
-   "event_ticker": "KXNCAAWBGAME-26DEC18MRSTSHU",
-   "matchup": "Sacred Heart vs Marist",
-   "start": "2026-12-19T00:00:00+00:00",
-   "books": 0,
-   "odds_age_min": null,
-   "sides": [
-    {
-     "name": "Sacred Heart",
-     "fair": 0.601010101010101,
-     "ask": 0.6
-    },
-    {
-     "name": "Marist",
-     "fair": 0.398989898989899,
-     "ask": 0.4
-    }
-   ],
-   "pick": {
-    "team": "Sacred Heart",
-    "type": "favorite",
-    "prob": 0.601010101010101,
-    "price": 0.6,
-    "contracts": null,
-    "status": "blocked"
-   },
-   "why": "open-pick limit (15) reached",
-   "source": "kalshi",
-   "three_way": false
-  },
-  {
-   "series": "KXNCAAWBGAME",
-   "event_ticker": "KXNCAAWBGAME-26DEC18EVANDRKE",
-   "matchup": "Evansville vs Drake",
-   "start": "2026-12-19T00:00:00+00:00",
-   "books": 0,
-   "odds_age_min": null,
-   "sides": [
-    {
-     "name": "Evansville",
-     "fair": 0.045,
-     "ask": 0.05
-    },
-    {
-     "name": "Drake",
-     "fair": 0.955,
-     "ask": 0.96
-    }
-   ],
-   "pick": null,
-   "why": "underdog under 15%: a long shot, not a pick",
-   "source": "kalshi",
-   "three_way": false
-  },
-  {
-   "series": "KXNCAAWBGAME",
-   "event_ticker": "KXNCAAWBGAME-26DEC18NEOMNIU",
-   "matchup": "Northern Illinois vs Omaha",
-   "start": "2026-12-19T00:00:00+00:00",
-   "books": 0,
-   "odds_age_min": null,
-   "sides": [
-    {
-     "name": "Northern Illinois",
-     "fair": 0.5555555555555556,
-     "ask": 0.56
-    },
-    {
-     "name": "Omaha",
-     "fair": 0.4444444444444445,
-     "ask": 0.45
-    }
-   ],
-   "pick": {
-    "team": "Northern Illinois",
-    "type": "favorite",
-    "prob": 0.5555555555555556,
-    "price": 0.56,
-    "contracts": null,
-    "status": "blocked"
-   },
-   "why": "open-pick limit (15) reached",
-   "source": "kalshi",
-   "three_way": false
-  },
-  {
-   "series": "KXNCAAWBGAME",
-   "event_ticker": "KXNCAAWBGAME-26DEC18EMUPFW",
-   "matchup": "Purdue Fort Wayne vs Eastern Michigan",
-   "start": "2026-12-19T00:00:00+00:00",
-   "books": 0,
-   "odds_age_min": null,
-   "sides": [
-    {
-     "name": "Purdue Fort Wayne",
-     "fair": 0.435,
-     "ask": 0.44
-    },
-    {
-     "name": "Eastern Michigan",
-     "fair": 0.565,
-     "ask": 0.57
-    }
-   ],
-   "pick": {
-    "team": "Eastern Michigan",
-    "type": "favorite",
-    "prob": 0.565,
-    "price": 0.57,
-    "contracts": null,
-    "status": "blocked"
-   },
-   "why": "open-pick limit (15) reached",
-   "source": "kalshi",
-   "three_way": false
-  },
-  {
-   "series": "KXNBAGAME",
-   "event_ticker": "KXNBAGAME-26DEC18LACMIA",
-   "matchup": "Los Angeles Clippers @ Miami Heat",
-   "start": "2026-12-19T00:10:00+00:00",
-   "books": 9,
-   "odds_age_min": 958.4698902166667,
-   "sides": [
-    {
-     "name": "Miami Heat",
-     "fair": 0.7877313224788127,
-     "ask": 0.79
-    },
-    {
-     "name": "Los Angeles Clippers",
-     "fair": 0.21226867752118736,
-     "ask": 0.22
-    }
-   ],
-   "pick": {
-    "team": "Miami Heat",
-    "type": "favorite",
-    "prob": 0.8033879380212978,
-    "price": 0.79,
-    "contracts": 12,
-    "status": "open"
-   },
-   "why": null,
-   "source": "sportsbooks",
-   "three_way": false
-  },
-  {
-   "series": "KXNBAGAME",
-   "event_ticker": "KXNBAGAME-26DEC18GSWTOR",
-   "matchup": "Golden State Warriors @ Toronto Raptors",
-   "start": "2026-12-19T00:10:00+00:00",
-   "books": 8,
-   "odds_age_min": 958.5282235500001,
-   "sides": [
-    {
-     "name": "Toronto Raptors",
-     "fair": 0.509039349965643,
-     "ask": 0.41
-    },
-    {
-     "name": "Golden State Warriors",
-     "fair": 0.49096065003435696,
-     "ask": 0.6
-    }
-   ],
-   "pick": null,
-   "why": "under 55% win chance, too close to call",
-   "source": "sportsbooks",
-   "three_way": false
-  },
-  {
-   "series": "KXNBAGAME",
-   "event_ticker": "KXNBAGAME-26DEC18NYKWAS",
-   "matchup": "New York Knicks @ Washington Wizards",
-   "start": "2026-12-19T00:10:00+00:00",
-   "books": 9,
-   "odds_age_min": 958.4698902166667,
-   "sides": [
-    {
-     "name": "Washington Wizards",
-     "fair": 0.30355865434054663,
-     "ask": 0.25
-    },
-    {
-     "name": "New York Knicks",
-     "fair": 0.6964413456594534,
-     "ask": 0.76
-    }
-   ],
-   "pick": {
-    "team": "New York Knicks",
-    "type": "favorite",
-    "prob": 0.6964413456594534,
-    "price": 0.76,
-    "contracts": null,
-    "status": "blocked"
-   },
-   "why": "open-pick limit (15) reached",
-   "source": "sportsbooks",
-   "three_way": false
-  },
-  {
-   "series": "KXNBAGAME",
-   "event_ticker": "KXNBAGAME-26DEC18OKCCHA",
-   "matchup": "Oklahoma City Thunder @ Charlotte Hornets",
-   "start": "2026-12-19T00:10:00+00:00",
-   "books": 9,
-   "odds_age_min": 958.4698902166667,
-   "sides": [
-    {
-     "name": "Oklahoma City Thunder",
-     "fair": 0.6078152032225541,
-     "ask": 0.61
-    },
-    {
-     "name": "Charlotte Hornets",
-     "fair": 0.3921847967774459,
-     "ask": 0.4
-    }
-   ],
-   "pick": null,
-   "why": "the upset coin picked the underdog, but it isn't a clear value bet",
-   "source": "sportsbooks",
-   "three_way": false
-  },
-  {
-   "series": "KXNHLGAME",
-   "event_ticker": "KXNHLGAME-26DEC18NSHNYR",
-   "matchup": "Nashville Predators @ New York Rangers",
-   "start": "2026-12-19T00:10:00+00:00",
-   "books": 9,
-   "odds_age_min": 958.4540722,
-   "sides": [
-    {
-     "name": "New York Rangers",
-     "fair": 0.49178596939264696,
-     "ask": 0.47
-    },
-    {
-     "name": "Nashville Predators",
-     "fair": 0.508214030607353,
-     "ask": 0.54
-    }
-   ],
-   "pick": null,
-   "why": "under 55% win chance, too close to call",
-   "source": "sportsbooks",
-   "three_way": false
-  },
-  {
-   "series": "KXNHLGAME",
-   "event_ticker": "KXNHLGAME-26DEC18SEAPIT",
-   "matchup": "Seattle Kraken @ Pittsburgh Penguins",
-   "start": "2026-12-19T00:10:00+00:00",
-   "books": 9,
-   "odds_age_min": 958.4540722,
-   "sides": [
-    {
-     "name": "Seattle Kraken",
-     "fair": 0.37448660903682707,
-     "ask": 0.37
-    },
-    {
-     "name": "Pittsburgh Penguins",
-     "fair": 0.6255133909631729,
-     "ask": 0.64
-    }
-   ],
-   "pick": null,
-   "why": "the upset coin picked the underdog, but it isn't a clear value bet",
-   "source": "sportsbooks",
-   "three_way": false
-  },
-  {
-   "series": "KXNHLGAME",
-   "event_ticker": "KXNHLGAME-26DEC18DETPHI",
-   "matchup": "Detroit Red Wings @ Philadelphia Flyers",
-   "start": "2026-12-19T00:10:00+00:00",
-   "books": 9,
-   "odds_age_min": 958.4540722,
-   "sides": [
-    {
-     "name": "Philadelphia Flyers",
-     "fair": 0.601513366786876,
-     "ask": 0.59
-    },
-    {
-     "name": "Detroit Red Wings",
-     "fair": 0.39848663321312405,
-     "ask": 0.42
-    }
-   ],
-   "pick": {
-    "team": "Philadelphia Flyers",
-    "type": "favorite",
-    "prob": 0.601513366786876,
-    "price": 0.59,
-    "contracts": null,
-    "status": "blocked"
-   },
-   "why": "open-pick limit (15) reached",
-   "source": "sportsbooks",
-   "three_way": false
-  },
   {
    "series": "KXNCAAMBGAME",
    "event_ticker": "KXNCAAMBGAME-26DEC18MVSUTULN",
@@ -617,13 +12,13 @@
    "sides": [
     {
      "name": "Tulane",
-     "fair": 0.885,
-     "ask": 0.89
+     "fair": 0.875,
+     "ask": 0.88
     },
     {
      "name": "Mississippi Valley St.",
-     "fair": 0.11499999999999999,
-     "ask": 0.12
+     "fair": 0.125,
+     "ask": 0.13
     }
    ],
    "pick": null,
@@ -637,16 +32,16 @@
    "matchup": "South Carolina St Bulldogs @ Wichita St Shockers",
    "start": "2026-12-19T00:30:00+00:00",
    "books": 2,
-   "odds_age_min": 958.52610615,
+   "odds_age_min": 0.8313419833333334,
    "sides": [
     {
      "name": "Wichita St Shockers",
-     "fair": 0.9719963037950707,
+     "fair": 0.9618037700419649,
      "ask": 0.99
     },
     {
      "name": "South Carolina St Bulldogs",
-     "fair": 0.028003696204929346,
+     "fair": 0.038196229958035066,
      "ask": 0.02
     }
    ],
@@ -656,21 +51,45 @@
    "three_way": false
   },
   {
+   "series": "KXNCAAWBGAME",
+   "event_ticker": "KXNCAAWBGAME-26DEC18COPPSMU",
+   "matchup": "SMU vs Coppin St.",
+   "start": "2026-12-19T00:30:00+00:00",
+   "books": 0,
+   "odds_age_min": null,
+   "sides": [
+    {
+     "name": "SMU",
+     "fair": 0.985,
+     "ask": 0.99
+    },
+    {
+     "name": "Coppin St.",
+     "fair": 0.015,
+     "ask": 0.02
+    }
+   ],
+   "pick": null,
+   "why": "priced 99\u00a2: risks $10 to win too little",
+   "source": "kalshi",
+   "three_way": false
+  },
+  {
    "series": "KXNBAGAME",
    "event_ticker": "KXNBAGAME-26DEC18CLEDET",
    "matchup": "Cleveland Cavaliers @ Detroit Pistons",
    "start": "2026-12-19T00:40:00+00:00",
    "books": 8,
-   "odds_age_min": 958.5282235500001,
+   "odds_age_min": 0.6188009999999999,
    "sides": [
     {
      "name": "Detroit Pistons",
-     "fair": 0.5042527968764622,
+     "fair": 0.49957549772390286,
      "ask": 0.5
     },
     {
      "name": "Cleveland Cavaliers",
-     "fair": 0.4957472031235378,
+     "fair": 0.5004245022760971,
      "ask": 0.51
     }
    ],
@@ -685,24 +104,24 @@
    "matchup": "Orlando Magic @ Brooklyn Nets",
    "start": "2026-12-19T00:40:00+00:00",
    "books": 9,
-   "odds_age_min": 958.4698902166667,
+   "odds_age_min": 0.7021343333333333,
    "sides": [
     {
      "name": "Orlando Magic",
-     "fair": 0.5711168442176362,
-     "ask": 0.6
+     "fair": 0.5834960443717061,
+     "ask": 0.57
     },
     {
      "name": "Brooklyn Nets",
-     "fair": 0.4288831557823638,
-     "ask": 0.41
+     "fair": 0.41650395562829395,
+     "ask": 0.43
     }
    ],
    "pick": {
     "team": "Orlando Magic",
     "type": "favorite",
-    "prob": 0.5711168442176362,
-    "price": 0.6,
+    "prob": 0.5834960443717061,
+    "price": 0.57,
     "contracts": null,
     "status": "blocked"
    },
@@ -716,17 +135,17 @@
    "matchup": "Utah Jazz @ Boston Celtics",
    "start": "2026-12-19T00:40:00+00:00",
    "books": 9,
-   "odds_age_min": 958.4698902166667,
+   "odds_age_min": 0.7021343333333333,
    "sides": [
     {
      "name": "Utah Jazz",
-     "fair": 0.16928781954335836,
-     "ask": 0.18
+     "fair": 0.17623320480976717,
+     "ask": 0.17
     },
     {
      "name": "Boston Celtics",
-     "fair": 0.8307121804566415,
-     "ask": 0.83
+     "fair": 0.8237667951902328,
+     "ask": 0.84
     }
    ],
    "pick": {
@@ -747,17 +166,17 @@
    "matchup": "Montr\u00e9al Canadiens @ Buffalo Sabres",
    "start": "2026-12-19T00:40:00+00:00",
    "books": 9,
-   "odds_age_min": 958.4540722,
+   "odds_age_min": 0.5040574833333333,
    "sides": [
     {
      "name": "Montr\u00e9al Canadiens",
-     "fair": 0.5242288145341162,
-     "ask": 0.53
+     "fair": 0.5319452455813081,
+     "ask": 0.54
     },
     {
      "name": "Buffalo Sabres",
-     "fair": 0.47577118546588376,
-     "ask": 0.48
+     "fair": 0.468054754418692,
+     "ask": 0.47
     }
    ],
    "pick": null,
@@ -770,24 +189,24 @@
    "event_ticker": "KXNCAAMBGAME-26DEC18UNISIU",
    "matchup": "Northern Iowa Panthers @ Southern Illinois Salukis",
    "start": "2026-12-19T01:00:00+00:00",
-   "books": 8,
-   "odds_age_min": 958.65110615,
+   "books": 9,
+   "odds_age_min": 0.39800865,
    "sides": [
     {
      "name": "Northern Iowa Panthers",
-     "fair": 0.2565502455227557,
+     "fair": 0.25362777269317277,
      "ask": 0.25
     },
     {
      "name": "Southern Illinois Salukis",
-     "fair": 0.7434497544772443,
+     "fair": 0.7463722273068272,
      "ask": 0.76
     }
    ],
    "pick": {
     "team": "Southern Illinois Salukis",
     "type": "favorite",
-    "prob": 0.7434497544772443,
+    "prob": 0.7463722273068272,
     "price": 0.76,
     "contracts": null,
     "status": "blocked"
@@ -801,29 +220,22 @@
    "event_ticker": "KXNCAAMBGAME-26DEC18BELBRAD",
    "matchup": "Belmont Bruins @ Bradley Braves",
    "start": "2026-12-19T01:00:00+00:00",
-   "books": 8,
-   "odds_age_min": 958.65110615,
+   "books": 9,
+   "odds_age_min": 0.39800865,
    "sides": [
     {
      "name": "Bradley Braves",
-     "fair": 0.425931825857607,
-     "ask": 0.43
+     "fair": 0.46041784977740075,
+     "ask": 0.46
     },
     {
      "name": "Belmont Bruins",
-     "fair": 0.574068174142393,
-     "ask": 0.57
+     "fair": 0.5395821502225993,
+     "ask": 0.54
     }
    ],
-   "pick": {
-    "team": "Belmont Bruins",
-    "type": "favorite",
-    "prob": 0.574068174142393,
-    "price": 0.57,
-    "contracts": null,
-    "status": "blocked"
-   },
-   "why": "open-pick limit (15) reached",
+   "pick": null,
+   "why": "under 55% win chance, too close to call",
    "source": "sportsbooks",
    "three_way": false
   },
@@ -832,24 +244,24 @@
    "event_ticker": "KXNCAAMBGAME-26DEC18UTUUCRV",
    "matchup": "Utah Tech Trailblazers @ UC Riverside Highlanders",
    "start": "2026-12-19T01:00:00+00:00",
-   "books": 8,
-   "odds_age_min": 958.65110615,
+   "books": 9,
+   "odds_age_min": 0.39800865,
    "sides": [
     {
      "name": "Utah Tech Trailblazers",
-     "fair": 0.3744857733715637,
+     "fair": 0.3688402858316451,
      "ask": 0.37
     },
     {
      "name": "UC Riverside Highlanders",
-     "fair": 0.6255142266284364,
+     "fair": 0.6311597141683549,
      "ask": 0.64
     }
    ],
    "pick": {
     "team": "UC Riverside Highlanders",
     "type": "favorite",
-    "prob": 0.6255142266284364,
+    "prob": 0.6311597141683549,
     "price": 0.64,
     "contracts": null,
     "status": "blocked"
@@ -863,25 +275,25 @@
    "event_ticker": "KXNCAAMBGAME-26DEC18HPLSU",
    "matchup": "High Point Panthers @ LSU Tigers",
    "start": "2026-12-19T01:00:00+00:00",
-   "books": 5,
-   "odds_age_min": 958.85110615,
+   "books": 7,
+   "odds_age_min": 0.39800865,
    "sides": [
     {
      "name": "LSU Tigers",
-     "fair": 0.7791676016824336,
-     "ask": 0.75
+     "fair": 0.7608856939323675,
+     "ask": 0.77
     },
     {
      "name": "High Point Panthers",
-     "fair": 0.22083239831756635,
-     "ask": 0.26
+     "fair": 0.23911430606763254,
+     "ask": 0.24
     }
    ],
    "pick": {
     "team": "LSU Tigers",
     "type": "favorite",
-    "prob": 0.7791676016824336,
-    "price": 0.75,
+    "prob": 0.7608856939323675,
+    "price": 0.77,
     "contracts": null,
     "status": "blocked"
    },
@@ -894,17 +306,17 @@
    "event_ticker": "KXNCAAMBGAME-26DEC18UALRKSU",
    "matchup": "Arkansas-Little Rock Trojans @ Kansas St Wildcats",
    "start": "2026-12-19T01:00:00+00:00",
-   "books": 8,
-   "odds_age_min": 958.65110615,
+   "books": 9,
+   "odds_age_min": 0.39800865,
    "sides": [
     {
      "name": "Arkansas-Little Rock Trojans",
-     "fair": 0.11448222139218193,
+     "fair": 0.11825062973726069,
      "ask": 0.1
     },
     {
      "name": "Kansas St Wildcats",
-     "fair": 0.885517778607818,
+     "fair": 0.8817493702627393,
      "ask": 0.9
     }
    ],
@@ -930,49 +342,25 @@
    "sides": [
     {
      "name": "Pacific",
-     "fair": 0.698019801980198,
+     "fair": 0.6995073891625616,
      "ask": 0.7
     },
     {
      "name": "Nevada",
-     "fair": 0.30198019801980197,
+     "fair": 0.30049261083743845,
      "ask": 0.3
     }
    ],
    "pick": {
     "team": "Pacific",
     "type": "favorite",
-    "prob": 0.698019801980198,
+    "prob": 0.6995073891625616,
     "price": 0.7,
     "contracts": null,
     "status": "blocked"
    },
    "why": "open-pick limit (15) reached",
    "source": "kalshi",
-   "three_way": false
-  },
-  {
-   "series": "KXNCAAFGAME",
-   "event_ticker": "KXNCAAFGAME-26DEC18INDBYU",
-   "matchup": "Indiana Hoosiers @ BYU Cougars",
-   "start": "2026-12-19T01:00:00+00:00",
-   "books": 8,
-   "odds_age_min": 958.3715404666666,
-   "sides": [
-    {
-     "name": "Indiana Hoosiers",
-     "fair": 0.5178224291926505,
-     "ask": 0.48
-    },
-    {
-     "name": "BYU Cougars",
-     "fair": 0.4821775708073494,
-     "ask": 0.52
-    }
-   ],
-   "pick": null,
-   "why": "under 55% win chance, too close to call",
-   "source": "sportsbooks",
    "three_way": false
   },
   {
@@ -985,20 +373,20 @@
    "sides": [
     {
      "name": "Alaska",
-     "fair": 0.2760416666666667,
-     "ask": 0.29
+     "fair": 0.28125000000000006,
+     "ask": 0.3
     },
     {
      "name": "Augustana",
-     "fair": 0.7239583333333334,
-     "ask": 0.72
+     "fair": 0.71875,
+     "ask": 0.7
     }
    ],
    "pick": {
     "team": "Augustana",
     "type": "favorite",
-    "prob": 0.7239583333333334,
-    "price": 0.72,
+    "prob": 0.71875,
+    "price": 0.7,
     "contracts": null,
     "status": "blocked"
    },
@@ -1012,16 +400,16 @@
    "matchup": "Sacramento Kings @ New Orleans Pelicans",
    "start": "2026-12-19T01:10:00+00:00",
    "books": 9,
-   "odds_age_min": 958.4698902166667,
+   "odds_age_min": 0.7021343333333333,
    "sides": [
     {
      "name": "Sacramento Kings",
-     "fair": 0.2602999425647117,
+     "fair": 0.27335139570447475,
      "ask": 0.27
     },
     {
      "name": "New Orleans Pelicans",
-     "fair": 0.7397000574352884,
+     "fair": 0.7266486042955252,
      "ask": 0.74
     }
    ],
@@ -1035,18 +423,18 @@
    "event_ticker": "KXNBAGAME-26DEC18LALMIN",
    "matchup": "Los Angeles Lakers @ Minnesota Timberwolves",
    "start": "2026-12-19T01:10:00+00:00",
-   "books": 9,
-   "odds_age_min": 958.4698902166667,
+   "books": 8,
+   "odds_age_min": 0.6188009999999999,
    "sides": [
     {
      "name": "Minnesota Timberwolves",
-     "fair": 0.5457515278185523,
-     "ask": 0.55
+     "fair": 0.5172077470734261,
+     "ask": 0.52
     },
     {
      "name": "Los Angeles Lakers",
-     "fair": 0.45424847218144776,
-     "ask": 0.45
+     "fair": 0.48279225292657396,
+     "ask": 0.49
     }
    ],
    "pick": null,
@@ -1060,16 +448,16 @@
    "matchup": "Houston Rockets @ Memphis Grizzlies",
    "start": "2026-12-19T01:10:00+00:00",
    "books": 9,
-   "odds_age_min": 958.4698902166667,
+   "odds_age_min": 0.7021343333333333,
    "sides": [
     {
      "name": "Memphis Grizzlies",
-     "fair": 0.3959395998880793,
+     "fair": 0.3459193475720365,
      "ask": 0.34
     },
     {
      "name": "Houston Rockets",
-     "fair": 0.6040604001119206,
+     "fair": 0.6540806524279634,
      "ask": 0.67
     }
    ],
@@ -1091,16 +479,16 @@
    "matchup": "Chicago Bulls @ San Antonio Spurs",
    "start": "2026-12-19T01:10:00+00:00",
    "books": 9,
-   "odds_age_min": 958.4698902166667,
+   "odds_age_min": 0.7021343333333333,
    "sides": [
     {
      "name": "San Antonio Spurs",
-     "fair": 0.8228279688600982,
+     "fair": 0.8228917874318897,
      "ask": 0.83
     },
     {
      "name": "Chicago Bulls",
-     "fair": 0.17717203113990176,
+     "fair": 0.17710821256811024,
      "ask": 0.18
     }
    ],
@@ -1122,28 +510,59 @@
    "matchup": "Phoenix Suns @ Milwaukee Bucks",
    "start": "2026-12-19T01:10:00+00:00",
    "books": 9,
-   "odds_age_min": 958.4698902166667,
+   "odds_age_min": 0.7021343333333333,
    "sides": [
     {
      "name": "Phoenix Suns",
-     "fair": 0.6839342916202618,
-     "ask": 0.68
+     "fair": 0.7018763696051389,
+     "ask": 0.71
     },
     {
      "name": "Milwaukee Bucks",
-     "fair": 0.31606570837973824,
-     "ask": 0.32
+     "fair": 0.29812363039486117,
+     "ask": 0.29
     }
    ],
    "pick": {
     "team": "Phoenix Suns",
     "type": "favorite",
-    "prob": 0.6839342916202618,
-    "price": 0.68,
+    "prob": 0.7018763696051389,
+    "price": 0.71,
     "contracts": null,
     "status": "blocked"
    },
    "why": "open-pick limit (15) reached",
+   "source": "sportsbooks",
+   "three_way": false
+  },
+  {
+   "series": "KXNBAGAME",
+   "event_ticker": "KXNBAGAME-26DEC18LACMIA",
+   "matchup": "Los Angeles Clippers @ Miami Heat",
+   "start": "2026-12-19T01:10:00+00:00",
+   "books": 9,
+   "odds_age_min": 0.7021343333333333,
+   "sides": [
+    {
+     "name": "Miami Heat",
+     "fair": 0.7747334980655373,
+     "ask": 0.79
+    },
+    {
+     "name": "Los Angeles Clippers",
+     "fair": 0.2252665019344626,
+     "ask": 0.22
+    }
+   ],
+   "pick": {
+    "team": "Miami Heat",
+    "type": "favorite",
+    "prob": 0.8033879380212978,
+    "price": 0.79,
+    "contracts": 12,
+    "status": "open"
+   },
+   "why": null,
    "source": "sportsbooks",
    "three_way": false
   },
@@ -1153,24 +572,24 @@
    "matchup": "Anaheim Ducks @ Minnesota Wild",
    "start": "2026-12-19T01:10:00+00:00",
    "books": 9,
-   "odds_age_min": 958.4540722,
+   "odds_age_min": 0.4873908166666666,
    "sides": [
     {
      "name": "Minnesota Wild",
-     "fair": 0.6262677331298705,
-     "ask": 0.64
+     "fair": 0.6127640250572781,
+     "ask": 0.63
     },
     {
      "name": "Anaheim Ducks",
-     "fair": 0.37373226687012956,
+     "fair": 0.3872359749427219,
      "ask": 0.37
     }
    ],
    "pick": {
     "team": "Minnesota Wild",
     "type": "favorite",
-    "prob": 0.6262677331298705,
-    "price": 0.64,
+    "prob": 0.6127640250572781,
+    "price": 0.63,
     "contracts": null,
     "status": "blocked"
    },
@@ -1179,28 +598,52 @@
    "three_way": false
   },
   {
+   "series": "KXNCAAFGAME",
+   "event_ticker": "KXNCAAFGAME-26DEC18INDBYU",
+   "matchup": "Indiana Hoosiers @ BYU Cougars",
+   "start": "2026-12-19T01:10:00+00:00",
+   "books": 6,
+   "odds_age_min": 0.9559793833333334,
+   "sides": [
+    {
+     "name": "Indiana Hoosiers",
+     "fair": 0.4819641993498949,
+     "ask": 0.48
+    },
+    {
+     "name": "BYU Cougars",
+     "fair": 0.5180358006501051,
+     "ask": 0.53
+    }
+   ],
+   "pick": null,
+   "why": "under 55% win chance, too close to call",
+   "source": "sportsbooks",
+   "three_way": false
+  },
+  {
    "series": "KXNCAAMBGAME",
    "event_ticker": "KXNCAAMBGAME-26DEC18ALSTAFA",
    "matchup": "Alabama St Hornets @ Air Force Falcons",
    "start": "2026-12-19T01:30:00+00:00",
-   "books": 5,
-   "odds_age_min": 958.85110615,
+   "books": 7,
+   "odds_age_min": 0.39800865,
    "sides": [
     {
      "name": "Alabama St Hornets",
-     "fair": 0.2209405423112385,
+     "fair": 0.19210305156062724,
      "ask": 0.19
     },
     {
      "name": "Air Force Falcons",
-     "fair": 0.7790594576887615,
+     "fair": 0.8078969484393728,
      "ask": 0.82
     }
    ],
    "pick": {
     "team": "Air Force Falcons",
     "type": "favorite",
-    "prob": 0.7790594576887615,
+    "prob": 0.8078969484393728,
     "price": 0.82,
     "contracts": null,
     "status": "blocked"
@@ -1219,12 +662,12 @@
    "sides": [
     {
      "name": "Southern Utah",
-     "fair": 0.895,
+     "fair": 0.8994974874371859,
      "ask": 0.9
     },
     {
      "name": "Cal State Fullerton",
-     "fair": 0.10500000000000001,
+     "fair": 0.10050251256281408,
      "ask": 0.11
     }
    ],
@@ -1238,17 +681,17 @@
    "event_ticker": "KXNCAAMBGAME-26DEC18WEBUCSB",
    "matchup": "Weber State Wildcats @ UC Santa Barbara Gauchos",
    "start": "2026-12-19T02:00:00+00:00",
-   "books": 6,
-   "odds_age_min": 958.65110615,
+   "books": 8,
+   "odds_age_min": 0.4396753166666667,
    "sides": [
     {
      "name": "Weber State Wildcats",
-     "fair": 0.06353735310366658,
+     "fair": 0.06366831509527926,
      "ask": 0.04
     },
     {
      "name": "UC Santa Barbara Gauchos",
-     "fair": 0.9364626468963334,
+     "fair": 0.9363316849047207,
      "ask": 0.97
     }
    ],
@@ -1262,18 +705,18 @@
    "event_ticker": "KXNCAAMBGAME-26DEC18PEPPMONT",
    "matchup": "Pepperdine Waves @ Montana Grizzlies",
    "start": "2026-12-19T02:00:00+00:00",
-   "books": 8,
-   "odds_age_min": 958.65110615,
+   "books": 9,
+   "odds_age_min": 0.39800865,
    "sides": [
     {
      "name": "Pepperdine Waves",
-     "fair": 0.6113956802352389,
-     "ask": 0.59
+     "fair": 0.578330725661013,
+     "ask": 0.58
     },
     {
      "name": "Montana Grizzlies",
-     "fair": 0.3886043197647611,
-     "ask": 0.42
+     "fair": 0.421669274338987,
+     "ask": 0.43
     }
    ],
    "pick": null,
@@ -1291,19 +734,19 @@
    "sides": [
     {
      "name": "Pepperdine",
-     "fair": 0.765,
+     "fair": 0.7673267326732673,
      "ask": 0.77
     },
     {
      "name": "Air Force",
-     "fair": 0.235,
-     "ask": 0.24
+     "fair": 0.23267326732673266,
+     "ask": 0.23
     }
    ],
    "pick": {
     "team": "Pepperdine",
     "type": "favorite",
-    "prob": 0.765,
+    "prob": 0.7673267326732673,
     "price": 0.77,
     "contracts": null,
     "status": "blocked"
@@ -1322,13 +765,13 @@
    "sides": [
     {
      "name": "New Mexico",
-     "fair": 0.42211055276381915,
+     "fair": 0.4292929292929293,
      "ask": 0.43
     },
     {
      "name": "UC Irvine",
-     "fair": 0.577889447236181,
-     "ask": 0.58
+     "fair": 0.5707070707070706,
+     "ask": 0.57
     }
    ],
    "pick": null,
@@ -1346,12 +789,12 @@
    "sides": [
     {
      "name": "Seattle",
-     "fair": 0.7626262626262627,
-     "ask": 0.76
+     "fair": 0.765,
+     "ask": 0.77
     },
     {
      "name": "Portland St.",
-     "fair": 0.23737373737373738,
+     "fair": 0.235,
      "ask": 0.24
     }
    ],
@@ -1366,16 +809,16 @@
    "matchup": "New England Revolution @ Vancouver Whitecaps FC",
    "start": "2026-12-19T02:00:00+00:00",
    "books": 8,
-   "odds_age_min": 1331.6981289833334,
+   "odds_age_min": 0.6252600333333334,
    "sides": [
     {
      "name": "Vancouver Whitecaps FC",
-     "fair": 0.6340689423917124,
-     "ask": 0.65
+     "fair": 0.6202164901913972,
+     "ask": 0.64
     },
     {
      "name": "New England Revolution",
-     "fair": 0.1561500503890791,
+     "fair": 0.165557163679081,
      "ask": 0.16
     }
    ],
@@ -1390,16 +833,16 @@
    "matchup": "Carolina Hurricanes @ Colorado Avalanche",
    "start": "2026-12-19T02:10:00+00:00",
    "books": 9,
-   "odds_age_min": 958.4540722,
+   "odds_age_min": 0.4873908166666666,
    "sides": [
     {
      "name": "Colorado Avalanche",
-     "fair": 0.46970330330421145,
+     "fair": 0.4665185642910955,
      "ask": 0.48
     },
     {
      "name": "Carolina Hurricanes",
-     "fair": 0.5302966966957885,
+     "fair": 0.5334814357089045,
      "ask": 0.53
     }
    ],
@@ -1413,24 +856,24 @@
    "event_ticker": "KXNCAAMBGAME-26DEC18UNMUCI",
    "matchup": "New Mexico Lobos @ UC Irvine Anteaters",
    "start": "2026-12-19T03:00:00+00:00",
-   "books": 8,
-   "odds_age_min": 958.65110615,
+   "books": 9,
+   "odds_age_min": 0.39800865,
    "sides": [
     {
      "name": "New Mexico Lobos",
-     "fair": 0.6294161041028208,
+     "fair": 0.6313669103065727,
      "ask": 0.65
     },
     {
      "name": "UC Irvine Anteaters",
-     "fair": 0.37058389589717927,
+     "fair": 0.36863308969342745,
      "ask": 0.36
     }
    ],
    "pick": {
     "team": "New Mexico Lobos",
     "type": "favorite",
-    "prob": 0.6294161041028208,
+    "prob": 0.6313669103065727,
     "price": 0.65,
     "contracts": null,
     "status": "blocked"
@@ -1444,17 +887,17 @@
    "event_ticker": "KXNCAAMBGAME-26DEC18IONASMC",
    "matchup": "Iona Gaels @ Saint Mary's Gaels",
    "start": "2026-12-19T03:00:00+00:00",
-   "books": 4,
-   "odds_age_min": 958.32610615,
+   "books": 5,
+   "odds_age_min": 0.39800865,
    "sides": [
     {
      "name": "Saint Mary's Gaels",
-     "fair": 0.9511369018680735,
+     "fair": 0.9469829810296844,
      "ask": 0.98
     },
     {
      "name": "Iona Gaels",
-     "fair": 0.04886309813192644,
+     "fair": 0.05301701897031549,
      "ask": 0.03
     }
    ],
@@ -1468,17 +911,17 @@
    "event_ticker": "KXNCAAMBGAME-26DEC18SJSUSTAN",
    "matchup": "San Jos\u00e9 St Spartans @ Stanford Cardinal",
    "start": "2026-12-19T03:00:00+00:00",
-   "books": 8,
-   "odds_age_min": 958.65110615,
+   "books": 9,
+   "odds_age_min": 0.39800865,
    "sides": [
     {
      "name": "Stanford Cardinal",
-     "fair": 0.8459201801878213,
+     "fair": 0.8467943743676526,
      "ask": 0.86
     },
     {
      "name": "San Jos\u00e9 St Spartans",
-     "fair": 0.15407981981217866,
+     "fair": 0.1532056256323475,
      "ask": 0.15
     }
    ],
@@ -1497,13 +940,13 @@
    "sides": [
     {
      "name": "Oregon St.",
-     "fair": 0.84,
+     "fair": 0.8407960199004976,
      "ask": 0.85
     },
     {
      "name": "Idaho St.",
-     "fair": 0.16,
-     "ask": 0.17
+     "fair": 0.1592039800995025,
+     "ask": 0.16
     }
    ],
    "pick": null,
@@ -1517,16 +960,16 @@
    "matchup": "New York Islanders @ Vegas Golden Knights",
    "start": "2026-12-19T03:10:00+00:00",
    "books": 9,
-   "odds_age_min": 958.4540722,
+   "odds_age_min": 0.4873908166666666,
    "sides": [
     {
      "name": "Vegas Golden Knights",
-     "fair": 0.6179702477076405,
+     "fair": 0.6110036525183983,
      "ask": 0.61
     },
     {
      "name": "New York Islanders",
-     "fair": 0.3820297522923595,
+     "fair": 0.38899634748160167,
      "ask": 0.4
     }
    ],
@@ -1540,17 +983,17 @@
    "event_ticker": "KXNCAAMBGAME-26DEC18SOUPAC",
    "matchup": "Southern Jaguars @ Pacific Tigers",
    "start": "2026-12-19T04:00:00+00:00",
-   "books": 3,
-   "odds_age_min": 958.45110615,
+   "books": 7,
+   "odds_age_min": 0.39800865,
    "sides": [
     {
      "name": "Southern Jaguars",
-     "fair": 0.10804659751515493,
+     "fair": 0.10943896798890966,
      "ask": 0.1
     },
     {
      "name": "Pacific Tigers",
-     "fair": 0.891953402484845,
+     "fair": 0.8905610320110904,
      "ask": 0.91
     }
    ],
@@ -1576,13 +1019,13 @@
    "sides": [
     {
      "name": "San Francisco",
-     "fair": 0.5757575757575758,
+     "fair": 0.5786802030456852,
      "ask": 0.58
     },
     {
      "name": "Ball St.",
-     "fair": 0.42424242424242425,
-     "ask": 0.43
+     "fair": 0.42131979695431465,
+     "ask": 0.42
     }
    ],
    "pick": null,
@@ -1596,16 +1039,16 @@
    "matchup": "Newcastle United @ Brentford",
    "start": "2026-12-19T12:30:00+00:00",
    "books": 9,
-   "odds_age_min": 6650.807222166667,
+   "odds_age_min": 0.5604612,
    "sides": [
     {
      "name": "Newcastle United",
-     "fair": 0.2576831872209338,
+     "fair": 0.2592287848551978,
      "ask": 0.26
     },
     {
      "name": "Brentford",
-     "fair": 0.5002581740809696,
+     "fair": 0.4953208338272817,
      "ask": 0.5
     }
    ],
@@ -1619,24 +1062,24 @@
    "event_ticker": "KXLALIGAGAME-26DEC19SEVSAN",
    "matchup": "Real Racing Club de Santander @ Sevilla",
    "start": "2026-12-19T13:00:00+00:00",
-   "books": 7,
-   "odds_age_min": 6650.7747045,
+   "books": 8,
+   "odds_age_min": 0.7631140166666668,
    "sides": [
     {
      "name": "Sevilla",
-     "fair": 0.624838737394605,
+     "fair": 0.6303523347661887,
      "ask": 0.65
     },
     {
      "name": "Real Racing Club de Santander",
-     "fair": 0.17082996619368032,
+     "fair": 0.17011318192312552,
      "ask": 0.17
     }
    ],
    "pick": {
     "team": "Sevilla",
     "type": "favorite",
-    "prob": 0.624838737394605,
+    "prob": 0.6303523347661887,
     "price": 0.65,
     "contracts": null,
     "status": "blocked"
@@ -1675,23 +1118,23 @@
    "matchup": "Eintracht Frankfurt @ Bayer Leverkusen",
    "start": "2026-12-19T14:30:00+00:00",
    "books": 8,
-   "odds_age_min": 958.4096138333332,
+   "odds_age_min": 0.4591217833333333,
    "sides": [
     {
      "name": "Eintracht Frankfurt",
-     "fair": 0.17601781751651813,
+     "fair": 0.16360511125674482,
      "ask": 0.16
     },
     {
      "name": "Bayer Leverkusen",
-     "fair": 0.6455619766808167,
+     "fair": 0.6622783628270313,
      "ask": 0.69
     }
    ],
    "pick": {
     "team": "Bayer Leverkusen",
     "type": "favorite",
-    "prob": 0.6455619766808167,
+    "prob": 0.6622783628270313,
     "price": 0.69,
     "contracts": null,
     "status": "blocked"
@@ -1706,23 +1149,23 @@
    "matchup": "SC Paderborn @ Augsburg",
    "start": "2026-12-19T14:30:00+00:00",
    "books": 8,
-   "odds_age_min": 958.4096138333332,
+   "odds_age_min": 0.4591217833333333,
    "sides": [
     {
      "name": "SC Paderborn",
-     "fair": 0.2075040602178291,
+     "fair": 0.19498850823458594,
      "ask": 0.19
     },
     {
      "name": "Augsburg",
-     "fair": 0.5837984497116115,
+     "fair": 0.6000414044232304,
      "ask": 0.62
     }
    ],
    "pick": {
     "team": "Augsburg",
     "type": "favorite",
-    "prob": 0.5837984497116115,
+    "prob": 0.6000414044232304,
     "price": 0.62,
     "contracts": null,
     "status": "blocked"
@@ -1737,16 +1180,16 @@
    "matchup": "1. FC K\u00f6ln @ FSV Mainz 05",
    "start": "2026-12-19T14:30:00+00:00",
    "books": 8,
-   "odds_age_min": 958.4096138333332,
+   "odds_age_min": 0.4591217833333333,
    "sides": [
     {
      "name": "FSV Mainz 05",
-     "fair": 0.4807100794628606,
+     "fair": 0.47011402790221946,
      "ask": 0.48
     },
     {
      "name": "1. FC K\u00f6ln",
-     "fair": 0.27061287223718455,
+     "fair": 0.2799131240297598,
      "ask": 0.28
     }
    ],
@@ -1761,21 +1204,28 @@
    "matchup": "Hamburger SV @ Elversberg",
    "start": "2026-12-19T14:30:00+00:00",
    "books": 8,
-   "odds_age_min": 958.4096138333332,
+   "odds_age_min": 0.4591217833333333,
    "sides": [
     {
      "name": "Elversberg",
-     "fair": 0.5381418455125164,
+     "fair": 0.551120235050701,
      "ask": 0.57
     },
     {
      "name": "Hamburger SV",
-     "fair": 0.23010368413781362,
+     "fair": 0.22212749788297584,
      "ask": 0.22
     }
    ],
-   "pick": null,
-   "why": "under 55% win chance, too close to call",
+   "pick": {
+    "team": "Elversberg",
+    "type": "favorite",
+    "prob": 0.551120235050701,
+    "price": 0.57,
+    "contracts": null,
+    "status": "blocked"
+   },
+   "why": "open-pick limit (15) reached",
    "source": "sportsbooks",
    "three_way": true
   },
@@ -1785,23 +1235,23 @@
    "matchup": "Coventry City @ Bournemouth",
    "start": "2026-12-19T15:00:00+00:00",
    "books": 9,
-   "odds_age_min": 6650.807222166667,
+   "odds_age_min": 0.5437945333333333,
    "sides": [
     {
      "name": "Coventry City",
-     "fair": 0.1261625958750171,
+     "fair": 0.12636559912911746,
      "ask": 0.12
     },
     {
      "name": "Bournemouth",
-     "fair": 0.6835291337550305,
+     "fair": 0.6834561292008715,
      "ask": 0.7
     }
    ],
    "pick": {
     "team": "Bournemouth",
     "type": "favorite",
-    "prob": 0.6835291337550305,
+    "prob": 0.6834561292008715,
     "price": 0.7,
     "contracts": null,
     "status": "blocked"
@@ -1816,16 +1266,16 @@
    "matchup": "Fulham @ Leeds United",
    "start": "2026-12-19T15:00:00+00:00",
    "books": 9,
-   "odds_age_min": 6650.807222166667,
+   "odds_age_min": 0.5437945333333333,
    "sides": [
     {
      "name": "Leeds United",
-     "fair": 0.524642626307946,
+     "fair": 0.5294889131197582,
      "ask": 0.54
     },
     {
      "name": "Fulham",
-     "fair": 0.21944924148865932,
+     "fair": 0.21318283257705953,
      "ask": 0.21
     }
    ],
@@ -1840,23 +1290,23 @@
    "matchup": "Hull City @ Manchester City",
    "start": "2026-12-19T15:00:00+00:00",
    "books": 9,
-   "odds_age_min": 6650.807222166667,
+   "odds_age_min": 0.5437945333333333,
    "sides": [
     {
      "name": "Manchester City",
-     "fair": 0.7861143629974244,
+     "fair": 0.7742145266172277,
      "ask": 0.79
     },
     {
      "name": "Hull City",
-     "fair": 0.08385068840117646,
+     "fair": 0.09029189680832381,
      "ask": 0.09
     }
    ],
    "pick": {
     "team": "Manchester City",
     "type": "favorite",
-    "prob": 0.7861143629974244,
+    "prob": 0.7742145266172277,
     "price": 0.79,
     "contracts": null,
     "status": "blocked"
@@ -1875,13 +1325,13 @@
    "sides": [
     {
      "name": "Sassuolo",
-     "fair": 0.5202020202020202,
+     "fair": 0.5228426395939086,
      "ask": 0.52
     },
     {
      "name": "Parma Calcio",
-     "fair": 0.22222222222222224,
-     "ask": 0.23
+     "fair": 0.2182741116751269,
+     "ask": 0.22
     }
    ],
    "pick": null,
@@ -1894,18 +1344,18 @@
    "event_ticker": "KXLALIGAGAME-26DEC19VCFESP",
    "matchup": "Espanyol @ Valencia",
    "start": "2026-12-19T15:15:00+00:00",
-   "books": 7,
-   "odds_age_min": 6650.7747045,
+   "books": 8,
+   "odds_age_min": 0.7631140166666668,
    "sides": [
     {
      "name": "Valencia",
-     "fair": 0.4334742400558624,
+     "fair": 0.44302037966504826,
      "ask": 0.45
     },
     {
      "name": "Espanyol",
-     "fair": 0.27809005426778827,
-     "ask": 0.28
+     "fair": 0.27124072322157,
+     "ask": 0.27
     }
    ],
    "pick": null,
@@ -1923,17 +1373,17 @@
    "sides": [
     {
      "name": "North Carolina Central",
-     "fair": 0.06965174129353234,
-     "ask": 0.07
+     "fair": 0.07920792079207921,
+     "ask": 0.08
     },
     {
      "name": "Florida International",
-     "fair": 0.9303482587064676,
-     "ask": 0.94
+     "fair": 0.9207920792079207,
+     "ask": 0.93
     }
    ],
    "pick": null,
-   "why": "priced 94\u00a2: risks $10 to win too little",
+   "why": "priced 93\u00a2: risks $10 to win too little",
    "source": "kalshi",
    "three_way": false
   },
@@ -1964,118 +1414,118 @@
   {
    "series": "KXNCAAMBGAME",
    "event_ticker": "KXNCAAMBGAME-26DEC19HALLGTWN",
-   "matchup": "Seton Hall vs Georgetown",
+   "matchup": "Seton Hall Pirates @ Georgetown Hoyas",
    "start": "2026-12-19T17:00:00+00:00",
-   "books": 0,
-   "odds_age_min": null,
+   "books": 7,
+   "odds_age_min": 0.39800865,
    "sides": [
     {
-     "name": "Seton Hall",
-     "fair": 0.435,
-     "ask": 0.44
+     "name": "Seton Hall Pirates",
+     "fair": 0.43224563472032174,
+     "ask": 0.45
     },
     {
-     "name": "Georgetown",
-     "fair": 0.565,
+     "name": "Georgetown Hoyas",
+     "fair": 0.5677543652796783,
      "ask": 0.57
     }
    ],
    "pick": {
-    "team": "Georgetown",
+    "team": "Georgetown Hoyas",
     "type": "favorite",
-    "prob": 0.565,
+    "prob": 0.5677543652796783,
     "price": 0.57,
     "contracts": null,
     "status": "blocked"
    },
    "why": "open-pick limit (15) reached",
-   "source": "kalshi",
+   "source": "sportsbooks",
    "three_way": false
   },
   {
    "series": "KXNCAAMBGAME",
    "event_ticker": "KXNCAAMBGAME-26DEC19MHUSBON",
-   "matchup": "St. Bonaventure vs Mercyhurst",
+   "matchup": "Mercyhurst Lakers @ St. Bonaventure Bonnies",
    "start": "2026-12-19T17:00:00+00:00",
-   "books": 0,
-   "odds_age_min": null,
+   "books": 3,
+   "odds_age_min": 0.39800865,
    "sides": [
     {
-     "name": "St. Bonaventure",
-     "fair": 0.9303482587064676,
+     "name": "St. Bonaventure Bonnies",
+     "fair": 0.9154947776659638,
      "ask": 0.94
     },
     {
-     "name": "Mercyhurst",
-     "fair": 0.06965174129353234,
+     "name": "Mercyhurst Lakers",
+     "fair": 0.08450522233403639,
      "ask": 0.07
     }
    ],
    "pick": null,
    "why": "priced 94\u00a2: risks $10 to win too little",
-   "source": "kalshi",
+   "source": "sportsbooks",
    "three_way": false
   },
   {
    "series": "KXNCAAMBGAME",
    "event_ticker": "KXNCAAMBGAME-26DEC19SYRPROV",
-   "matchup": "Syracuse vs Providence",
+   "matchup": "Syracuse Orange @ Providence Friars",
    "start": "2026-12-19T17:00:00+00:00",
-   "books": 0,
-   "odds_age_min": null,
+   "books": 7,
+   "odds_age_min": 0.39800865,
    "sides": [
     {
-     "name": "Syracuse",
-     "fair": 0.435,
+     "name": "Syracuse Orange",
+     "fair": 0.42881001484935305,
      "ask": 0.44
     },
     {
-     "name": "Providence",
-     "fair": 0.565,
+     "name": "Providence Friars",
+     "fair": 0.571189985150647,
      "ask": 0.57
     }
    ],
    "pick": {
-    "team": "Providence",
+    "team": "Providence Friars",
     "type": "favorite",
-    "prob": 0.565,
+    "prob": 0.571189985150647,
     "price": 0.57,
     "contracts": null,
     "status": "blocked"
    },
    "why": "open-pick limit (15) reached",
-   "source": "kalshi",
+   "source": "sportsbooks",
    "three_way": false
   },
   {
    "series": "KXNCAAMBGAME",
    "event_ticker": "KXNCAAMBGAME-26DEC19KUOSU",
-   "matchup": "Ohio St. vs Kansas",
+   "matchup": "Ohio State Buckeyes @ Kansas Jayhawks",
    "start": "2026-12-19T17:00:00+00:00",
-   "books": 0,
-   "odds_age_min": null,
+   "books": 7,
+   "odds_age_min": 0.39800865,
    "sides": [
     {
-     "name": "Ohio St.",
-     "fair": 0.2722772277227723,
+     "name": "Ohio State Buckeyes",
+     "fair": 0.2689414966920191,
      "ask": 0.27
     },
     {
-     "name": "Kansas",
-     "fair": 0.7277227722772277,
+     "name": "Kansas Jayhawks",
+     "fair": 0.7310585033079808,
      "ask": 0.73
     }
    ],
    "pick": {
-    "team": "Kansas",
+    "team": "Kansas Jayhawks",
     "type": "favorite",
-    "prob": 0.7277227722772277,
+    "prob": 0.7310585033079808,
     "price": 0.73,
     "contracts": null,
     "status": "blocked"
    },
    "why": "open-pick limit (15) reached",
-   "source": "kalshi",
+   "source": "sportsbooks",
    "three_way": false
   },
   {
@@ -2112,12 +1562,12 @@
    "sides": [
     {
      "name": "SIU Edwardsville",
-     "fair": 0.45273631840796014,
-     "ask": 0.46
+     "fair": 0.45999999999999996,
+     "ask": 0.47
     },
     {
      "name": "Kent St.",
-     "fair": 0.5472636815920398,
+     "fair": 0.54,
      "ask": 0.55
     }
    ],
@@ -2158,59 +1608,28 @@
    "three_way": false
   },
   {
-   "series": "KXNHLGAME",
-   "event_ticker": "KXNHLGAME-26DEC19BOSNJ",
-   "matchup": "New Jersey vs Boston",
-   "start": "2026-12-19T17:00:00+00:00",
-   "books": 0,
-   "odds_age_min": null,
-   "sides": [
-    {
-     "name": "New Jersey",
-     "fair": 0.645,
-     "ask": 0.65
-    },
-    {
-     "name": "Boston",
-     "fair": 0.355,
-     "ask": 0.36
-    }
-   ],
-   "pick": {
-    "team": "New Jersey",
-    "type": "favorite",
-    "prob": 0.645,
-    "price": 0.65,
-    "contracts": null,
-    "status": "blocked"
-   },
-   "why": "open-pick limit (15) reached",
-   "source": "kalshi",
-   "three_way": false
-  },
-  {
    "series": "KXNCAAFGAME",
    "event_ticker": "KXNCAAFGAME-26DEC19IOWATENN",
    "matchup": "Iowa Hawkeyes @ Tennessee Volunteers",
    "start": "2026-12-19T17:00:00+00:00",
    "books": 8,
-   "odds_age_min": 958.3715404666666,
+   "odds_age_min": 0.9559793833333334,
    "sides": [
     {
      "name": "Tennessee Volunteers",
-     "fair": 0.6344215097123291,
+     "fair": 0.6371137183292523,
      "ask": 0.64
     },
     {
      "name": "Iowa Hawkeyes",
-     "fair": 0.3655784902876708,
+     "fair": 0.3628862816707477,
      "ask": 0.37
     }
    ],
    "pick": {
     "team": "Tennessee Volunteers",
     "type": "favorite",
-    "prob": 0.6344215097123291,
+    "prob": 0.6371137183292523,
     "price": 0.64,
     "contracts": null,
     "status": "blocked"
@@ -2225,16 +1644,16 @@
    "matchup": "Como @ AC Milan",
    "start": "2026-12-19T17:00:00+00:00",
    "books": 9,
-   "odds_age_min": 958.8588332833333,
+   "odds_age_min": 0.7488668666666667,
    "sides": [
     {
      "name": "Como",
-     "fair": 0.3577356586479331,
-     "ask": 0.36
+     "fair": 0.3531301380907521,
+     "ask": 0.35
     },
     {
      "name": "AC Milan",
-     "fair": 0.37072305531266414,
+     "fair": 0.37319849228872976,
      "ask": 0.38
     }
    ],
@@ -2244,21 +1663,52 @@
    "three_way": true
   },
   {
+   "series": "KXNHLGAME",
+   "event_ticker": "KXNHLGAME-26DEC19BOSNJ",
+   "matchup": "Boston Bruins @ New Jersey Devils",
+   "start": "2026-12-19T17:10:00+00:00",
+   "books": 9,
+   "odds_age_min": 0.4873908166666666,
+   "sides": [
+    {
+     "name": "New Jersey Devils",
+     "fair": 0.6448796376336058,
+     "ask": 0.66
+    },
+    {
+     "name": "Boston Bruins",
+     "fair": 0.3551203623663942,
+     "ask": 0.36
+    }
+   ],
+   "pick": {
+    "team": "New Jersey Devils",
+    "type": "favorite",
+    "prob": 0.6448796376336058,
+    "price": 0.66,
+    "contracts": null,
+    "status": "blocked"
+   },
+   "why": "open-pick limit (15) reached",
+   "source": "sportsbooks",
+   "three_way": false
+  },
+  {
    "series": "KXEPLGAME",
    "event_ticker": "KXEPLGAME-26DEC19LFCTOT",
    "matchup": "Tottenham Hotspur @ Liverpool",
    "start": "2026-12-19T17:30:00+00:00",
    "books": 9,
-   "odds_age_min": 6650.807222166667,
+   "odds_age_min": 0.5437945333333333,
    "sides": [
     {
      "name": "Tottenham Hotspur",
-     "fair": 0.25896827720306287,
+     "fair": 0.24116610330317853,
      "ask": 0.24
     },
     {
      "name": "Liverpool",
-     "fair": 0.4929920224799911,
+     "fair": 0.5115838565575618,
      "ask": 0.52
     }
    ],
@@ -2272,17 +1722,17 @@
    "event_ticker": "KXLALIGAGAME-26DEC19OSAVIL",
    "matchup": "Villarreal @ CA Osasuna",
    "start": "2026-12-19T17:30:00+00:00",
-   "books": 7,
-   "odds_age_min": 6650.7747045,
+   "books": 8,
+   "odds_age_min": 0.7631140166666668,
    "sides": [
     {
      "name": "Villarreal",
-     "fair": 0.3973404170497746,
+     "fair": 0.43429070919079676,
      "ask": 0.45
     },
     {
      "name": "CA Osasuna",
-     "fair": 0.3398568790802153,
+     "fair": 0.29978447825743376,
      "ask": 0.3
     }
    ],
@@ -2297,16 +1747,16 @@
    "matchup": "Borussia Dortmund @ RB Leipzig",
    "start": "2026-12-19T17:30:00+00:00",
    "books": 8,
-   "odds_age_min": 958.4096138333332,
+   "odds_age_min": 0.4591217833333333,
    "sides": [
     {
      "name": "RB Leipzig",
-     "fair": 0.47142308376670766,
+     "fair": 0.4898809147879618,
      "ask": 0.51
     },
     {
      "name": "Borussia Dortmund",
-     "fair": 0.30138874692108836,
+     "fair": 0.28582795897306273,
      "ask": 0.28
     }
    ],
@@ -2317,106 +1767,130 @@
   },
   {
    "series": "KXNCAAMBGAME",
-   "event_ticker": "KXNCAAMBGAME-26DEC19MURRINST",
-   "matchup": "Murray St. vs Indiana St.",
+   "event_ticker": "KXNCAAMBGAME-26DEC19STNHMASS",
+   "matchup": "Stonehill vs UMass",
    "start": "2026-12-19T18:00:00+00:00",
    "books": 0,
    "odds_age_min": null,
    "sides": [
     {
-     "name": "Murray St.",
-     "fair": 0.915,
+     "name": "Stonehill",
+     "fair": 0.13,
+     "ask": 0.14
+    },
+    {
+     "name": "UMass",
+     "fair": 0.87,
+     "ask": 0.88
+    }
+   ],
+   "pick": null,
+   "why": "underdog under 15%: a long shot, not a pick",
+   "source": "kalshi",
+   "three_way": false
+  },
+  {
+   "series": "KXNCAAMBGAME",
+   "event_ticker": "KXNCAAMBGAME-26DEC19MURRINST",
+   "matchup": "Murray St Racers @ Indiana St Sycamores",
+   "start": "2026-12-19T18:00:00+00:00",
+   "books": 5,
+   "odds_age_min": 0.39800865,
+   "sides": [
+    {
+     "name": "Murray St Racers",
+     "fair": 0.9072703613122648,
      "ask": 0.92
     },
     {
-     "name": "Indiana St.",
-     "fair": 0.08499999999999999,
+     "name": "Indiana St Sycamores",
+     "fair": 0.09272963868773504,
      "ask": 0.09
     }
    ],
    "pick": null,
    "why": "priced 92\u00a2: risks $10 to win too little",
-   "source": "kalshi",
+   "source": "sportsbooks",
    "three_way": false
   },
   {
    "series": "KXNCAAMBGAME",
    "event_ticker": "KXNCAAMBGAME-26DEC19MONMPENN",
-   "matchup": "Penn vs Monmouth",
+   "matchup": "Monmouth Hawks @ Pennsylvania Quakers",
    "start": "2026-12-19T18:00:00+00:00",
-   "books": 0,
-   "odds_age_min": null,
+   "books": 5,
+   "odds_age_min": 0.39800865,
    "sides": [
     {
-     "name": "Penn",
-     "fair": 0.7989949748743718,
+     "name": "Pennsylvania Quakers",
+     "fair": 0.7897126824396581,
      "ask": 0.81
     },
     {
-     "name": "Monmouth",
-     "fair": 0.20100502512562812,
+     "name": "Monmouth Hawks",
+     "fair": 0.2102873175603419,
      "ask": 0.21
     }
    ],
    "pick": {
-    "team": "Penn",
+    "team": "Pennsylvania Quakers",
     "type": "favorite",
-    "prob": 0.7989949748743718,
+    "prob": 0.7897126824396581,
     "price": 0.81,
     "contracts": null,
     "status": "blocked"
    },
    "why": "open-pick limit (15) reached",
-   "source": "kalshi",
+   "source": "sportsbooks",
    "three_way": false
   },
   {
    "series": "KXNCAAMBGAME",
    "event_ticker": "KXNCAAMBGAME-26DEC19URINE",
-   "matchup": "Rhode Island vs Northeastern",
+   "matchup": "Rhode Island Rams @ Northeastern Huskies",
    "start": "2026-12-19T18:00:00+00:00",
-   "books": 0,
-   "odds_age_min": null,
+   "books": 7,
+   "odds_age_min": 0.39800865,
    "sides": [
     {
-     "name": "Rhode Island",
-     "fair": 0.645,
-     "ask": 0.65
+     "name": "Rhode Island Rams",
+     "fair": 0.6198271807843269,
+     "ask": 0.63
     },
     {
-     "name": "Northeastern",
-     "fair": 0.355,
-     "ask": 0.36
+     "name": "Northeastern Huskies",
+     "fair": 0.38017281921567314,
+     "ask": 0.38
     }
    ],
    "pick": {
-    "team": "Rhode Island",
+    "team": "Rhode Island Rams",
     "type": "favorite",
-    "prob": 0.645,
-    "price": 0.65,
+    "prob": 0.6198271807843269,
+    "price": 0.63,
     "contracts": null,
     "status": "blocked"
    },
    "why": "open-pick limit (15) reached",
-   "source": "kalshi",
+   "source": "sportsbooks",
    "three_way": false
   },
   {
    "series": "KXNCAAMBGAME",
    "event_ticker": "KXNCAAMBGAME-26DEC19BALLMOH",
-   "matchup": "Miami (OH) vs Ball St.",
+   "matchup": "Ball State Cardinals @ Miami (OH) RedHawks",
    "start": "2026-12-19T18:00:00+00:00",
-   "books": 0,
-   "odds_age_min": null,
+   "books": 5,
+   "odds_age_min": 0.39800865,
    "sides": [
     {
-     "name": "Miami (OH)",
-     "fair": 0.855,
+     "name": "Miami (OH) RedHawks",
+     "fair": 0.8540026007743448,
      "ask": 0.86
     },
     {
-     "name": "Ball St.",
-     "fair": 0.14500000000000002,
+     "name": "Ball State Cardinals",
+     "fair": 0.14599739922565536,
      "ask": 0.15
     }
    ],
@@ -2429,93 +1903,69 @@
     "status": "open"
    },
    "why": null,
-   "source": "kalshi",
+   "source": "sportsbooks",
    "three_way": false
   },
   {
    "series": "KXNCAAMBGAME",
    "event_ticker": "KXNCAAMBGAME-26DEC19TNTCCIT",
-   "matchup": "Tennessee Tech vs The Citadel",
+   "matchup": "Tennessee Tech Golden Eagles @ The Citadel Bulldogs",
    "start": "2026-12-19T18:00:00+00:00",
-   "books": 0,
-   "odds_age_min": null,
+   "books": 5,
+   "odds_age_min": 0.39800865,
    "sides": [
     {
-     "name": "Tennessee Tech",
-     "fair": 0.86,
+     "name": "Tennessee Tech Golden Eagles",
+     "fair": 0.8472639340531394,
      "ask": 0.87
     },
     {
-     "name": "The Citadel",
-     "fair": 0.14,
-     "ask": 0.15
+     "name": "The Citadel Bulldogs",
+     "fair": 0.15273606594686062,
+     "ask": 0.14
     }
    ],
    "pick": {
-    "team": "Tennessee Tech",
+    "team": "Tennessee Tech Golden Eagles",
     "type": "favorite",
-    "prob": 0.86,
+    "prob": 0.8472639340531394,
     "price": 0.87,
     "contracts": null,
     "status": "blocked"
    },
    "why": "open-pick limit (15) reached",
-   "source": "kalshi",
-   "three_way": false
-  },
-  {
-   "series": "KXNCAAMBGAME",
-   "event_ticker": "KXNCAAMBGAME-26DEC19STNHMASS",
-   "matchup": "Stonehill vs UMass",
-   "start": "2026-12-19T18:00:00+00:00",
-   "books": 0,
-   "odds_age_min": null,
-   "sides": [
-    {
-     "name": "Stonehill",
-     "fair": 0.14,
-     "ask": 0.15
-    },
-    {
-     "name": "UMass",
-     "fair": 0.86,
-     "ask": 0.87
-    }
-   ],
-   "pick": null,
-   "why": "underdog under 15%: a long shot, not a pick",
-   "source": "kalshi",
+   "source": "sportsbooks",
    "three_way": false
   },
   {
    "series": "KXNCAAMBGAME",
    "event_ticker": "KXNCAAMBGAME-26DEC19SCARMD",
-   "matchup": "South Carolina vs Maryland",
+   "matchup": "South Carolina Gamecocks @ Maryland Terrapins",
    "start": "2026-12-19T18:00:00+00:00",
-   "books": 0,
-   "odds_age_min": null,
+   "books": 7,
+   "odds_age_min": 0.39800865,
    "sides": [
     {
-     "name": "South Carolina",
-     "fair": 0.3383838383838384,
-     "ask": 0.34
+     "name": "South Carolina Gamecocks",
+     "fair": 0.3359057325520624,
+     "ask": 0.33
     },
     {
-     "name": "Maryland",
-     "fair": 0.6616161616161617,
-     "ask": 0.66
+     "name": "Maryland Terrapins",
+     "fair": 0.6640942674479376,
+     "ask": 0.68
     }
    ],
    "pick": {
-    "team": "Maryland",
+    "team": "Maryland Terrapins",
     "type": "favorite",
-    "prob": 0.6616161616161617,
-    "price": 0.66,
+    "prob": 0.6640942674479376,
+    "price": 0.68,
     "contracts": null,
     "status": "blocked"
    },
    "why": "open-pick limit (15) reached",
-   "source": "kalshi",
+   "source": "sportsbooks",
    "three_way": false
   },
   {
@@ -2528,13 +1978,13 @@
    "sides": [
     {
      "name": "Western Michigan",
-     "fair": 0.5396039603960396,
-     "ask": 0.54
+     "fair": 0.5454545454545455,
+     "ask": 0.55
     },
     {
      "name": "Oakland",
-     "fair": 0.46039603960396036,
-     "ask": 0.47
+     "fair": 0.4545454545454546,
+     "ask": 0.46
     }
    ],
    "pick": null,
@@ -2552,20 +2002,20 @@
    "sides": [
     {
      "name": "Purdue",
-     "fair": 0.5989847715736041,
-     "ask": 0.61
+     "fair": 0.5959595959595959,
+     "ask": 0.6
     },
     {
      "name": "Dayton",
-     "fair": 0.401015228426396,
+     "fair": 0.4040404040404041,
      "ask": 0.41
     }
    ],
    "pick": {
     "team": "Purdue",
     "type": "favorite",
-    "prob": 0.5989847715736041,
-    "price": 0.61,
+    "prob": 0.5959595959595959,
+    "price": 0.6,
     "contracts": null,
     "status": "blocked"
    },
@@ -2583,20 +2033,20 @@
    "sides": [
     {
      "name": "Vermont",
-     "fair": 0.8049999999999999,
-     "ask": 0.82
+     "fair": 0.8080808080808082,
+     "ask": 0.81
     },
     {
      "name": "Boston University",
-     "fair": 0.195,
-     "ask": 0.21
+     "fair": 0.19191919191919193,
+     "ask": 0.2
     }
    ],
    "pick": {
     "team": "Vermont",
     "type": "favorite",
-    "prob": 0.8049999999999999,
-    "price": 0.82,
+    "prob": 0.8080808080808082,
+    "price": 0.81,
     "contracts": null,
     "status": "blocked"
    },
@@ -2638,20 +2088,20 @@
    "sides": [
     {
      "name": "Niagara",
-     "fair": 0.17766497461928932,
+     "fair": 0.18181818181818182,
      "ask": 0.19
     },
     {
      "name": "Mount St. Mary's",
-     "fair": 0.8223350253807107,
-     "ask": 0.83
+     "fair": 0.8181818181818182,
+     "ask": 0.82
     }
    ],
    "pick": {
     "team": "Mount St. Mary's",
     "type": "favorite",
-    "prob": 0.8223350253807107,
-    "price": 0.83,
+    "prob": 0.8181818181818182,
+    "price": 0.82,
     "contracts": null,
     "status": "blocked"
    },
@@ -2693,13 +2143,13 @@
    "sides": [
     {
      "name": "Yale",
-     "fair": 0.5959595959595959,
+     "fair": 0.6060606060606061,
      "ask": 0.61
     },
     {
      "name": "Western Kentucky",
-     "fair": 0.4040404040404041,
-     "ask": 0.42
+     "fair": 0.393939393939394,
+     "ask": 0.4
     }
    ],
    "pick": null,
@@ -2717,20 +2167,20 @@
    "sides": [
     {
      "name": "Louisiana",
-     "fair": 0.263681592039801,
-     "ask": 0.28
+     "fair": 0.26262626262626265,
+     "ask": 0.27
     },
     {
      "name": "Coastal Carolina",
-     "fair": 0.7363184079601991,
-     "ask": 0.75
+     "fair": 0.7373737373737373,
+     "ask": 0.74
     }
    ],
    "pick": {
     "team": "Coastal Carolina",
     "type": "favorite",
-    "prob": 0.7363184079601991,
-    "price": 0.75,
+    "prob": 0.7373737373737373,
+    "price": 0.74,
     "contracts": null,
     "status": "blocked"
    },
@@ -2741,56 +2191,56 @@
   {
    "series": "KXNHLGAME",
    "event_ticker": "KXNHLGAME-26DEC19CGYFLA",
-   "matchup": "Florida vs Calgary",
-   "start": "2026-12-19T18:00:00+00:00",
-   "books": 0,
-   "odds_age_min": null,
+   "matchup": "Calgary Flames @ Florida Panthers",
+   "start": "2026-12-19T18:10:00+00:00",
+   "books": 9,
+   "odds_age_min": 0.4873908166666666,
    "sides": [
     {
-     "name": "Florida",
-     "fair": 0.6881188118811881,
+     "name": "Florida Panthers",
+     "fair": 0.676932987354385,
      "ask": 0.69
     },
     {
-     "name": "Calgary",
-     "fair": 0.3118811881188119,
-     "ask": 0.31
+     "name": "Calgary Flames",
+     "fair": 0.32306701264561505,
+     "ask": 0.32
     }
    ],
    "pick": {
-    "team": "Florida",
+    "team": "Florida Panthers",
     "type": "favorite",
-    "prob": 0.6881188118811881,
+    "prob": 0.676932987354385,
     "price": 0.69,
     "contracts": null,
     "status": "blocked"
    },
    "why": "open-pick limit (15) reached",
-   "source": "kalshi",
+   "source": "sportsbooks",
    "three_way": false
   },
   {
    "series": "KXNCAAMBGAME",
    "event_ticker": "KXNCAAMBGAME-26DEC19EMULOU",
-   "matchup": "Louisville vs Eastern Michigan",
+   "matchup": "Eastern Michigan Eagles @ Louisville Cardinals",
    "start": "2026-12-19T18:30:00+00:00",
-   "books": 0,
-   "odds_age_min": null,
+   "books": 4,
+   "odds_age_min": 0.3313419833333333,
    "sides": [
     {
-     "name": "Louisville",
-     "fair": 0.985,
+     "name": "Louisville Cardinals",
+     "fair": 0.9547078113322316,
      "ask": 0.99
     },
     {
-     "name": "Eastern Michigan",
-     "fair": 0.015,
+     "name": "Eastern Michigan Eagles",
+     "fair": 0.04529218866776842,
      "ask": 0.02
     }
    ],
    "pick": null,
    "why": "priced 99\u00a2: risks $10 to win too little",
-   "source": "kalshi",
+   "source": "sportsbooks",
    "three_way": false
   },
   {
@@ -2803,48 +2253,24 @@
    "sides": [
     {
      "name": "Morgan St.",
-     "fair": 0.18686868686868688,
-     "ask": 0.19
+     "fair": 0.17766497461928932,
+     "ask": 0.18
     },
     {
      "name": "Hampton",
-     "fair": 0.813131313131313,
+     "fair": 0.8223350253807107,
      "ask": 0.82
     }
    ],
    "pick": {
     "team": "Hampton",
     "type": "favorite",
-    "prob": 0.813131313131313,
+    "prob": 0.8223350253807107,
     "price": 0.82,
     "contracts": null,
     "status": "blocked"
    },
    "why": "open-pick limit (15) reached",
-   "source": "kalshi",
-   "three_way": false
-  },
-  {
-   "series": "KXNCAAMBGAME",
-   "event_ticker": "KXNCAAMBGAME-26DEC19WRSTTEM",
-   "matchup": "Wright St. vs Temple",
-   "start": "2026-12-19T19:00:00+00:00",
-   "books": 0,
-   "odds_age_min": null,
-   "sides": [
-    {
-     "name": "Wright St.",
-     "fair": 0.5125628140703518,
-     "ask": 0.52
-    },
-    {
-     "name": "Temple",
-     "fair": 0.48743718592964824,
-     "ask": 0.5
-    }
-   ],
-   "pick": null,
-   "why": "the upset coin picked the underdog, but it isn't a clear value bet",
    "source": "kalshi",
    "three_way": false
   },
@@ -2858,13 +2284,13 @@
    "sides": [
     {
      "name": "Tarleton St.",
-     "fair": 0.3768844221105528,
-     "ask": 0.39
+     "fair": 0.405,
+     "ask": 0.41
     },
     {
      "name": "Florida Gulf Coast",
-     "fair": 0.6231155778894473,
-     "ask": 0.64
+     "fair": 0.595,
+     "ask": 0.6
     }
    ],
    "pick": null,
@@ -2898,61 +2324,6 @@
   },
   {
    "series": "KXNCAAMBGAME",
-   "event_ticker": "KXNCAAMBGAME-26DEC19BUFFOHIO",
-   "matchup": "Ohio vs Buffalo",
-   "start": "2026-12-19T19:00:00+00:00",
-   "books": 0,
-   "odds_age_min": null,
-   "sides": [
-    {
-     "name": "Ohio",
-     "fair": 0.6984924623115578,
-     "ask": 0.71
-    },
-    {
-     "name": "Buffalo",
-     "fair": 0.30150753768844224,
-     "ask": 0.32
-    }
-   ],
-   "pick": {
-    "team": "Ohio",
-    "type": "favorite",
-    "prob": 0.6984924623115578,
-    "price": 0.71,
-    "contracts": null,
-    "status": "blocked"
-   },
-   "why": "open-pick limit (15) reached",
-   "source": "kalshi",
-   "three_way": false
-  },
-  {
-   "series": "KXNCAAMBGAME",
-   "event_ticker": "KXNCAAMBGAME-26DEC19BGSUAKR",
-   "matchup": "Bowling Green vs Akron",
-   "start": "2026-12-19T19:00:00+00:00",
-   "books": 0,
-   "odds_age_min": null,
-   "sides": [
-    {
-     "name": "Bowling Green",
-     "fair": 0.21287128712871287,
-     "ask": 0.22
-    },
-    {
-     "name": "Akron",
-     "fair": 0.7871287128712872,
-     "ask": 0.79
-    }
-   ],
-   "pick": null,
-   "why": "the upset coin picked the underdog, but it isn't a clear value bet",
-   "source": "kalshi",
-   "three_way": false
-  },
-  {
-   "series": "KXNCAAMBGAME",
    "event_ticker": "KXNCAAMBGAME-26DEC19CHSSDAK",
    "matchup": "South Dakota vs Chicago St.",
    "start": "2026-12-19T19:00:00+00:00",
@@ -2961,48 +2332,17 @@
    "sides": [
     {
      "name": "South Dakota",
-     "fair": 0.7638190954773869,
-     "ask": 0.77
+     "fair": 0.7711442786069653,
+     "ask": 0.78
     },
     {
      "name": "Chicago St.",
-     "fair": 0.23618090452261306,
-     "ask": 0.24
+     "fair": 0.22885572139303484,
+     "ask": 0.23
     }
    ],
    "pick": null,
    "why": "the upset coin picked the underdog, but it isn't a clear value bet",
-   "source": "kalshi",
-   "three_way": false
-  },
-  {
-   "series": "KXNCAAMBGAME",
-   "event_ticker": "KXNCAAMBGAME-26DEC19MERCHAT",
-   "matchup": "Mercer vs Chattanooga",
-   "start": "2026-12-19T19:00:00+00:00",
-   "books": 0,
-   "odds_age_min": null,
-   "sides": [
-    {
-     "name": "Mercer",
-     "fair": 0.37810945273631846,
-     "ask": 0.39
-    },
-    {
-     "name": "Chattanooga",
-     "fair": 0.6218905472636816,
-     "ask": 0.63
-    }
-   ],
-   "pick": {
-    "team": "Chattanooga",
-    "type": "favorite",
-    "prob": 0.6218905472636816,
-    "price": 0.63,
-    "contracts": null,
-    "status": "blocked"
-   },
-   "why": "open-pick limit (15) reached",
    "source": "kalshi",
    "three_way": false
   },
@@ -3016,17 +2356,24 @@
    "sides": [
     {
      "name": "Stetson",
-     "fair": 0.4577114427860697,
-     "ask": 0.47
+     "fair": 0.445,
+     "ask": 0.45
     },
     {
      "name": "Abilene Christian",
-     "fair": 0.5422885572139304,
+     "fair": 0.555,
      "ask": 0.56
     }
    ],
-   "pick": null,
-   "why": "under 55% win chance, too close to call",
+   "pick": {
+    "team": "Abilene Christian",
+    "type": "favorite",
+    "prob": 0.555,
+    "price": 0.56,
+    "contracts": null,
+    "status": "blocked"
+   },
+   "why": "open-pick limit (15) reached",
    "source": "kalshi",
    "three_way": false
   },
@@ -3040,19 +2387,19 @@
    "sides": [
     {
      "name": "West Georgia",
-     "fair": 0.63,
+     "fair": 0.625,
      "ask": 0.64
     },
     {
      "name": "West Florida",
-     "fair": 0.37,
-     "ask": 0.38
+     "fair": 0.375,
+     "ask": 0.39
     }
    ],
    "pick": {
     "team": "West Georgia",
     "type": "favorite",
-    "prob": 0.63,
+    "prob": 0.625,
     "price": 0.64,
     "contracts": null,
     "status": "blocked"
@@ -3071,13 +2418,13 @@
    "sides": [
     {
      "name": "Maryland-Eastern Shore",
-     "fair": 0.11499999999999999,
+     "fair": 0.11,
      "ask": 0.12
     },
     {
      "name": "Hampton",
-     "fair": 0.885,
-     "ask": 0.89
+     "fair": 0.89,
+     "ask": 0.9
     }
    ],
    "pick": {
@@ -3102,12 +2449,12 @@
    "sides": [
     {
      "name": "UNC Wilmington",
-     "fair": 0.845,
-     "ask": 0.86
+     "fair": 0.8391959798994975,
+     "ask": 0.85
     },
     {
      "name": "Radford",
-     "fair": 0.15500000000000003,
+     "fair": 0.16080402010050251,
      "ask": 0.17
     }
    ],
@@ -3133,13 +2480,13 @@
    "sides": [
     {
      "name": "Presbyterian",
-     "fair": 0.63,
-     "ask": 0.65
+     "fair": 0.645,
+     "ask": 0.66
     },
     {
      "name": "Navy",
-     "fair": 0.37,
-     "ask": 0.39
+     "fair": 0.355,
+     "ask": 0.37
     }
    ],
    "pick": null,
@@ -3149,33 +2496,143 @@
   },
   {
    "series": "KXNCAAMBGAME",
-   "event_ticker": "KXNCAAMBGAME-26DEC19KENNUSF",
-   "matchup": "South Florida vs Kennesaw St.",
+   "event_ticker": "KXNCAAMBGAME-26DEC19WRSTTEM",
+   "matchup": "Wright St Raiders @ Temple Owls",
    "start": "2026-12-19T19:00:00+00:00",
-   "books": 0,
-   "odds_age_min": null,
+   "books": 5,
+   "odds_age_min": 0.39800865,
    "sides": [
     {
-     "name": "South Florida",
-     "fair": 0.8040201005025125,
+     "name": "Wright St Raiders",
+     "fair": 0.5085820970828133,
+     "ask": 0.49
+    },
+    {
+     "name": "Temple Owls",
+     "fair": 0.4914179029171867,
+     "ask": 0.52
+    }
+   ],
+   "pick": null,
+   "why": "the upset coin picked the underdog, but it isn't a clear value bet",
+   "source": "sportsbooks",
+   "three_way": false
+  },
+  {
+   "series": "KXNCAAMBGAME",
+   "event_ticker": "KXNCAAMBGAME-26DEC19BUFFOHIO",
+   "matchup": "Buffalo Bulls @ Ohio Bobcats",
+   "start": "2026-12-19T19:00:00+00:00",
+   "books": 7,
+   "odds_age_min": 0.39800865,
+   "sides": [
+    {
+     "name": "Ohio Bobcats",
+     "fair": 0.6842358103784651,
+     "ask": 0.7
+    },
+    {
+     "name": "Buffalo Bulls",
+     "fair": 0.31576418962153474,
+     "ask": 0.32
+    }
+   ],
+   "pick": {
+    "team": "Ohio Bobcats",
+    "type": "favorite",
+    "prob": 0.6842358103784651,
+    "price": 0.7,
+    "contracts": null,
+    "status": "blocked"
+   },
+   "why": "open-pick limit (15) reached",
+   "source": "sportsbooks",
+   "three_way": false
+  },
+  {
+   "series": "KXNCAAMBGAME",
+   "event_ticker": "KXNCAAMBGAME-26DEC19BGSUAKR",
+   "matchup": "Bowling Green Falcons @ Akron Zips",
+   "start": "2026-12-19T19:00:00+00:00",
+   "books": 5,
+   "odds_age_min": 0.39800865,
+   "sides": [
+    {
+     "name": "Bowling Green Falcons",
+     "fair": 0.21357645859302327,
+     "ask": 0.22
+    },
+    {
+     "name": "Akron Zips",
+     "fair": 0.7864235414069768,
+     "ask": 0.79
+    }
+   ],
+   "pick": null,
+   "why": "the upset coin picked the underdog, but it isn't a clear value bet",
+   "source": "sportsbooks",
+   "three_way": false
+  },
+  {
+   "series": "KXNCAAMBGAME",
+   "event_ticker": "KXNCAAMBGAME-26DEC19MERCHAT",
+   "matchup": "Mercer Bears @ Chattanooga Mocs",
+   "start": "2026-12-19T19:00:00+00:00",
+   "books": 7,
+   "odds_age_min": 0.39800865,
+   "sides": [
+    {
+     "name": "Mercer Bears",
+     "fair": 0.3755149217068263,
+     "ask": 0.39
+    },
+    {
+     "name": "Chattanooga Mocs",
+     "fair": 0.6244850782931737,
+     "ask": 0.63
+    }
+   ],
+   "pick": {
+    "team": "Chattanooga Mocs",
+    "type": "favorite",
+    "prob": 0.6244850782931737,
+    "price": 0.63,
+    "contracts": null,
+    "status": "blocked"
+   },
+   "why": "open-pick limit (15) reached",
+   "source": "sportsbooks",
+   "three_way": false
+  },
+  {
+   "series": "KXNCAAMBGAME",
+   "event_ticker": "KXNCAAMBGAME-26DEC19KENNUSF",
+   "matchup": "Kennesaw St Owls @ South Florida Bulls",
+   "start": "2026-12-19T19:00:00+00:00",
+   "books": 5,
+   "odds_age_min": 0.39800865,
+   "sides": [
+    {
+     "name": "South Florida Bulls",
+     "fair": 0.7945881525066292,
      "ask": 0.81
     },
     {
-     "name": "Kennesaw St.",
-     "fair": 0.19597989949748743,
+     "name": "Kennesaw St Owls",
+     "fair": 0.20541184749337082,
      "ask": 0.2
     }
    ],
    "pick": {
-    "team": "South Florida",
+    "team": "South Florida Bulls",
     "type": "favorite",
-    "prob": 0.8040201005025125,
+    "prob": 0.7945881525066292,
     "price": 0.81,
     "contracts": null,
     "status": "blocked"
    },
    "why": "open-pick limit (15) reached",
-   "source": "kalshi",
+   "source": "sportsbooks",
    "three_way": false
   },
   {
@@ -3188,13 +2645,13 @@
    "sides": [
     {
      "name": "Michigan St.",
-     "fair": 0.86,
-     "ask": 0.87
+     "fair": 0.8693467336683417,
+     "ask": 0.88
     },
     {
      "name": "Gonzaga",
-     "fair": 0.14,
-     "ask": 0.15
+     "fair": 0.1306532663316583,
+     "ask": 0.14
     }
    ],
    "pick": {
@@ -3250,19 +2707,19 @@
    "sides": [
     {
      "name": "UTEP",
-     "fair": 0.196969696969697,
-     "ask": 0.21
+     "fair": 0.20202020202020204,
+     "ask": 0.22
     },
     {
      "name": "UC Santa Barbara",
-     "fair": 0.8030303030303031,
+     "fair": 0.797979797979798,
      "ask": 0.81
     }
    ],
    "pick": {
     "team": "UC Santa Barbara",
     "type": "favorite",
-    "prob": 0.8030303030303031,
+    "prob": 0.797979797979798,
     "price": 0.81,
     "contracts": null,
     "status": "blocked"
@@ -3281,13 +2738,13 @@
    "sides": [
     {
      "name": "LIU",
-     "fair": 0.13775510204081634,
+     "fair": 0.14141414141414144,
      "ask": 0.15
     },
     {
      "name": "Lehigh",
-     "fair": 0.8622448979591837,
-     "ask": 0.86
+     "fair": 0.8585858585858586,
+     "ask": 0.87
     }
    ],
    "pick": {
@@ -3343,19 +2800,19 @@
    "sides": [
     {
      "name": "North Florida",
-     "fair": 0.3869346733668342,
+     "fair": 0.38383838383838387,
      "ask": 0.4
     },
     {
      "name": "Florida Atlantic",
-     "fair": 0.6130653266331658,
+     "fair": 0.6161616161616161,
      "ask": 0.63
     }
    ],
    "pick": {
     "team": "Florida Atlantic",
     "type": "favorite",
-    "prob": 0.6130653266331658,
+    "prob": 0.6161616161616161,
     "price": 0.63,
     "contracts": null,
     "status": "blocked"
@@ -3398,20 +2855,20 @@
    "sides": [
     {
      "name": "Quinnipiac",
-     "fair": 0.35678391959798994,
+     "fair": 0.36,
      "ask": 0.37
     },
     {
      "name": "Iona",
-     "fair": 0.6432160804020101,
-     "ask": 0.66
+     "fair": 0.64,
+     "ask": 0.65
     }
    ],
    "pick": {
     "team": "Iona",
     "type": "favorite",
-    "prob": 0.6432160804020101,
-    "price": 0.66,
+    "prob": 0.64,
+    "price": 0.65,
     "contracts": null,
     "status": "blocked"
    },
@@ -3429,20 +2886,20 @@
    "sides": [
     {
      "name": "Rider",
-     "fair": 0.42713567839195976,
+     "fair": 0.43,
      "ask": 0.44
     },
     {
      "name": "Canisius",
-     "fair": 0.5728643216080402,
-     "ask": 0.59
+     "fair": 0.5700000000000001,
+     "ask": 0.58
     }
    ],
    "pick": {
     "team": "Canisius",
     "type": "favorite",
-    "prob": 0.5728643216080402,
-    "price": 0.59,
+    "prob": 0.5700000000000001,
+    "price": 0.58,
     "contracts": null,
     "status": "blocked"
    },
@@ -3570,20 +3027,20 @@
    "sides": [
     {
      "name": "Utah St.",
-     "fair": 0.32,
+     "fair": 0.3248730964467005,
      "ask": 0.34
     },
     {
      "name": "San Diego",
-     "fair": 0.6799999999999999,
-     "ask": 0.7
+     "fair": 0.6751269035532994,
+     "ask": 0.69
     }
    ],
    "pick": {
     "team": "San Diego",
     "type": "favorite",
-    "prob": 0.6799999999999999,
-    "price": 0.7,
+    "prob": 0.6751269035532994,
+    "price": 0.69,
     "contracts": null,
     "status": "blocked"
    },
@@ -3694,19 +3151,19 @@
    "sides": [
     {
      "name": "Southern Miss",
-     "fair": 0.6903553299492386,
+     "fair": 0.6919191919191919,
      "ask": 0.69
     },
     {
      "name": "Old Dominion",
-     "fair": 0.30964467005076146,
+     "fair": 0.30808080808080807,
      "ask": 0.31
     }
    ],
    "pick": {
     "team": "Southern Miss",
     "type": "favorite",
-    "prob": 0.6903553299492386,
+    "prob": 0.6919191919191919,
     "price": 0.69,
     "contracts": null,
     "status": "blocked"
@@ -3773,12 +3230,12 @@
    "sides": [
     {
      "name": "Winthrop",
-     "fair": 0.4773869346733668,
+     "fair": 0.475,
      "ask": 0.48
     },
     {
      "name": "Mercer",
-     "fair": 0.5226130653266332,
+     "fair": 0.525,
      "ask": 0.53
     }
    ],
@@ -3828,13 +3285,13 @@
    "sides": [
     {
      "name": "West Florida",
-     "fair": 0.19289340101522845,
+     "fair": 0.19289340101522842,
      "ask": 0.21
     },
     {
      "name": "West Georgia",
      "fair": 0.8071065989847716,
-     "ask": 0.82
+     "ask": 0.81
     }
    ],
    "pick": null,
@@ -3852,19 +3309,19 @@
    "sides": [
     {
      "name": "North Alabama",
-     "fair": 0.7244897959183674,
+     "fair": 0.7208121827411167,
      "ask": 0.72
     },
     {
      "name": "Queens University",
-     "fair": 0.2755102040816327,
+     "fair": 0.27918781725888325,
      "ask": 0.28
     }
    ],
    "pick": {
     "team": "North Alabama",
     "type": "favorite",
-    "prob": 0.7244897959183674,
+    "prob": 0.7208121827411167,
     "price": 0.72,
     "contracts": null,
     "status": "blocked"
@@ -3924,25 +3381,25 @@
   {
    "series": "KXNCAAMBGAME",
    "event_ticker": "KXNCAAMBGAME-26DEC19UKUNC",
-   "matchup": "North Carolina vs Kentucky",
+   "matchup": "Kentucky Wildcats @ North Carolina Tar Heels",
    "start": "2026-12-19T19:30:00+00:00",
-   "books": 0,
-   "odds_age_min": null,
+   "books": 5,
+   "odds_age_min": 0.39800865,
    "sides": [
     {
-     "name": "North Carolina",
-     "fair": 0.505,
-     "ask": 0.51
+     "name": "North Carolina Tar Heels",
+     "fair": 0.4985345650416422,
+     "ask": 0.5
     },
     {
-     "name": "Kentucky",
-     "fair": 0.495,
+     "name": "Kentucky Wildcats",
+     "fair": 0.5014654349583578,
      "ask": 0.5
     }
    ],
    "pick": null,
    "why": "the upset coin picked the underdog, but it isn't a clear value bet",
-   "source": "kalshi",
+   "source": "sportsbooks",
    "three_way": false
   },
   {
@@ -3955,19 +3412,19 @@
    "sides": [
     {
      "name": "Lipscomb",
-     "fair": 0.23529411764705882,
+     "fair": 0.2277227722772277,
      "ask": 0.24
     },
     {
      "name": "Eastern Kentucky",
-     "fair": 0.7647058823529412,
+     "fair": 0.7722772277227723,
      "ask": 0.78
     }
    ],
    "pick": {
     "team": "Eastern Kentucky",
     "type": "favorite",
-    "prob": 0.7647058823529412,
+    "prob": 0.7722772277227723,
     "price": 0.78,
     "contracts": null,
     "status": "blocked"
@@ -3982,16 +3439,16 @@
    "matchup": "Juventus @ AS Roma",
    "start": "2026-12-19T19:45:00+00:00",
    "books": 9,
-   "odds_age_min": 958.8588332833333,
+   "odds_age_min": 0.7488668666666667,
    "sides": [
     {
      "name": "AS Roma",
-     "fair": 0.4909526820427394,
+     "fair": 0.48962889941367327,
      "ask": 0.5
     },
     {
      "name": "Juventus",
-     "fair": 0.2407221053215515,
+     "fair": 0.24369141140801764,
      "ask": 0.25
     }
    ],
@@ -3999,78 +3456,6 @@
    "why": "under 55% win chance, too close to call",
    "source": "sportsbooks",
    "three_way": true
-  },
-  {
-   "series": "KXNCAAMBGAME",
-   "event_ticker": "KXNCAAMBGAME-26DEC19EIUNIU",
-   "matchup": "Northern Illinois vs Eastern Illinois",
-   "start": "2026-12-19T20:00:00+00:00",
-   "books": 0,
-   "odds_age_min": null,
-   "sides": [
-    {
-     "name": "Northern Illinois",
-     "fair": 0.9045226130653267,
-     "ask": 0.91
-    },
-    {
-     "name": "Eastern Illinois",
-     "fair": 0.09547738693467336,
-     "ask": 0.1
-    }
-   ],
-   "pick": null,
-   "why": "priced 91\u00a2: risks $10 to win too little",
-   "source": "kalshi",
-   "three_way": false
-  },
-  {
-   "series": "KXNCAAMBGAME",
-   "event_ticker": "KXNCAAMBGAME-26DEC19VCUMSST",
-   "matchup": "VCU vs Mississippi St.",
-   "start": "2026-12-19T20:00:00+00:00",
-   "books": 0,
-   "odds_age_min": null,
-   "sides": [
-    {
-     "name": "VCU",
-     "fair": 0.52,
-     "ask": 0.53
-    },
-    {
-     "name": "Mississippi St.",
-     "fair": 0.48,
-     "ask": 0.49
-    }
-   ],
-   "pick": null,
-   "why": "under 55% win chance, too close to call",
-   "source": "kalshi",
-   "three_way": false
-  },
-  {
-   "series": "KXNCAAMBGAME",
-   "event_ticker": "KXNCAAMBGAME-26DEC19RICEDEN",
-   "matchup": "Rice vs Denver",
-   "start": "2026-12-19T20:00:00+00:00",
-   "books": 0,
-   "odds_age_min": null,
-   "sides": [
-    {
-     "name": "Rice",
-     "fair": 0.5025125628140703,
-     "ask": 0.51
-    },
-    {
-     "name": "Denver",
-     "fair": 0.49748743718592964,
-     "ask": 0.5
-    }
-   ],
-   "pick": null,
-   "why": "under 55% win chance, too close to call",
-   "source": "kalshi",
-   "three_way": false
   },
   {
    "series": "KXNCAAMBGAME",
@@ -4106,19 +3491,19 @@
    "sides": [
     {
      "name": "Austin Peay",
-     "fair": 0.6934673366834171,
+     "fair": 0.6950000000000001,
      "ask": 0.71
     },
     {
      "name": "Bellarmine",
-     "fair": 0.30653266331658297,
-     "ask": 0.33
+     "fair": 0.305,
+     "ask": 0.32
     }
    ],
    "pick": {
     "team": "Austin Peay",
     "type": "favorite",
-    "prob": 0.6934673366834171,
+    "prob": 0.6950000000000001,
     "price": 0.71,
     "contracts": null,
     "status": "blocked"
@@ -4137,19 +3522,19 @@
    "sides": [
     {
      "name": "Kansas City",
-     "fair": 0.6783919597989949,
+     "fair": 0.6767676767676768,
      "ask": 0.68
     },
     {
      "name": "Lindenwood",
-     "fair": 0.321608040201005,
+     "fair": 0.32323232323232326,
      "ask": 0.33
     }
    ],
    "pick": {
     "team": "Kansas City",
     "type": "favorite",
-    "prob": 0.6783919597989949,
+    "prob": 0.6767676767676768,
     "price": 0.68,
     "contracts": null,
     "status": "blocked"
@@ -4160,88 +3545,160 @@
   },
   {
    "series": "KXNCAAMBGAME",
-   "event_ticker": "KXNCAAMBGAME-26DEC19JMUUSM",
-   "matchup": "Southern Miss vs James Madison",
+   "event_ticker": "KXNCAAMBGAME-26DEC19EIUNIU",
+   "matchup": "Eastern Illinois Panthers @ Northern Illinois Huskies",
    "start": "2026-12-19T20:00:00+00:00",
-   "books": 0,
-   "odds_age_min": null,
+   "books": 4,
+   "odds_age_min": 0.4396753166666667,
    "sides": [
     {
-     "name": "Southern Miss",
-     "fair": 0.3712871287128713,
+     "name": "Northern Illinois Huskies",
+     "fair": 0.8974244024750567,
+     "ask": 0.92
+    },
+    {
+     "name": "Eastern Illinois Panthers",
+     "fair": 0.10257559752494322,
+     "ask": 0.1
+    }
+   ],
+   "pick": null,
+   "why": "priced 92\u00a2: risks $10 to win too little",
+   "source": "sportsbooks",
+   "three_way": false
+  },
+  {
+   "series": "KXNCAAMBGAME",
+   "event_ticker": "KXNCAAMBGAME-26DEC19VCUMSST",
+   "matchup": "VCU Rams @ Mississippi St Bulldogs",
+   "start": "2026-12-19T20:00:00+00:00",
+   "books": 6,
+   "odds_age_min": 0.4396753166666667,
+   "sides": [
+    {
+     "name": "VCU Rams",
+     "fair": 0.5249745366107785,
+     "ask": 0.52
+    },
+    {
+     "name": "Mississippi St Bulldogs",
+     "fair": 0.4750254633892215,
+     "ask": 0.49
+    }
+   ],
+   "pick": null,
+   "why": "under 55% win chance, too close to call",
+   "source": "sportsbooks",
+   "three_way": false
+  },
+  {
+   "series": "KXNCAAMBGAME",
+   "event_ticker": "KXNCAAMBGAME-26DEC19RICEDEN",
+   "matchup": "Rice Owls @ Denver Pioneers",
+   "start": "2026-12-19T20:00:00+00:00",
+   "books": 6,
+   "odds_age_min": 0.4396753166666667,
+   "sides": [
+    {
+     "name": "Rice Owls",
+     "fair": 0.5176325312323722,
+     "ask": 0.54
+    },
+    {
+     "name": "Denver Pioneers",
+     "fair": 0.48236746876762776,
+     "ask": 0.5
+    }
+   ],
+   "pick": null,
+   "why": "under 55% win chance, too close to call",
+   "source": "sportsbooks",
+   "three_way": false
+  },
+  {
+   "series": "KXNCAAMBGAME",
+   "event_ticker": "KXNCAAMBGAME-26DEC19JMUUSM",
+   "matchup": "James Madison Dukes @ Southern Miss Golden Eagles",
+   "start": "2026-12-19T20:00:00+00:00",
+   "books": 6,
+   "odds_age_min": 0.4396753166666667,
+   "sides": [
+    {
+     "name": "Southern Miss Golden Eagles",
+     "fair": 0.3676950638383964,
      "ask": 0.38
     },
     {
-     "name": "James Madison",
-     "fair": 0.6287128712871287,
-     "ask": 0.64
+     "name": "James Madison Dukes",
+     "fair": 0.6323049361616037,
+     "ask": 0.63
     }
    ],
    "pick": {
-    "team": "James Madison",
+    "team": "James Madison Dukes",
     "type": "favorite",
-    "prob": 0.6287128712871287,
-    "price": 0.64,
+    "prob": 0.6323049361616037,
+    "price": 0.63,
     "contracts": null,
     "status": "blocked"
    },
    "why": "open-pick limit (15) reached",
-   "source": "kalshi",
+   "source": "sportsbooks",
    "three_way": false
   },
   {
    "series": "KXNCAAMBGAME",
    "event_ticker": "KXNCAAMBGAME-26DEC19GASOARST",
-   "matchup": "Georgia Southern vs Arkansas St.",
+   "matchup": "Georgia Southern Eagles @ Arkansas St Red Wolves",
    "start": "2026-12-19T20:00:00+00:00",
-   "books": 0,
-   "odds_age_min": null,
+   "books": 3,
+   "odds_age_min": 0.48134198333333333,
    "sides": [
     {
-     "name": "Georgia Southern",
-     "fair": 0.13,
+     "name": "Georgia Southern Eagles",
+     "fair": 0.14035139483361583,
      "ask": 0.15
     },
     {
-     "name": "Arkansas St.",
-     "fair": 0.87,
-     "ask": 0.89
+     "name": "Arkansas St Red Wolves",
+     "fair": 0.8596486051663842,
+     "ask": 0.88
     }
    ],
    "pick": null,
    "why": "underdog under 15%: a long shot, not a pick",
-   "source": "kalshi",
+   "source": "sportsbooks",
    "three_way": false
   },
   {
    "series": "KXNCAAMBGAME",
    "event_ticker": "KXNCAAMBGAME-26DEC19GTBUT",
-   "matchup": "Georgia Tech vs Butler",
+   "matchup": "Butler Bulldogs @ Georgia Tech Yellow Jackets",
    "start": "2026-12-19T20:00:00+00:00",
-   "books": 0,
-   "odds_age_min": null,
+   "books": 6,
+   "odds_age_min": 0.4396753166666667,
    "sides": [
     {
-     "name": "Georgia Tech",
-     "fair": 0.215,
+     "name": "Georgia Tech Yellow Jackets",
+     "fair": 0.21753129809437896,
      "ask": 0.22
     },
     {
-     "name": "Butler",
-     "fair": 0.785,
+     "name": "Butler Bulldogs",
+     "fair": 0.782468701905621,
      "ask": 0.79
     }
    ],
    "pick": {
-    "team": "Butler",
+    "team": "Butler Bulldogs",
     "type": "favorite",
-    "prob": 0.785,
+    "prob": 0.782468701905621,
     "price": 0.79,
     "contracts": null,
     "status": "blocked"
    },
    "why": "open-pick limit (15) reached",
-   "source": "kalshi",
+   "source": "sportsbooks",
    "three_way": false
   },
   {
@@ -4476,18 +3933,18 @@
    "event_ticker": "KXLALIGAGAME-26DEC19BARRSO",
    "matchup": "Real Sociedad @ Barcelona",
    "start": "2026-12-19T20:00:00+00:00",
-   "books": 7,
-   "odds_age_min": 6650.7747045,
+   "books": 8,
+   "odds_age_min": 0.7631140166666668,
    "sides": [
     {
      "name": "Real Sociedad",
-     "fair": 0.06140639680863852,
+     "fair": 0.05914329090492836,
      "ask": 0.06
     },
     {
      "name": "Barcelona",
-     "fair": 0.8433167236447413,
-     "ask": 0.87
+     "fair": 0.8494121550847205,
+     "ask": 0.88
     }
    ],
    "pick": null,
@@ -4498,87 +3955,63 @@
   {
    "series": "KXNCAAMBGAME",
    "event_ticker": "KXNCAAMBGAME-26DEC19TOWSGMU",
-   "matchup": "Towson vs George Mason",
+   "matchup": "Towson Tigers @ George Mason Patriots",
    "start": "2026-12-19T20:30:00+00:00",
-   "books": 0,
-   "odds_age_min": null,
+   "books": 6,
+   "odds_age_min": 0.4396753166666667,
    "sides": [
     {
-     "name": "Towson",
-     "fair": 0.31658291457286436,
+     "name": "Towson Tigers",
+     "fair": 0.3258885716013772,
      "ask": 0.33
     },
     {
-     "name": "George Mason",
-     "fair": 0.6834170854271356,
-     "ask": 0.7
+     "name": "George Mason Patriots",
+     "fair": 0.6741114283986228,
+     "ask": 0.69
     }
    ],
    "pick": {
-    "team": "George Mason",
+    "team": "George Mason Patriots",
     "type": "favorite",
-    "prob": 0.6834170854271356,
-    "price": 0.7,
+    "prob": 0.6741114283986228,
+    "price": 0.69,
     "contracts": null,
     "status": "blocked"
    },
    "why": "open-pick limit (15) reached",
-   "source": "kalshi",
-   "three_way": false
-  },
-  {
-   "series": "KXNCAAMBGAME",
-   "event_ticker": "KXNCAAMBGAME-26DEC19WVUWAKE",
-   "matchup": "West Virginia vs Wake Forest",
-   "start": "2026-12-19T20:30:00+00:00",
-   "books": 0,
-   "odds_age_min": null,
-   "sides": [
-    {
-     "name": "West Virginia",
-     "fair": 0.7272727272727273,
-     "ask": 0.73
-    },
-    {
-     "name": "Wake Forest",
-     "fair": 0.27272727272727276,
-     "ask": 0.28
-    }
-   ],
-   "pick": null,
-   "why": "the upset coin picked the underdog, but it isn't a clear value bet",
-   "source": "kalshi",
+   "source": "sportsbooks",
    "three_way": false
   },
   {
    "series": "KXNCAAMBGAME",
    "event_ticker": "KXNCAAMBGAME-26DEC19UNLVSMU",
-   "matchup": "UNLV vs SMU",
+   "matchup": "UNLV Rebels @ SMU Mustangs",
    "start": "2026-12-19T20:30:00+00:00",
-   "books": 0,
-   "odds_age_min": null,
+   "books": 6,
+   "odds_age_min": 0.4396753166666667,
    "sides": [
     {
-     "name": "UNLV",
-     "fair": 0.275,
+     "name": "UNLV Rebels",
+     "fair": 0.27669994776560675,
      "ask": 0.28
     },
     {
-     "name": "SMU",
-     "fair": 0.725,
+     "name": "SMU Mustangs",
+     "fair": 0.7233000522343933,
      "ask": 0.73
     }
    ],
    "pick": {
-    "team": "SMU",
+    "team": "SMU Mustangs",
     "type": "favorite",
-    "prob": 0.725,
+    "prob": 0.7233000522343933,
     "price": 0.73,
     "contracts": null,
     "status": "blocked"
    },
    "why": "open-pick limit (15) reached",
-   "source": "kalshi",
+   "source": "sportsbooks",
    "three_way": false
   },
   {
@@ -4591,12 +4024,12 @@
    "sides": [
     {
      "name": "Texas St.",
-     "fair": 0.9849246231155778,
+     "fair": 0.985,
      "ask": 0.99
     },
     {
      "name": "Arkansas-Pine Bluff",
-     "fair": 0.01507537688442211,
+     "fair": 0.015,
      "ask": 0.02
     }
    ],
@@ -4615,19 +4048,19 @@
    "sides": [
     {
      "name": "Southeastern Louisiana",
-     "fair": 0.1708542713567839,
+     "fair": 0.17258883248730966,
      "ask": 0.18
     },
     {
      "name": "East Texas A&M",
-     "fair": 0.8291457286432161,
+     "fair": 0.8274111675126904,
      "ask": 0.84
     }
    ],
    "pick": {
     "team": "East Texas A&M",
     "type": "favorite",
-    "prob": 0.8291457286432161,
+    "prob": 0.8274111675126904,
     "price": 0.84,
     "contracts": null,
     "status": "blocked"
@@ -4637,50 +4070,74 @@
    "three_way": false
   },
   {
-   "series": "KXNHLGAME",
-   "event_ticker": "KXNHLGAME-26DEC19UTAEDM",
-   "matchup": "Utah vs Edmonton",
-   "start": "2026-12-19T20:30:00+00:00",
-   "books": 0,
-   "odds_age_min": null,
-   "sides": [
-    {
-     "name": "Utah",
-     "fair": 0.46499999999999997,
-     "ask": 0.47
-    },
-    {
-     "name": "Edmonton",
-     "fair": 0.535,
-     "ask": 0.54
-    }
-   ],
-   "pick": null,
-   "why": "under 55% win chance, too close to call",
-   "source": "kalshi",
-   "three_way": false
-  },
-  {
    "series": "KXNCAAFGAME",
    "event_ticker": "KXNCAAFGAME-26DEC19BSUTEX",
    "matchup": "Boise State Broncos @ Texas Longhorns",
    "start": "2026-12-19T20:30:00+00:00",
    "books": 8,
-   "odds_age_min": 958.3715404666666,
+   "odds_age_min": 0.9559793833333334,
    "sides": [
     {
      "name": "Texas Longhorns",
-     "fair": 0.8712049460380346,
+     "fair": 0.8692756785046544,
      "ask": 0.89
     },
     {
      "name": "Boise State Broncos",
-     "fair": 0.12879505396196542,
+     "fair": 0.13072432149534563,
      "ask": 0.12
     }
    ],
    "pick": null,
    "why": "underdog under 15%: a long shot, not a pick",
+   "source": "sportsbooks",
+   "three_way": false
+  },
+  {
+   "series": "KXNHLGAME",
+   "event_ticker": "KXNHLGAME-26DEC19UTAEDM",
+   "matchup": "Utah Mammoth @ Edmonton Oilers",
+   "start": "2026-12-19T20:40:00+00:00",
+   "books": 9,
+   "odds_age_min": 0.4873908166666666,
+   "sides": [
+    {
+     "name": "Utah Mammoth",
+     "fair": 0.4744123975683249,
+     "ask": 0.47
+    },
+    {
+     "name": "Edmonton Oilers",
+     "fair": 0.5255876024316752,
+     "ask": 0.54
+    }
+   ],
+   "pick": null,
+   "why": "under 55% win chance, too close to call",
+   "source": "sportsbooks",
+   "three_way": false
+  },
+  {
+   "series": "KXNCAAMBGAME",
+   "event_ticker": "KXNCAAMBGAME-26DEC19WVUWAKE",
+   "matchup": "West Virginia Mountaineers @ Wake Forest Demon Deacons",
+   "start": "2026-12-19T20:45:00+00:00",
+   "books": 6,
+   "odds_age_min": 0.4396753166666667,
+   "sides": [
+    {
+     "name": "West Virginia Mountaineers",
+     "fair": 0.7156839619223861,
+     "ask": 0.74
+    },
+    {
+     "name": "Wake Forest Demon Deacons",
+     "fair": 0.28431603807761374,
+     "ask": 0.27
+    }
+   ],
+   "pick": null,
+   "why": "the upset coin picked the underdog, but it isn't a clear value bet",
    "source": "sportsbooks",
    "three_way": false
   },
@@ -4710,123 +4167,6 @@
   },
   {
    "series": "KXNCAAMBGAME",
-   "event_ticker": "KXNCAAMBGAME-26DEC19WCUFUR",
-   "matchup": "Western Carolina vs Furman",
-   "start": "2026-12-19T21:00:00+00:00",
-   "books": 0,
-   "odds_age_min": null,
-   "sides": [
-    {
-     "name": "Western Carolina",
-     "fair": 0.2777777777777778,
-     "ask": 0.29
-    },
-    {
-     "name": "Furman",
-     "fair": 0.7222222222222222,
-     "ask": 0.72
-    }
-   ],
-   "pick": {
-    "team": "Furman",
-    "type": "favorite",
-    "prob": 0.7222222222222222,
-    "price": 0.72,
-    "contracts": null,
-    "status": "blocked"
-   },
-   "why": "open-pick limit (15) reached",
-   "source": "kalshi",
-   "three_way": false
-  },
-  {
-   "series": "KXNCAAMBGAME",
-   "event_ticker": "KXNCAAMBGAME-26DEC19UNCGETSU",
-   "matchup": "UNC Greensboro vs East Tennessee St.",
-   "start": "2026-12-19T21:00:00+00:00",
-   "books": 0,
-   "odds_age_min": null,
-   "sides": [
-    {
-     "name": "UNC Greensboro",
-     "fair": 0.2,
-     "ask": 0.21
-    },
-    {
-     "name": "East Tennessee St.",
-     "fair": 0.8,
-     "ask": 0.81
-    }
-   ],
-   "pick": {
-    "team": "East Tennessee St.",
-    "type": "favorite",
-    "prob": 0.8,
-    "price": 0.81,
-    "contracts": null,
-    "status": "blocked"
-   },
-   "why": "open-pick limit (15) reached",
-   "source": "kalshi",
-   "three_way": false
-  },
-  {
-   "series": "KXNCAAMBGAME",
-   "event_ticker": "KXNCAAMBGAME-26DEC19MRSHULL",
-   "matchup": "Louisiana vs Marshall",
-   "start": "2026-12-19T21:00:00+00:00",
-   "books": 0,
-   "odds_age_min": null,
-   "sides": [
-    {
-     "name": "Louisiana",
-     "fair": 0.4120603015075377,
-     "ask": 0.42
-    },
-    {
-     "name": "Marshall",
-     "fair": 0.5879396984924623,
-     "ask": 0.59
-    }
-   ],
-   "pick": null,
-   "why": "the upset coin picked the underdog, but it isn't a clear value bet",
-   "source": "kalshi",
-   "three_way": false
-  },
-  {
-   "series": "KXNCAAMBGAME",
-   "event_ticker": "KXNCAAMBGAME-26DEC19APPLT",
-   "matchup": "Louisiana Tech vs Appalachian St.",
-   "start": "2026-12-19T21:00:00+00:00",
-   "books": 0,
-   "odds_age_min": null,
-   "sides": [
-    {
-     "name": "Louisiana Tech",
-     "fair": 0.5939086294416244,
-     "ask": 0.59
-    },
-    {
-     "name": "Appalachian St.",
-     "fair": 0.4060913705583757,
-     "ask": 0.41
-    }
-   ],
-   "pick": {
-    "team": "Louisiana Tech",
-    "type": "favorite",
-    "prob": 0.5939086294416244,
-    "price": 0.59,
-    "contracts": null,
-    "status": "blocked"
-   },
-   "why": "open-pick limit (15) reached",
-   "source": "kalshi",
-   "three_way": false
-  },
-  {
-   "series": "KXNCAAMBGAME",
    "event_ticker": "KXNCAAMBGAME-26DEC19QUCUNA",
    "matchup": "North Alabama vs Queens University",
    "start": "2026-12-19T21:00:00+00:00",
@@ -4851,26 +4191,143 @@
   },
   {
    "series": "KXNCAAMBGAME",
-   "event_ticker": "KXNCAAMBGAME-26DEC19WISAUB",
-   "matchup": "Wisconsin vs Auburn",
+   "event_ticker": "KXNCAAMBGAME-26DEC19WCUFUR",
+   "matchup": "Western Carolina Catamounts @ Furman Paladins",
    "start": "2026-12-19T21:00:00+00:00",
-   "books": 0,
-   "odds_age_min": null,
+   "books": 6,
+   "odds_age_min": 0.4396753166666667,
    "sides": [
     {
-     "name": "Wisconsin",
-     "fair": 0.2763819095477387,
+     "name": "Western Carolina Catamounts",
+     "fair": 0.27903734992382145,
      "ask": 0.28
     },
     {
-     "name": "Auburn",
-     "fair": 0.7236180904522613,
+     "name": "Furman Paladins",
+     "fair": 0.7209626500761787,
+     "ask": 0.73
+    }
+   ],
+   "pick": {
+    "team": "Furman Paladins",
+    "type": "favorite",
+    "prob": 0.7209626500761787,
+    "price": 0.73,
+    "contracts": null,
+    "status": "blocked"
+   },
+   "why": "open-pick limit (15) reached",
+   "source": "sportsbooks",
+   "three_way": false
+  },
+  {
+   "series": "KXNCAAMBGAME",
+   "event_ticker": "KXNCAAMBGAME-26DEC19UNCGETSU",
+   "matchup": "UNC Greensboro Spartans @ East Tennessee St Buccaneers",
+   "start": "2026-12-19T21:00:00+00:00",
+   "books": 4,
+   "odds_age_min": 0.4396753166666667,
+   "sides": [
+    {
+     "name": "UNC Greensboro Spartans",
+     "fair": 0.2106587694384735,
+     "ask": 0.21
+    },
+    {
+     "name": "East Tennessee St Buccaneers",
+     "fair": 0.7893412305615266,
+     "ask": 0.81
+    }
+   ],
+   "pick": {
+    "team": "East Tennessee St Buccaneers",
+    "type": "favorite",
+    "prob": 0.7893412305615266,
+    "price": 0.81,
+    "contracts": null,
+    "status": "blocked"
+   },
+   "why": "open-pick limit (15) reached",
+   "source": "sportsbooks",
+   "three_way": false
+  },
+  {
+   "series": "KXNCAAMBGAME",
+   "event_ticker": "KXNCAAMBGAME-26DEC19MRSHULL",
+   "matchup": "Marshall Thundering Herd @ Louisiana Ragin' Cajuns",
+   "start": "2026-12-19T21:00:00+00:00",
+   "books": 6,
+   "odds_age_min": 0.4396753166666667,
+   "sides": [
+    {
+     "name": "Louisiana Ragin' Cajuns",
+     "fair": 0.3982705144698991,
+     "ask": 0.42
+    },
+    {
+     "name": "Marshall Thundering Herd",
+     "fair": 0.6017294855301009,
+     "ask": 0.59
+    }
+   ],
+   "pick": null,
+   "why": "the upset coin picked the underdog, but it isn't a clear value bet",
+   "source": "sportsbooks",
+   "three_way": false
+  },
+  {
+   "series": "KXNCAAMBGAME",
+   "event_ticker": "KXNCAAMBGAME-26DEC19APPLT",
+   "matchup": "Appalachian St Mountaineers @ Louisiana Tech Bulldogs",
+   "start": "2026-12-19T21:00:00+00:00",
+   "books": 6,
+   "odds_age_min": 0.4396753166666667,
+   "sides": [
+    {
+     "name": "Louisiana Tech Bulldogs",
+     "fair": 0.5996009607255478,
+     "ask": 0.59
+    },
+    {
+     "name": "Appalachian St Mountaineers",
+     "fair": 0.40039903927445214,
+     "ask": 0.42
+    }
+   ],
+   "pick": {
+    "team": "Louisiana Tech Bulldogs",
+    "type": "favorite",
+    "prob": 0.5996009607255478,
+    "price": 0.59,
+    "contracts": null,
+    "status": "blocked"
+   },
+   "why": "open-pick limit (15) reached",
+   "source": "sportsbooks",
+   "three_way": false
+  },
+  {
+   "series": "KXNCAAMBGAME",
+   "event_ticker": "KXNCAAMBGAME-26DEC19WISAUB",
+   "matchup": "Wisconsin Badgers @ Auburn Tigers",
+   "start": "2026-12-19T21:00:00+00:00",
+   "books": 6,
+   "odds_age_min": 0.4396753166666667,
+   "sides": [
+    {
+     "name": "Wisconsin Badgers",
+     "fair": 0.2946865423501462,
+     "ask": 0.28
+    },
+    {
+     "name": "Auburn Tigers",
+     "fair": 0.7053134576498538,
      "ask": 0.73
     }
    ],
    "pick": null,
    "why": "the upset coin picked the underdog, but it isn't a clear value bet",
-   "source": "kalshi",
+   "source": "sportsbooks",
    "three_way": false
   },
   {
@@ -4914,20 +4371,20 @@
    "sides": [
     {
      "name": "Northern Arizona",
-     "fair": 0.1293532338308458,
-     "ask": 0.14
+     "fair": 0.1330049261083744,
+     "ask": 0.13
     },
     {
      "name": "Grand Canyon",
-     "fair": 0.8706467661691544,
-     "ask": 0.89
+     "fair": 0.8669950738916256,
+     "ask": 0.88
     }
    ],
    "pick": {
     "team": "Grand Canyon",
     "type": "favorite",
-    "prob": 0.8706467661691544,
-    "price": 0.89,
+    "prob": 0.8669950738916256,
+    "price": 0.88,
     "contracts": null,
     "status": "blocked"
    },
@@ -4976,13 +4433,13 @@
    "sides": [
     {
      "name": "BYU",
-     "fair": 0.6616915422885573,
-     "ask": 0.67
+     "fair": 0.6582914572864322,
+     "ask": 0.66
     },
     {
      "name": "Arizona",
-     "fair": 0.3383084577114428,
-     "ask": 0.34
+     "fair": 0.3417085427135678,
+     "ask": 0.35
     }
    ],
    "pick": null,
@@ -5000,12 +4457,12 @@
    "sides": [
     {
      "name": "Penn",
-     "fair": 0.8274111675126904,
+     "fair": 0.8282828282828284,
      "ask": 0.84
     },
     {
      "name": "Binghamton",
-     "fair": 0.17258883248730966,
+     "fair": 0.1717171717171717,
      "ask": 0.18
     }
    ],
@@ -5024,19 +4481,19 @@
    "sides": [
     {
      "name": "South Dakota",
-     "fair": 0.3969849246231156,
-     "ask": 0.41
+     "fair": 0.393939393939394,
+     "ask": 0.4
     },
     {
      "name": "Montana",
-     "fair": 0.6030150753768844,
+     "fair": 0.6060606060606061,
      "ask": 0.61
     }
    ],
    "pick": {
     "team": "Montana",
     "type": "favorite",
-    "prob": 0.6030150753768844,
+    "prob": 0.6060606060606061,
     "price": 0.61,
     "contracts": null,
     "status": "blocked"
@@ -5141,20 +4598,20 @@
    "sides": [
     {
      "name": "Northwestern St.",
-     "fair": 0.24875621890547267,
-     "ask": 0.27
+     "fair": 0.25252525252525254,
+     "ask": 0.28
     },
     {
      "name": "McNeese",
-     "fair": 0.7512437810945275,
-     "ask": 0.78
+     "fair": 0.7474747474747475,
+     "ask": 0.76
     }
    ],
    "pick": {
     "team": "McNeese",
     "type": "favorite",
-    "prob": 0.7512437810945275,
-    "price": 0.78,
+    "prob": 0.7474747474747475,
+    "price": 0.76,
     "contracts": null,
     "status": "blocked"
    },
@@ -5251,56 +4708,49 @@
   {
    "series": "KXNCAAMBGAME",
    "event_ticker": "KXNCAAMBGAME-26DEC19SACFRES",
-   "matchup": "Sacramento St. vs Fresno St.",
+   "matchup": "Sacramento St Hornets @ Fresno St Bulldogs",
    "start": "2026-12-19T21:30:00+00:00",
-   "books": 0,
-   "odds_age_min": null,
+   "books": 6,
+   "odds_age_min": 0.4396753166666667,
    "sides": [
     {
-     "name": "Sacramento St.",
-     "fair": 0.2686567164179105,
+     "name": "Sacramento St Hornets",
+     "fair": 0.27969383795272784,
      "ask": 0.27
     },
     {
-     "name": "Fresno St.",
-     "fair": 0.7313432835820897,
+     "name": "Fresno St Bulldogs",
+     "fair": 0.7203061620472723,
      "ask": 0.74
     }
    ],
    "pick": null,
    "why": "the upset coin picked the underdog, but it isn't a clear value bet",
-   "source": "kalshi",
+   "source": "sportsbooks",
    "three_way": false
   },
   {
    "series": "KXNCAAMBGAME",
    "event_ticker": "KXNCAAMBGAME-26DEC19VTUCF",
-   "matchup": "Virginia Tech vs UCF",
+   "matchup": "Virginia Tech Hokies @ UCF Knights",
    "start": "2026-12-19T21:30:00+00:00",
-   "books": 0,
-   "odds_age_min": null,
+   "books": 6,
+   "odds_age_min": 0.4396753166666667,
    "sides": [
     {
-     "name": "Virginia Tech",
-     "fair": 0.5522388059701493,
-     "ask": 0.56
+     "name": "Virginia Tech Hokies",
+     "fair": 0.5472202052533396,
+     "ask": 0.55
     },
     {
-     "name": "UCF",
-     "fair": 0.4477611940298507,
-     "ask": 0.45
+     "name": "UCF Knights",
+     "fair": 0.45277979474666047,
+     "ask": 0.46
     }
    ],
-   "pick": {
-    "team": "Virginia Tech",
-    "type": "favorite",
-    "prob": 0.5522388059701493,
-    "price": 0.56,
-    "contracts": null,
-    "status": "blocked"
-   },
-   "why": "open-pick limit (15) reached",
-   "source": "kalshi",
+   "pick": null,
+   "why": "under 55% win chance, too close to call",
+   "source": "sportsbooks",
    "three_way": false
   },
   {
@@ -5313,19 +4763,19 @@
    "sides": [
     {
      "name": "Youngstown St.",
-     "fair": 0.5800000000000001,
+     "fair": 0.5841584158415841,
      "ask": 0.6
     },
     {
      "name": "FDU",
-     "fair": 0.42000000000000004,
-     "ask": 0.44
+     "fair": 0.4158415841584159,
+     "ask": 0.43
     }
    ],
    "pick": {
     "team": "Youngstown St.",
     "type": "favorite",
-    "prob": 0.5800000000000001,
+    "prob": 0.5841584158415841,
     "price": 0.6,
     "contracts": null,
     "status": "blocked"
@@ -5337,32 +4787,25 @@
   {
    "series": "KXNCAAMBGAME",
    "event_ticker": "KXNCAAMBGAME-26DEC19CCARTROY",
-   "matchup": "Troy vs Coastal Carolina",
+   "matchup": "Coastal Carolina Chanticleers @ Troy Trojans",
    "start": "2026-12-19T21:33:00+00:00",
-   "books": 0,
-   "odds_age_min": null,
+   "books": 3,
+   "odds_age_min": 0.39800865,
    "sides": [
     {
-     "name": "Troy",
-     "fair": 0.56,
-     "ask": 0.57
+     "name": "Troy Trojans",
+     "fair": 0.5334553573880331,
+     "ask": 0.56
     },
     {
-     "name": "Coastal Carolina",
-     "fair": 0.44,
+     "name": "Coastal Carolina Chanticleers",
+     "fair": 0.4665446426119669,
      "ask": 0.45
     }
    ],
-   "pick": {
-    "team": "Troy",
-    "type": "favorite",
-    "prob": 0.56,
-    "price": 0.57,
-    "contracts": null,
-    "status": "blocked"
-   },
-   "why": "open-pick limit (15) reached",
-   "source": "kalshi",
+   "pick": null,
+   "why": "under 55% win chance, too close to call",
+   "source": "sportsbooks",
    "three_way": false
   },
   {
@@ -5430,56 +4873,56 @@
   {
    "series": "KXNCAAMBGAME",
    "event_ticker": "KXNCAAMBGAME-26DEC19WOFSAM",
-   "matchup": "Wofford vs Samford",
+   "matchup": "Wofford Terriers @ Samford Bulldogs",
    "start": "2026-12-19T22:00:00+00:00",
-   "books": 0,
-   "odds_age_min": null,
+   "books": 3,
+   "odds_age_min": 0.39800865,
    "sides": [
     {
-     "name": "Wofford",
-     "fair": 0.3366834170854271,
-     "ask": 0.35
+     "name": "Wofford Terriers",
+     "fair": 0.36579815997417237,
+     "ask": 0.38
     },
     {
-     "name": "Samford",
-     "fair": 0.6633165829145728,
-     "ask": 0.67
+     "name": "Samford Bulldogs",
+     "fair": 0.6342018400258277,
+     "ask": 0.62
     }
    ],
    "pick": {
-    "team": "Samford",
+    "team": "Samford Bulldogs",
     "type": "favorite",
-    "prob": 0.6633165829145728,
-    "price": 0.67,
+    "prob": 0.6342018400258277,
+    "price": 0.62,
     "contracts": null,
     "status": "blocked"
    },
    "why": "open-pick limit (15) reached",
-   "source": "kalshi",
+   "source": "sportsbooks",
    "three_way": false
   },
   {
    "series": "KXNCAAMBGAME",
    "event_ticker": "KXNCAAMBGAME-26DEC19MSUGONZ",
-   "matchup": "Michigan St. vs Gonzaga",
+   "matchup": "Gonzaga Bulldogs @ Michigan St Spartans",
    "start": "2026-12-19T22:00:00+00:00",
-   "books": 0,
-   "odds_age_min": null,
+   "books": 5,
+   "odds_age_min": 0.39800865,
    "sides": [
     {
-     "name": "Michigan St.",
-     "fair": 0.535,
-     "ask": 0.54
+     "name": "Michigan St Spartans",
+     "fair": 0.5343866232606554,
+     "ask": 0.53
     },
     {
-     "name": "Gonzaga",
-     "fair": 0.46499999999999997,
+     "name": "Gonzaga Bulldogs",
+     "fair": 0.46561337673934455,
      "ask": 0.47
     }
    ],
    "pick": null,
    "why": "under 55% win chance, too close to call",
-   "source": "kalshi",
+   "source": "sportsbooks",
    "three_way": false
   },
   {
@@ -5492,19 +4935,19 @@
    "sides": [
     {
      "name": "Oregon",
-     "fair": 0.7422680412371134,
+     "fair": 0.7525773195876289,
      "ask": 0.74
     },
     {
      "name": "Montana St.",
-     "fair": 0.2577319587628866,
+     "fair": 0.24742268041237114,
      "ask": 0.26
     }
    ],
    "pick": {
     "team": "Oregon",
     "type": "favorite",
-    "prob": 0.7422680412371134,
+    "prob": 0.7525773195876289,
     "price": 0.74,
     "contracts": null,
     "status": "blocked"
@@ -5523,19 +4966,19 @@
    "sides": [
     {
      "name": "San Jose St.",
-     "fair": 0.5515463917525774,
+     "fair": 0.5561224489795918,
      "ask": 0.55
     },
     {
      "name": "Cal State Bakersfield",
-     "fair": 0.4484536082474227,
+     "fair": 0.44387755102040816,
      "ask": 0.44
     }
    ],
    "pick": {
     "team": "San Jose St.",
     "type": "favorite",
-    "prob": 0.5515463917525774,
+    "prob": 0.5561224489795918,
     "price": 0.55,
     "contracts": null,
     "status": "blocked"
@@ -5554,19 +4997,19 @@
    "sides": [
     {
      "name": "Kansas St.",
-     "fair": 0.5858585858585859,
+     "fair": 0.5918367346938775,
      "ask": 0.6
     },
     {
      "name": "Iowa St.",
-     "fair": 0.41414141414141414,
+     "fair": 0.40816326530612246,
      "ask": 0.43
     }
    ],
    "pick": {
     "team": "Kansas St.",
     "type": "favorite",
-    "prob": 0.5858585858585859,
+    "prob": 0.5918367346938775,
     "price": 0.6,
     "contracts": null,
     "status": "blocked"
@@ -5605,23 +5048,23 @@
    "matchup": "Seattle Seahawks @ Philadelphia Eagles",
    "start": "2026-12-19T22:00:00+00:00",
    "books": 9,
-   "odds_age_min": 1331.3437297666667,
+   "odds_age_min": 0.61940585,
    "sides": [
     {
      "name": "Seattle Seahawks",
-     "fair": 0.839267240216779,
+     "fair": 0.8357239103059788,
      "ask": 0.85
     },
     {
      "name": "Philadelphia Eagles",
-     "fair": 0.1607327597832209,
+     "fair": 0.16427608969402116,
      "ask": 0.16
     }
    ],
    "pick": {
     "team": "Seattle Seahawks",
     "type": "favorite",
-    "prob": 0.839267240216779,
+    "prob": 0.8357239103059788,
     "price": 0.85,
     "contracts": null,
     "status": "blocked"
@@ -5640,19 +5083,19 @@
    "sides": [
     {
      "name": "UT Rio Grande Valley",
-     "fair": 0.3969849246231156,
-     "ask": 0.41
+     "fair": 0.3919597989949749,
+     "ask": 0.4
     },
     {
      "name": "Stephen F. Austin",
-     "fair": 0.6030150753768844,
+     "fair": 0.6080402010050251,
      "ask": 0.62
     }
    ],
    "pick": {
     "team": "Stephen F. Austin",
     "type": "favorite",
-    "prob": 0.6030150753768844,
+    "prob": 0.6080402010050251,
     "price": 0.62,
     "contracts": null,
     "status": "blocked"
@@ -5664,49 +5107,49 @@
   {
    "series": "KXNCAAMBGAME",
    "event_ticker": "KXNCAAMBGAME-26DEC19ODUUSA",
-   "matchup": "South Alabama vs Old Dominion",
+   "matchup": "Old Dominion Monarchs @ South Alabama Jaguars",
    "start": "2026-12-19T22:30:00+00:00",
-   "books": 0,
-   "odds_age_min": null,
+   "books": 3,
+   "odds_age_min": 0.39800865,
    "sides": [
     {
-     "name": "South Alabama",
-     "fair": 0.49751243781094534,
-     "ask": 0.51
+     "name": "South Alabama Jaguars",
+     "fair": 0.4836489974758333,
+     "ask": 0.48
     },
     {
-     "name": "Old Dominion",
-     "fair": 0.5024875621890548,
-     "ask": 0.52
+     "name": "Old Dominion Monarchs",
+     "fair": 0.5163510025241669,
+     "ask": 0.53
     }
    ],
    "pick": null,
    "why": "under 55% win chance, too close to call",
-   "source": "kalshi",
+   "source": "sportsbooks",
    "three_way": false
   },
   {
    "series": "KXNCAAMBGAME",
    "event_ticker": "KXNCAAMBGAME-26DEC19COLOPUR",
-   "matchup": "Purdue vs Colorado",
+   "matchup": "Colorado Buffaloes @ Purdue Boilermakers",
    "start": "2026-12-19T22:30:00+00:00",
-   "books": 0,
-   "odds_age_min": null,
+   "books": 3,
+   "odds_age_min": 0.39800865,
    "sides": [
     {
-     "name": "Purdue",
-     "fair": 0.6884422110552764,
+     "name": "Purdue Boilermakers",
+     "fair": 0.6837959971257007,
      "ask": 0.69
     },
     {
-     "name": "Colorado",
-     "fair": 0.3115577889447236,
+     "name": "Colorado Buffaloes",
+     "fair": 0.3162040028742992,
      "ask": 0.32
     }
    ],
    "pick": null,
    "why": "the upset coin picked the underdog, but it isn't a clear value bet",
-   "source": "kalshi",
+   "source": "sportsbooks",
    "three_way": false
   },
   {
@@ -5743,37 +5186,13 @@
    "sides": [
     {
      "name": "Southeastern Louisiana",
-     "fair": 0.42574257425742573,
+     "fair": 0.427860696517413,
      "ask": 0.44
     },
     {
      "name": "East Texas A&M",
-     "fair": 0.5742574257425743,
+     "fair": 0.5721393034825871,
      "ask": 0.58
-    }
-   ],
-   "pick": null,
-   "why": "the upset coin picked the underdog, but it isn't a clear value bet",
-   "source": "kalshi",
-   "three_way": false
-  },
-  {
-   "series": "KXNCAAMBGAME",
-   "event_ticker": "KXNCAAMBGAME-26DEC19DAYLIB",
-   "matchup": "Liberty vs Dayton",
-   "start": "2026-12-19T23:00:00+00:00",
-   "books": 0,
-   "odds_age_min": null,
-   "sides": [
-    {
-     "name": "Liberty",
-     "fair": 0.4801980198019802,
-     "ask": 0.48
-    },
-    {
-     "name": "Dayton",
-     "fair": 0.5198019801980198,
-     "ask": 0.52
     }
    ],
    "pick": null,
@@ -5791,25 +5210,49 @@
    "sides": [
     {
      "name": "San Francisco",
-     "fair": 0.28500000000000003,
+     "fair": 0.2777777777777778,
      "ask": 0.3
     },
     {
      "name": "George Washington",
-     "fair": 0.715,
+     "fair": 0.7222222222222222,
      "ask": 0.73
     }
    ],
    "pick": {
     "team": "George Washington",
     "type": "favorite",
-    "prob": 0.715,
+    "prob": 0.7222222222222222,
     "price": 0.73,
     "contracts": null,
     "status": "blocked"
    },
    "why": "open-pick limit (15) reached",
    "source": "kalshi",
+   "three_way": false
+  },
+  {
+   "series": "KXNCAAMBGAME",
+   "event_ticker": "KXNCAAMBGAME-26DEC19DAYLIB",
+   "matchup": "Dayton Flyers @ Liberty Flames",
+   "start": "2026-12-19T23:00:00+00:00",
+   "books": 3,
+   "odds_age_min": 0.39800865,
+   "sides": [
+    {
+     "name": "Liberty Flames",
+     "fair": 0.5039874476813829,
+     "ask": 0.5
+    },
+    {
+     "name": "Dayton Flyers",
+     "fair": 0.496012552318617,
+     "ask": 0.51
+    }
+   ],
+   "pick": null,
+   "why": "the upset coin picked the underdog, but it isn't a clear value bet",
+   "source": "sportsbooks",
    "three_way": false
   },
   {
@@ -5822,20 +5265,20 @@
    "sides": [
     {
      "name": "Texas",
-     "fair": 0.7222222222222222,
-     "ask": 0.73
+     "fair": 0.7236180904522613,
+     "ask": 0.74
     },
     {
      "name": "Duke",
-     "fair": 0.2777777777777778,
+     "fair": 0.2763819095477387,
      "ask": 0.29
     }
    ],
    "pick": {
     "team": "Texas",
     "type": "favorite",
-    "prob": 0.7222222222222222,
-    "price": 0.73,
+    "prob": 0.7236180904522613,
+    "price": 0.74,
     "contracts": null,
     "status": "blocked"
    },
@@ -5853,19 +5296,19 @@
    "sides": [
     {
      "name": "Siena",
-     "fair": 0.845771144278607,
+     "fair": 0.8415841584158416,
      "ask": 0.85
     },
     {
      "name": "Merrimack",
-     "fair": 0.15422885572139305,
-     "ask": 0.16
+     "fair": 0.15841584158415842,
+     "ask": 0.17
     }
    ],
    "pick": {
     "team": "Siena",
     "type": "favorite",
-    "prob": 0.845771144278607,
+    "prob": 0.8415841584158416,
     "price": 0.85,
     "contracts": null,
     "status": "blocked"
@@ -5884,20 +5327,20 @@
    "sides": [
     {
      "name": "Portland",
-     "fair": 0.5771144278606966,
-     "ask": 0.58
+     "fair": 0.58,
+     "ask": 0.59
     },
     {
      "name": "Charlotte",
-     "fair": 0.4228855721393035,
+     "fair": 0.42,
      "ask": 0.43
     }
    ],
    "pick": {
     "team": "Portland",
     "type": "favorite",
-    "prob": 0.5771144278606966,
-    "price": 0.58,
+    "prob": 0.58,
+    "price": 0.59,
     "contracts": null,
     "status": "blocked"
    },
@@ -5908,111 +5351,111 @@
   {
    "series": "KXNCAAMBGAME",
    "event_ticker": "KXNCAAMBGAME-26DEC19XAVMARQ",
-   "matchup": "Xavier vs Marquette",
+   "matchup": "Xavier Musketeers @ Marquette Golden Eagles",
    "start": "2026-12-19T23:30:00+00:00",
-   "books": 0,
-   "odds_age_min": null,
+   "books": 5,
+   "odds_age_min": 0.39800865,
    "sides": [
     {
-     "name": "Xavier",
-     "fair": 0.27,
+     "name": "Xavier Musketeers",
+     "fair": 0.27785550332993214,
      "ask": 0.28
     },
     {
-     "name": "Marquette",
-     "fair": 0.73,
+     "name": "Marquette Golden Eagles",
+     "fair": 0.722144496670068,
      "ask": 0.74
     }
    ],
    "pick": {
-    "team": "Marquette",
+    "team": "Marquette Golden Eagles",
     "type": "favorite",
-    "prob": 0.73,
+    "prob": 0.722144496670068,
     "price": 0.74,
     "contracts": null,
     "status": "blocked"
    },
    "why": "open-pick limit (15) reached",
-   "source": "kalshi",
+   "source": "sportsbooks",
    "three_way": false
   },
   {
    "series": "KXNCAAMBGAME",
    "event_ticker": "KXNCAAMBGAME-26DEC19ARKARIZ",
-   "matchup": "Arkansas vs Arizona",
+   "matchup": "Arkansas Razorbacks @ Arizona Wildcats",
    "start": "2026-12-19T23:30:00+00:00",
-   "books": 0,
-   "odds_age_min": null,
+   "books": 6,
+   "odds_age_min": 0.4396753166666667,
    "sides": [
     {
-     "name": "Arkansas",
-     "fair": 0.26,
-     "ask": 0.27
+     "name": "Arkansas Razorbacks",
+     "fair": 0.27180443902692447,
+     "ask": 0.26
     },
     {
-     "name": "Arizona",
-     "fair": 0.74,
+     "name": "Arizona Wildcats",
+     "fair": 0.7281955609730756,
      "ask": 0.75
     }
    ],
    "pick": null,
    "why": "the upset coin picked the underdog, but it isn't a clear value bet",
-   "source": "kalshi",
+   "source": "sportsbooks",
    "three_way": false
   },
   {
    "series": "KXNCAAMBGAME",
    "event_ticker": "KXNCAAMBGAME-26DEC19NCSTMISS",
-   "matchup": "NC St. vs Ole Miss",
+   "matchup": "NC State Wolfpack @ Ole Miss Rebels",
    "start": "2026-12-20T00:00:00+00:00",
-   "books": 0,
-   "odds_age_min": null,
+   "books": 5,
+   "odds_age_min": 0.39800865,
    "sides": [
     {
-     "name": "NC St.",
-     "fair": 0.32338308457711445,
+     "name": "NC State Wolfpack",
+     "fair": 0.3166500387637032,
      "ask": 0.33
     },
     {
-     "name": "Ole Miss",
-     "fair": 0.6766169154228856,
+     "name": "Ole Miss Rebels",
+     "fair": 0.6833499612362968,
      "ask": 0.68
     }
    ],
    "pick": {
-    "team": "Ole Miss",
+    "team": "Ole Miss Rebels",
     "type": "favorite",
-    "prob": 0.6766169154228856,
+    "prob": 0.6833499612362968,
     "price": 0.68,
     "contracts": null,
     "status": "blocked"
    },
    "why": "open-pick limit (15) reached",
-   "source": "kalshi",
+   "source": "sportsbooks",
    "three_way": false
   },
   {
    "series": "KXNCAAMBGAME",
    "event_ticker": "KXNCAAMBGAME-26DEC19SHSUUTAH",
-   "matchup": "Utah vs Sam Houston",
+   "matchup": "Sam Houston St Bearkats @ Utah Utes",
    "start": "2026-12-20T00:00:00+00:00",
-   "books": 0,
-   "odds_age_min": null,
+   "books": 5,
+   "odds_age_min": 0.39800865,
    "sides": [
     {
-     "name": "Utah",
-     "fair": 0.645,
+     "name": "Utah Utes",
+     "fair": 0.6419491907038375,
      "ask": 0.66
     },
     {
-     "name": "Sam Houston",
-     "fair": 0.355,
+     "name": "Sam Houston St Bearkats",
+     "fair": 0.3580508092961625,
      "ask": 0.37
     }
    ],
    "pick": null,
    "why": "the upset coin picked the underdog, but it isn't a clear value bet",
-   "source": "kalshi",
+   "source": "sportsbooks",
    "three_way": false
   },
   {
@@ -6025,19 +5468,19 @@
    "sides": [
     {
      "name": "Orlando",
-     "fair": 0.375,
+     "fair": 0.37185929648241206,
      "ask": 0.38
     },
     {
      "name": "Atlanta",
-     "fair": 0.625,
+     "fair": 0.628140703517588,
      "ask": 0.63
     }
    ],
    "pick": {
     "team": "Atlanta",
     "type": "favorite",
-    "prob": 0.625,
+    "prob": 0.628140703517588,
     "price": 0.63,
     "contracts": null,
     "status": "blocked"
@@ -6048,167 +5491,167 @@
   },
   {
    "series": "KXNHLGAME",
-   "event_ticker": "KXNHLGAME-26DEC19LACBJ",
-   "matchup": "Los Angeles vs Columbus",
-   "start": "2026-12-20T00:00:00+00:00",
-   "books": 0,
-   "odds_age_min": null,
-   "sides": [
-    {
-     "name": "Los Angeles",
-     "fair": 0.4875621890547264,
-     "ask": 0.49
-    },
-    {
-     "name": "Columbus",
-     "fair": 0.5124378109452737,
-     "ask": 0.52
-    }
-   ],
-   "pick": null,
-   "why": "the upset coin picked the underdog, but it isn't a clear value bet",
-   "source": "kalshi",
-   "three_way": false
-  },
-  {
-   "series": "KXNHLGAME",
    "event_ticker": "KXNHLGAME-26DEC19MTLMIN",
-   "matchup": "Montreal vs Minnesota",
+   "matchup": "Montr\u00e9al Canadiens @ Minnesota Wild",
    "start": "2026-12-20T00:00:00+00:00",
-   "books": 0,
-   "odds_age_min": null,
+   "books": 9,
+   "odds_age_min": 0.4873908166666666,
    "sides": [
     {
-     "name": "Montreal",
-     "fair": 0.425,
-     "ask": 0.43
+     "name": "Montr\u00e9al Canadiens",
+     "fair": 0.4311913218343345,
+     "ask": 0.42
     },
     {
-     "name": "Minnesota",
-     "fair": 0.575,
+     "name": "Minnesota Wild",
+     "fair": 0.5688086781656655,
      "ask": 0.58
     }
    ],
    "pick": {
-    "team": "Minnesota",
+    "team": "Minnesota Wild",
     "type": "favorite",
-    "prob": 0.575,
+    "prob": 0.5688086781656655,
     "price": 0.58,
     "contracts": null,
     "status": "blocked"
    },
    "why": "open-pick limit (15) reached",
-   "source": "kalshi",
+   "source": "sportsbooks",
+   "three_way": false
+  },
+  {
+   "series": "KXNHLGAME",
+   "event_ticker": "KXNHLGAME-26DEC19LACBJ",
+   "matchup": "Los Angeles Kings @ Columbus Blue Jackets",
+   "start": "2026-12-20T00:10:00+00:00",
+   "books": 9,
+   "odds_age_min": 0.4873908166666666,
+   "sides": [
+    {
+     "name": "Los Angeles Kings",
+     "fair": 0.49214952852407623,
+     "ask": 0.49
+    },
+    {
+     "name": "Columbus Blue Jackets",
+     "fair": 0.5078504714759238,
+     "ask": 0.52
+    }
+   ],
+   "pick": null,
+   "why": "the upset coin picked the underdog, but it isn't a clear value bet",
+   "source": "sportsbooks",
    "three_way": false
   },
   {
    "series": "KXNHLGAME",
    "event_ticker": "KXNHLGAME-26DEC19TBTOR",
-   "matchup": "Toronto vs Tampa Bay",
-   "start": "2026-12-20T00:00:00+00:00",
-   "books": 0,
-   "odds_age_min": null,
+   "matchup": "Tampa Bay Lightning @ Toronto Maple Leafs",
+   "start": "2026-12-20T00:10:00+00:00",
+   "books": 9,
+   "odds_age_min": 0.4873908166666666,
    "sides": [
     {
-     "name": "Toronto",
-     "fair": 0.435,
+     "name": "Toronto Maple Leafs",
+     "fair": 0.44636585096629566,
      "ask": 0.44
     },
     {
-     "name": "Tampa Bay",
-     "fair": 0.565,
+     "name": "Tampa Bay Lightning",
+     "fair": 0.5536341490337044,
      "ask": 0.57
     }
    ],
    "pick": {
-    "team": "Tampa Bay",
+    "team": "Tampa Bay Lightning",
     "type": "favorite",
-    "prob": 0.565,
+    "prob": 0.5536341490337044,
     "price": 0.57,
     "contracts": null,
     "status": "blocked"
    },
    "why": "open-pick limit (15) reached",
-   "source": "kalshi",
+   "source": "sportsbooks",
    "three_way": false
   },
   {
    "series": "KXNHLGAME",
    "event_ticker": "KXNHLGAME-26DEC19DALWPG",
-   "matchup": "Winnipeg vs Dallas",
-   "start": "2026-12-20T00:00:00+00:00",
-   "books": 0,
-   "odds_age_min": null,
+   "matchup": "Dallas Stars @ Winnipeg Jets",
+   "start": "2026-12-20T00:10:00+00:00",
+   "books": 9,
+   "odds_age_min": 0.4873908166666666,
    "sides": [
     {
-     "name": "Winnipeg",
-     "fair": 0.425,
+     "name": "Winnipeg Jets",
+     "fair": 0.4349766620035592,
      "ask": 0.43
     },
     {
-     "name": "Dallas",
-     "fair": 0.575,
+     "name": "Dallas Stars",
+     "fair": 0.5650233379964408,
      "ask": 0.58
     }
    ],
    "pick": null,
    "why": "the upset coin picked the underdog, but it isn't a clear value bet",
-   "source": "kalshi",
+   "source": "sportsbooks",
    "three_way": false
   },
   {
    "series": "KXNHLGAME",
    "event_ticker": "KXNHLGAME-26DEC19STLWSH",
-   "matchup": "Washington vs St. Louis",
-   "start": "2026-12-20T00:00:00+00:00",
-   "books": 0,
-   "odds_age_min": null,
+   "matchup": "St Louis Blues @ Washington Capitals",
+   "start": "2026-12-20T00:10:00+00:00",
+   "books": 9,
+   "odds_age_min": 0.4873908166666666,
    "sides": [
     {
-     "name": "Washington",
-     "fair": 0.6080402010050251,
+     "name": "Washington Capitals",
+     "fair": 0.6034222489223662,
      "ask": 0.61
     },
     {
-     "name": "St. Louis",
-     "fair": 0.3919597989949749,
+     "name": "St Louis Blues",
+     "fair": 0.3965777510776338,
      "ask": 0.4
     }
    ],
    "pick": null,
    "why": "the upset coin picked the underdog, but it isn't a clear value bet",
-   "source": "kalshi",
+   "source": "sportsbooks",
    "three_way": false
   },
   {
    "series": "KXNCAAMBGAME",
    "event_ticker": "KXNCAAMBGAME-26DEC19WSUSEA",
-   "matchup": "Washington St. vs Seattle",
+   "matchup": "Seattle Redhawks @ Washington St Cougars",
    "start": "2026-12-20T00:30:00+00:00",
-   "books": 0,
-   "odds_age_min": null,
+   "books": 4,
+   "odds_age_min": 0.6646753166666667,
    "sides": [
     {
-     "name": "Washington St.",
-     "fair": 0.3417085427135678,
+     "name": "Washington St Cougars",
+     "fair": 0.3335269633620615,
      "ask": 0.35
     },
     {
-     "name": "Seattle",
-     "fair": 0.6582914572864322,
+     "name": "Seattle Redhawks",
+     "fair": 0.6664730366379386,
      "ask": 0.67
     }
    ],
    "pick": {
-    "team": "Seattle",
+    "team": "Seattle Redhawks",
     "type": "favorite",
-    "prob": 0.6582914572864322,
+    "prob": 0.6664730366379386,
     "price": 0.67,
     "contracts": null,
     "status": "blocked"
    },
    "why": "open-pick limit (15) reached",
-   "source": "kalshi",
+   "source": "sportsbooks",
    "three_way": false
   },
   {
@@ -6252,20 +5695,20 @@
    "sides": [
     {
      "name": "Texas Tech",
-     "fair": 0.2676767676767677,
+     "fair": 0.265,
      "ask": 0.27
     },
     {
      "name": "Miami (FL)",
-     "fair": 0.7323232323232323,
-     "ask": 0.73
+     "fair": 0.735,
+     "ask": 0.74
     }
    ],
    "pick": {
     "team": "Miami (FL)",
     "type": "favorite",
-    "prob": 0.7323232323232323,
-    "price": 0.73,
+    "prob": 0.735,
+    "price": 0.74,
     "contracts": null,
     "status": "blocked"
    },
@@ -6276,94 +5719,87 @@
   {
    "series": "KXNCAAMBGAME",
    "event_ticker": "KXNCAAMBGAME-26DEC19VILLCREI",
-   "matchup": "Villanova vs Creighton",
+   "matchup": "Villanova Wildcats @ Creighton Bluejays",
    "start": "2026-12-20T01:00:00+00:00",
-   "books": 0,
-   "odds_age_min": null,
+   "books": 4,
+   "odds_age_min": 0.6646753166666667,
    "sides": [
     {
-     "name": "Villanova",
-     "fair": 0.321608040201005,
-     "ask": 0.33
+     "name": "Villanova Wildcats",
+     "fair": 0.3290300534892182,
+     "ask": 0.34
     },
     {
-     "name": "Creighton",
-     "fair": 0.6783919597989949,
+     "name": "Creighton Bluejays",
+     "fair": 0.6709699465107818,
      "ask": 0.68
     }
    ],
    "pick": {
-    "team": "Creighton",
+    "team": "Creighton Bluejays",
     "type": "favorite",
-    "prob": 0.6783919597989949,
+    "prob": 0.6709699465107818,
     "price": 0.68,
     "contracts": null,
     "status": "blocked"
    },
    "why": "open-pick limit (15) reached",
-   "source": "kalshi",
+   "source": "sportsbooks",
    "three_way": false
   },
   {
    "series": "KXNCAAMBGAME",
    "event_ticker": "KXNCAAMBGAME-26DEC19WYOPORT",
-   "matchup": "Wyoming vs Portland",
+   "matchup": "Wyoming Cowboys @ Portland Pilots",
    "start": "2026-12-20T01:00:00+00:00",
-   "books": 0,
-   "odds_age_min": null,
+   "books": 2,
+   "odds_age_min": 0.5896753166666666,
    "sides": [
     {
-     "name": "Wyoming",
-     "fair": 0.8040201005025125,
+     "name": "Wyoming Cowboys",
+     "fair": 0.7689463955637708,
      "ask": 0.82
     },
     {
-     "name": "Portland",
-     "fair": 0.19597989949748743,
+     "name": "Portland Pilots",
+     "fair": 0.23105360443622916,
      "ask": 0.21
     }
    ],
    "pick": {
-    "team": "Wyoming",
+    "team": "Wyoming Cowboys",
     "type": "favorite",
-    "prob": 0.8040201005025125,
+    "prob": 0.7689463955637708,
     "price": 0.82,
     "contracts": null,
     "status": "blocked"
    },
    "why": "open-pick limit (15) reached",
-   "source": "kalshi",
+   "source": "sportsbooks",
    "three_way": false
   },
   {
    "series": "KXNCAAMBGAME",
    "event_ticker": "KXNCAAMBGAME-26DEC19CARKORU",
-   "matchup": "Oral Roberts vs Central Arkansas",
+   "matchup": "Central Arkansas Bears @ Oral Roberts Golden Eagles",
    "start": "2026-12-20T01:00:00+00:00",
-   "books": 0,
-   "odds_age_min": null,
+   "books": 2,
+   "odds_age_min": 0.5896753166666666,
    "sides": [
     {
-     "name": "Oral Roberts",
-     "fair": 0.435,
-     "ask": 0.45
+     "name": "Oral Roberts Golden Eagles",
+     "fair": 0.45525314834157776,
+     "ask": 0.46
     },
     {
-     "name": "Central Arkansas",
-     "fair": 0.565,
-     "ask": 0.58
+     "name": "Central Arkansas Bears",
+     "fair": 0.5447468516584222,
+     "ask": 0.57
     }
    ],
-   "pick": {
-    "team": "Central Arkansas",
-    "type": "favorite",
-    "prob": 0.565,
-    "price": 0.58,
-    "contracts": null,
-    "status": "blocked"
-   },
-   "why": "open-pick limit (15) reached",
-   "source": "kalshi",
+   "pick": null,
+   "why": "under 55% win chance, too close to call",
+   "source": "sportsbooks",
    "three_way": false
   },
   {
@@ -6376,19 +5812,19 @@
    "sides": [
     {
      "name": "Dallas",
-     "fair": 0.635,
+     "fair": 0.6318407960199006,
      "ask": 0.64
     },
     {
      "name": "Chicago",
-     "fair": 0.365,
+     "fair": 0.36815920398009955,
      "ask": 0.37
     }
    ],
    "pick": {
     "team": "Dallas",
     "type": "favorite",
-    "prob": 0.635,
+    "prob": 0.6318407960199006,
     "price": 0.64,
     "contracts": null,
     "status": "blocked"
@@ -6434,16 +5870,16 @@
    "matchup": "Chicago Bears @ Buffalo Bills",
    "start": "2026-12-20T01:20:00+00:00",
    "books": 9,
-   "odds_age_min": 1331.3437297666667,
+   "odds_age_min": 0.61940585,
    "sides": [
     {
      "name": "Chicago Bears",
-     "fair": 0.4052000850447794,
+     "fair": 0.40346629594597366,
      "ask": 0.4
     },
     {
      "name": "Buffalo Bills",
-     "fair": 0.5947999149552206,
+     "fair": 0.5965337040540263,
      "ask": 0.61
     }
    ],
@@ -6455,63 +5891,63 @@
   {
    "series": "KXNCAAMBGAME",
    "event_ticker": "KXNCAAMBGAME-26DEC19DEPSJU",
-   "matchup": "St. John's vs DePaul",
+   "matchup": "DePaul Blue Demons @ St. John's Red Storm",
    "start": "2026-12-20T01:30:00+00:00",
-   "books": 0,
-   "odds_age_min": null,
+   "books": 3,
+   "odds_age_min": 0.39800865,
    "sides": [
     {
-     "name": "St. John's",
-     "fair": 0.8542713567839196,
+     "name": "St. John's Red Storm",
+     "fair": 0.85511481564855,
      "ask": 0.86
     },
     {
-     "name": "DePaul",
-     "fair": 0.14572864321608042,
+     "name": "DePaul Blue Demons",
+     "fair": 0.14488518435145012,
      "ask": 0.15
     }
    ],
    "pick": {
-    "team": "St. John's",
+    "team": "St. John's Red Storm",
     "type": "favorite",
-    "prob": 0.8542713567839196,
+    "prob": 0.85511481564855,
     "price": 0.86,
     "contracts": null,
     "status": "blocked"
    },
    "why": "open-pick limit (15) reached",
-   "source": "kalshi",
+   "source": "sportsbooks",
    "three_way": false
   },
   {
    "series": "KXNCAAMBGAME",
    "event_ticker": "KXNCAAMBGAME-26DEC19USUTLSA",
-   "matchup": "Utah St. vs Tulsa",
+   "matchup": "Utah State Aggies @ Tulsa Golden Hurricane",
    "start": "2026-12-20T01:30:00+00:00",
-   "books": 0,
-   "odds_age_min": null,
+   "books": 3,
+   "odds_age_min": 0.39800865,
    "sides": [
     {
-     "name": "Utah St.",
-     "fair": 0.865,
+     "name": "Utah State Aggies",
+     "fair": 0.862668398283617,
      "ask": 0.87
     },
     {
-     "name": "Tulsa",
-     "fair": 0.135,
-     "ask": 0.14
+     "name": "Tulsa Golden Hurricane",
+     "fair": 0.13733160171638306,
+     "ask": 0.15
     }
    ],
    "pick": {
-    "team": "Utah St.",
+    "team": "Utah State Aggies",
     "type": "favorite",
-    "prob": 0.865,
+    "prob": 0.862668398283617,
     "price": 0.87,
     "contracts": null,
     "status": "blocked"
    },
    "why": "open-pick limit (15) reached",
-   "source": "kalshi",
+   "source": "sportsbooks",
    "three_way": false
   },
   {
@@ -6538,10 +5974,10 @@
     "type": "favorite",
     "prob": 0.8706467661691544,
     "price": 0.88,
-    "contracts": null,
-    "status": "blocked"
+    "contracts": 11,
+    "status": "open"
    },
-   "why": "open-pick limit (15) reached",
+   "why": null,
    "source": "kalshi",
    "three_way": false
   },
@@ -6555,12 +5991,12 @@
    "sides": [
     {
      "name": "Loyola Marymount",
-     "fair": 0.7336683417085427,
-     "ask": 0.75
+     "fair": 0.7386934673366834,
+     "ask": 0.76
     },
     {
      "name": "Cal State Bakersfield",
-     "fair": 0.2663316582914573,
+     "fair": 0.2613065326633166,
      "ask": 0.28
     }
    ],
@@ -6572,32 +6008,32 @@
   {
    "series": "KXNCAAMBGAME",
    "event_ticker": "KXNCAAMBGAME-26DEC19CLEMCIN",
-   "matchup": "Clemson vs Cincinnati",
+   "matchup": "Cincinnati Bearcats @ Clemson Tigers",
    "start": "2026-12-20T02:00:00+00:00",
-   "books": 0,
-   "odds_age_min": null,
+   "books": 3,
+   "odds_age_min": 0.39800865,
    "sides": [
     {
-     "name": "Clemson",
-     "fair": 0.2474747474747475,
+     "name": "Clemson Tigers",
+     "fair": 0.26065397923080774,
      "ask": 0.26
     },
     {
-     "name": "Cincinnati",
-     "fair": 0.7525252525252525,
+     "name": "Cincinnati Bearcats",
+     "fair": 0.7393460207691923,
      "ask": 0.76
     }
    ],
    "pick": {
-    "team": "Cincinnati",
+    "team": "Cincinnati Bearcats",
     "type": "favorite",
-    "prob": 0.7525252525252525,
+    "prob": 0.7393460207691923,
     "price": 0.76,
     "contracts": null,
     "status": "blocked"
    },
    "why": "open-pick limit (15) reached",
-   "source": "kalshi",
+   "source": "sportsbooks",
    "three_way": false
   },
   {
@@ -6610,13 +6046,13 @@
    "sides": [
     {
      "name": "Los Angeles L",
-     "fair": 0.400990099009901,
-     "ask": 0.4
+     "fair": 0.31343283582089554,
+     "ask": 0.32
     },
     {
      "name": "Denver",
-     "fair": 0.599009900990099,
-     "ask": 0.6
+     "fair": 0.6865671641791045,
+     "ask": 0.69
     }
    ],
    "pick": null,
@@ -6627,56 +6063,56 @@
   {
    "series": "KXNCAAMBGAME",
    "event_ticker": "KXNCAAMBGAME-26DEC19BYUSDSU",
-   "matchup": "San Diego St. vs BYU",
+   "matchup": "BYU Cougars @ San Diego St Aztecs",
    "start": "2026-12-20T03:00:00+00:00",
-   "books": 0,
-   "odds_age_min": null,
+   "books": 3,
+   "odds_age_min": 0.39800865,
    "sides": [
     {
-     "name": "San Diego St.",
-     "fair": 0.355,
+     "name": "San Diego St Aztecs",
+     "fair": 0.367831328498829,
      "ask": 0.36
     },
     {
-     "name": "BYU",
-     "fair": 0.645,
+     "name": "BYU Cougars",
+     "fair": 0.6321686715011711,
      "ask": 0.65
     }
    ],
    "pick": null,
    "why": "the upset coin picked the underdog, but it isn't a clear value bet",
-   "source": "kalshi",
+   "source": "sportsbooks",
    "three_way": false
   },
   {
    "series": "KXNCAAMBGAME",
    "event_ticker": "KXNCAAMBGAME-26DEC19BAYWASH",
-   "matchup": "Washington vs Baylor",
+   "matchup": "Baylor Bears @ Washington Huskies",
    "start": "2026-12-20T03:00:00+00:00",
-   "books": 0,
-   "odds_age_min": null,
+   "books": 3,
+   "odds_age_min": 0.39800865,
    "sides": [
     {
-     "name": "Washington",
-     "fair": 0.2562814070351759,
+     "name": "Washington Huskies",
+     "fair": 0.25977903851896084,
      "ask": 0.26
     },
     {
-     "name": "Baylor",
-     "fair": 0.7437185929648241,
+     "name": "Baylor Bears",
+     "fair": 0.7402209614810392,
      "ask": 0.75
     }
    ],
    "pick": {
-    "team": "Baylor",
+    "team": "Baylor Bears",
     "type": "favorite",
-    "prob": 0.7437185929648241,
+    "prob": 0.7402209614810392,
     "price": 0.75,
     "contracts": null,
     "status": "blocked"
    },
    "why": "open-pick limit (15) reached",
-   "source": "kalshi",
+   "source": "sportsbooks",
    "three_way": false
   },
   {
@@ -6713,32 +6149,32 @@
   {
    "series": "KXNHLGAME",
    "event_ticker": "KXNHLGAME-26DEC19SJVAN",
-   "matchup": "Vancouver vs San Jose",
-   "start": "2026-12-20T03:00:00+00:00",
-   "books": 0,
-   "odds_age_min": null,
+   "matchup": "San Jose Sharks @ Vancouver Canucks",
+   "start": "2026-12-20T03:10:00+00:00",
+   "books": 8,
+   "odds_age_min": 0.49572415,
    "sides": [
     {
-     "name": "Vancouver",
-     "fair": 0.395,
+     "name": "Vancouver Canucks",
+     "fair": 0.40551036067146606,
      "ask": 0.4
     },
     {
-     "name": "San Jose",
-     "fair": 0.605,
-     "ask": 0.61
+     "name": "San Jose Sharks",
+     "fair": 0.5944896393285339,
+     "ask": 0.6
     }
    ],
    "pick": {
-    "team": "San Jose",
+    "team": "San Jose Sharks",
     "type": "favorite",
-    "prob": 0.605,
-    "price": 0.61,
+    "prob": 0.5944896393285339,
+    "price": 0.6,
     "contracts": null,
     "status": "blocked"
    },
    "why": "open-pick limit (15) reached",
-   "source": "kalshi",
+   "source": "sportsbooks",
    "three_way": false
   },
   {
@@ -6751,12 +6187,12 @@
    "sides": [
     {
      "name": "USC",
-     "fair": 0.5948717948717949,
-     "ask": 0.61
+     "fair": 0.6080402010050251,
+     "ask": 0.62
     },
     {
      "name": "Notre Dame",
-     "fair": 0.40512820512820513,
+     "fair": 0.3919597989949749,
      "ask": 0.41
     }
    ],
@@ -6764,6 +6200,30 @@
    "why": "the upset coin picked the underdog, but it isn't a clear value bet",
    "source": "kalshi",
    "three_way": false
+  },
+  {
+   "series": "KXSERIEAGAME",
+   "event_ticker": "KXSERIEAGAME-26DEC20FIOBFC",
+   "matchup": "Bologna @ Fiorentina",
+   "start": "2026-12-20T11:30:00+00:00",
+   "books": 9,
+   "odds_age_min": 0.7488668666666667,
+   "sides": [
+    {
+     "name": "Fiorentina",
+     "fair": 0.42335639173945516,
+     "ask": 0.44
+    },
+    {
+     "name": "Bologna",
+     "fair": 0.2917459070778022,
+     "ask": 0.29
+    }
+   ],
+   "pick": null,
+   "why": "under 55% win chance, too close to call",
+   "source": "sportsbooks",
+   "three_way": true
   }
  ],
  "skipped": [
@@ -6846,24 +6306,6 @@
     "Alcorn St."
    ],
    "ends": "2026-12-19T03:30:00+00:00",
-   "reason": "no sportsbook line, and Kalshi's prices are too thin to tell who's favored"
-  },
-  {
-   "series": "KXNCAAWBGAME",
-   "names": [
-    "SMU",
-    "Coppin St."
-   ],
-   "ends": "2026-12-19T03:30:00+00:00",
-   "reason": "no sportsbook line, and Kalshi's prices are too thin to tell who's favored"
-  },
-  {
-   "series": "KXNCAAWBGAME",
-   "names": [
-    "Western Illinois",
-    "Illinois"
-   ],
-   "ends": "2026-12-19T03:00:00+00:00",
    "reason": "no sportsbook line, and Kalshi's prices are too thin to tell who's favored"
   },
   {
