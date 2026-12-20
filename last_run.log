@@ -1,22 +1,16 @@
-Settled 2 paper trade(s); labeled 24 training snapshot(s).
   no ESPN score yet: LIU vs Lehigh (KXNCAAWBGAME, 2026-12-19T19:00:00+00:00)
-Scores: 2 of 3 found on ESPN
-RESULTS
-Lost: Colorado Buffaloes (Colorado Buffaloes @ Purdue Boilermakers) -$9.94
-Won: Siena (Siena vs Merrimack) +$1.34
-https://seed808.github.io/kalshi-bot/
-Trained on 6314 samples | model logloss 0.5424 vs consensus 0.5411 -> inactive (using consensus)
-Scan: 10000 open markets, 176 pass volume/time filters, 14 flagged
-  KXNBAPTS-26DEC19PORCHA-PORJMORANT1-35: spread 0.15 | vol24 4599
+Scores: 0 of 1 found on ESPN
+Scan: 10000 open markets, 206 pass volume/time filters, 36 flagged
+  KXNBAPTS-26DEC19PORCHA-CHABMILLER24-20: spread 0.13 | vol24 12782
+  KXNBAPTS-26DEC19PORCHA-PORJMORANT1-35: spread 0.12 | vol24 11563
+  KXNBAPTS-26DEC19PORCHA-PORJHOLIDAY5-10: spread 0.27 | vol24 6032
+  KXNBA3PT-26DEC19PORCHA-CHABMILLER24-3: spread 0.66 | vol24 5533
+  KXNFLREC-26DEC19CHIBUF-CHIQISMAILTE-1: spread 0.14 | vol24 4663
   KXSWISSLEAGUETOTAL-26DEC19FCBFCZ-8: spread 0.11 | vol24 3277
-  KXNBAREB-26DEC19PORCHA-PORJHOLIDAY5-8: spread 0.11 | vol24 2893
-  KXNHLSAVE-26DEC19TBTOR-TORASTOLARZ41-25: spread 0.23 | vol24 1873
-  KXNHLSAVE-26DEC19LACBJ-CBJJGREAVES73-24: spread 0.53 | vol24 1464
-  KXNHLSAVE-26DEC19DALWPG-WPGSSKINNER74-23: spread 0.59 | vol24 1365
-  KXNHLSAVE-26DEC19MTLMIN-MINJWALLSTEDT30-23: spread 0.12 | vol24 1271
-  KXSWISSLEAGUETOTAL-26DEC19FCBFCZ-7: spread 0.15 | vol24 1227
-  KXNBAREB-26DEC19ORLATL-ATLZEJIOFOR20-4: spread 0.24 | vol24 1044
-  KXNBAPRA-26DEC19ORLATL-ORLWCARTER34-20: spread 0.16 | vol24 984
+  KXNBAPTS-26DEC19PORCHA-CHABMILLER24-25: spread 0.22 | vol24 3015
+  KXNBAREB-26DEC19ORLATL-ORLWCARTER34-8: spread 0.57 | vol24 2797
+  KXNHLSAVE-26DEC19TBTOR-TORASTOLARZ41-25: spread 0.54 | vol24 1873
+  KXNBASTL-26DEC19CHIDAL-DALNMARSHALL3-2: spread 0.39 | vol24 1782
 [KXCFLGAME] no open markets
 [KXWNBAGAME] no open markets
 [KXMLBGAME] no open markets
@@ -30,24 +24,24 @@ Scan: 10000 open markets, 176 pass volume/time filters, 14 flagged
 [KXBOXINGFIGHT] no open markets
 [KXATPMATCH] no open markets
 [KXWTAMATCH] no open markets
-[KXNBAGAME] 80 mkts | 6 odds events | matched 3 | kalshi-only 8 | unmatched 26 | ambiguous 0 | odds: fresh, 1 credit(s), 223 left
-[KXNCAAMBGAME] 398 mkts | 37 odds events | matched 26 | kalshi-only 8 | unmatched 158 | ambiguous 0 | odds: fresh, 1 credit(s), 222 left
-[KXNCAAWBGAME] 320 mkts | 3 odds events | matched 2 | kalshi-only 57 | unmatched 100 | ambiguous 0 | odds: fresh, 1 credit(s), 221 left
-[KXNHLGAME] 64 mkts | 15 odds events | matched 10 | kalshi-only 0 | unmatched 17 | ambiguous 0 | odds: fresh, 1 credit(s), 220 left
+[KXNBAGAME] 80 mkts | 6 odds events | matched 3 | kalshi-only 8 | unmatched 26 | ambiguous 0 | odds: cached 14m
+[KXNCAAMBGAME] 398 mkts | 37 odds events | matched 26 | kalshi-only 8 | unmatched 158 | ambiguous 0 | odds: cached 14m
+[KXNHLGAME] 64 mkts | 15 odds events | matched 10 | kalshi-only 0 | unmatched 17 | ambiguous 0 | odds: cached 14m
 [KXNCAAHGAME] 4 mkts | 0 odds events | matched 0 | kalshi-only 0 | unmatched 2 | ambiguous 0 | odds: no sportsbook feed for this sport
-[KXNCAAFGAME] 70 mkts | 35 odds events | matched 0 | kalshi-only 0 | unmatched 2 | ambiguous 0 | odds: fresh, 1 credit(s), 219 left
-[KXNFLGAME] 60 mkts | 28 odds events | matched 13 | kalshi-only 0 | unmatched 2 | ambiguous 0 | odds: fresh, 1 credit(s), 218 left
-[KXSERIEAGAME] 45 mkts | 15 odds events | matched 5 | kalshi-only 0 | unmatched 1 | ambiguous 0 | odds: fresh, 1 credit(s), 217 left
-[KXLALIGAGAME] 45 mkts | 16 odds events | matched 4 | kalshi-only 1 | unmatched 2 | ambiguous 0 | odds: fresh, 1 credit(s), 216 left
-[KXEPLGAME] 105 mkts | 15 odds events | matched 4 | kalshi-only 0 | unmatched 20 | ambiguous 0 | odds: fresh, 1 credit(s), 215 left
-[KXBUNDESLIGAGAME] 9 mkts | 12 odds events | matched 2 | kalshi-only 1 | unmatched 0 | ambiguous 0 | odds: fresh, 1 credit(s), 214 left
+[KXNCAAFGAME] 70 mkts | 35 odds events | matched 0 | kalshi-only 0 | unmatched 2 | ambiguous 0 | odds: cached 14m
+[KXNCAAWBGAME] 318 mkts | 3 odds events | matched 2 | kalshi-only 57 | unmatched 100 | ambiguous 0 | odds: cached 14m
+[KXNFLGAME] 60 mkts | 28 odds events | matched 12 | kalshi-only 0 | unmatched 2 | ambiguous 0 | odds: cached 14m
+[KXSERIEAGAME] 45 mkts | 15 odds events | matched 5 | kalshi-only 0 | unmatched 1 | ambiguous 0 | odds: cached 14m
+[KXLALIGAGAME] 45 mkts | 16 odds events | matched 4 | kalshi-only 1 | unmatched 2 | ambiguous 0 | odds: cached 14m
+[KXEPLGAME] 105 mkts | 15 odds events | matched 4 | kalshi-only 0 | unmatched 20 | ambiguous 0 | odds: cached 14m
+[KXBUNDESLIGAGAME] 9 mkts | 12 odds events | matched 2 | kalshi-only 1 | unmatched 0 | ambiguous 0 | odds: cached 14m
 [KXNCAAWVMATCH] 2 mkts | 0 odds events | matched 0 | kalshi-only 1 | unmatched 0 | ambiguous 0 | odds: no sportsbook feed for this sport
 [KXLIGUE1GAME] 27 mkts | 0 odds events | matched 0 | kalshi-only 0 | unmatched 9 | ambiguous 0 | odds: no games ending within 36h, no odds bought
-Clock check: OK, within 1s of Kalshi's server clock
+Clock check: OK, within 0s of Kalshi's server clock
   not opened Pittsburgh vs Duquesne: open-pick limit (15) reached
   not opened Austin Peay vs Missouri: open-pick limit (15) reached
-  not opened Robert Morris vs Mercyhurst: open-pick limit (15) reached
   not opened Real Madrid vs Deportivo De La Coruna: open-pick limit (15) reached
+  not opened Robert Morris vs Mercyhurst: open-pick limit (15) reached
   not opened Kent State Golden Flashes @ Omaha Mavericks: open-pick limit (15) reached
   not opened Mississippi St. vs Davidson: open-pick limit (15) reached
   not opened Kent St. vs Florida Atlantic: open-pick limit (15) reached
@@ -87,18 +81,6 @@ Clock check: OK, within 1s of Kalshi's server clock
   not opened Nashville Predators @ New Jersey Devils: open-pick limit (15) reached
   not opened UConn Huskies @ Virginia Cavaliers: open-pick limit (15) reached
   not opened Texas Tech vs Colorado: open-pick limit (15) reached
+  not opened Tulsa vs Middle Tennessee: open-pick limit (15) reached
   not opened Dallas Stars @ Winnipeg Jets: open-pick limit (15) reached
-NEW PICKS (2)
-
-Sun 12/20 11:00 AM HST (estimated from Kalshi)
-[NCAA Men's Basketball] North Texas to beat Bethune-Cookman
-Favorite. Kalshi prices give North Texas 83%.
-Paper: buy YES on "North Texas" at 84¢, 11 contracts ($9.34). Pays $11.00 if North Texas wins.
-
-Sun 12/20 01:00 PM HST (estimated from Kalshi)
-[NBA] Miami to beat Sacramento
-Favorite. Kalshi prices give Miami 84%.
-Paper: buy NO on "Sacramento" (same as backing Miami) at 84¢, 11 contracts ($9.34). Pays $11.00 if Miami wins.
-
-https://seed808.github.io/kalshi-bot/
-Sat 12/19 03:12 PM HST | pick mode | 145 games matched, 2 new pick(s), 15 open, 18 skipped
+Sat 12/19 03:26 PM HST | pick mode | 144 games matched, 0 new pick(s), 15 open, 18 skipped
