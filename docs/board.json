@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T22:12:36.856966+00:00",
+ "updated": "2026-12-22T22:27:26.538113+00:00",
  "mode": "picks",
  "board": [
   {
@@ -39,21 +39,28 @@
    "matchup": "Butler Bulldogs @ Creighton Bluejays",
    "start": "2026-12-22T23:00:00+00:00",
    "books": 6,
-   "odds_age_min": 357.4015549333333,
+   "odds_age_min": 372.24062968333334,
    "sides": [
     {
      "name": "Creighton Bluejays",
      "fair": 0.4235162822298227,
-     "ask": 0.38
+     "ask": 0.37
     },
     {
      "name": "Butler Bulldogs",
      "fair": 0.5764837177701773,
-     "ask": 0.62
+     "ask": 0.64
     }
    ],
-   "pick": null,
-   "why": "the upset coin picked the underdog, but it isn't a clear value bet",
+   "pick": {
+    "team": "Creighton Bluejays",
+    "type": "upset",
+    "prob": 0.4235162822298227,
+    "price": 0.37,
+    "contracts": null,
+    "status": "blocked"
+   },
+   "why": "open-pick limit (15) reached",
    "source": "sportsbooks",
    "three_way": false
   },
@@ -63,7 +70,7 @@
    "matchup": "North Carolina A&T Aggies @ Charlotte 49ers",
    "start": "2026-12-22T23:00:00+00:00",
    "books": 9,
-   "odds_age_min": 357.7273274333333,
+   "odds_age_min": 372.56605725000003,
    "sides": [
     {
      "name": "North Carolina A&T Aggies",
@@ -87,7 +94,7 @@
    "matchup": "LIU Sharks @ San Diego St Aztecs",
    "start": "2026-12-22T23:00:00+00:00",
    "books": 2,
-   "odds_age_min": 357.21899410000003,
+   "odds_age_min": 372.0577239166667,
    "sides": [
     {
      "name": "San Diego St Aztecs",
@@ -111,7 +118,7 @@
    "matchup": "Norfolk St Spartans @ Drexel Dragons",
    "start": "2026-12-22T23:00:00+00:00",
    "books": 7,
-   "odds_age_min": 357.6106607666667,
+   "odds_age_min": 372.44939058333335,
    "sides": [
     {
      "name": "Norfolk St Spartans",
@@ -142,7 +149,7 @@
    "matchup": "Buffalo Bulls @ Rhode Island Rams",
    "start": "2026-12-22T23:00:00+00:00",
    "books": 9,
-   "odds_age_min": 357.7273274333333,
+   "odds_age_min": 372.56605725000003,
    "sides": [
     {
      "name": "Rhode Island Rams",
@@ -173,7 +180,7 @@
    "matchup": "Wyoming Cowboys @ Loyola Marymount Lions",
    "start": "2026-12-22T23:00:00+00:00",
    "books": 9,
-   "odds_age_min": 357.7273274333333,
+   "odds_age_min": 372.56605725000003,
    "sides": [
     {
      "name": "Wyoming Cowboys",
@@ -204,7 +211,7 @@
    "matchup": "American Eagles @ Pennsylvania Quakers",
    "start": "2026-12-22T23:00:00+00:00",
    "books": 7,
-   "odds_age_min": 357.6106607666667,
+   "odds_age_min": 372.44939058333335,
    "sides": [
     {
      "name": "Pennsylvania Quakers",
@@ -235,7 +242,7 @@
    "matchup": "Western Carolina Catamounts @ Wofford Terriers",
    "start": "2026-12-22T23:00:00+00:00",
    "books": 6,
-   "odds_age_min": 357.50232743333333,
+   "odds_age_min": 372.34105725000006,
    "sides": [
     {
      "name": "Wofford Terriers",
@@ -259,7 +266,7 @@
    "matchup": "Bethune-Cookman Wildcats @ Florida St Seminoles",
    "start": "2026-12-22T23:00:00+00:00",
    "books": 3,
-   "odds_age_min": 357.3939941,
+   "odds_age_min": 372.2327239166667,
    "sides": [
     {
      "name": "Florida St Seminoles",
@@ -283,7 +290,7 @@
    "matchup": "Northeastern Huskies @ California Golden Bears",
    "start": "2026-12-22T23:00:00+00:00",
    "books": 9,
-   "odds_age_min": 357.7273274333333,
+   "odds_age_min": 372.56605725000003,
    "sides": [
     {
      "name": "Northeastern Huskies",
@@ -307,7 +314,7 @@
    "matchup": "Oakland Golden Grizzlies @ Michigan St Spartans",
    "start": "2026-12-22T23:00:00+00:00",
    "books": 2,
-   "odds_age_min": 357.21899410000003,
+   "odds_age_min": 372.0577239166667,
    "sides": [
     {
      "name": "Oakland Golden Grizzlies",
@@ -331,7 +338,7 @@
    "matchup": "Louisiana Ragin' Cajuns @ LSU Tigers",
    "start": "2026-12-22T23:00:00+00:00",
    "books": 2,
-   "odds_age_min": 357.21899410000003,
+   "odds_age_min": 372.0577239166667,
    "sides": [
     {
      "name": "Louisiana Ragin' Cajuns",
@@ -355,12 +362,12 @@
    "matchup": "Providence Friars @ Villanova Wildcats",
    "start": "2026-12-22T23:30:00+00:00",
    "books": 9,
-   "odds_age_min": 357.7273274333333,
+   "odds_age_min": 372.56605725000003,
    "sides": [
     {
      "name": "Villanova Wildcats",
      "fair": 0.5265916638342477,
-     "ask": 0.54
+     "ask": 0.53
     },
     {
      "name": "Providence Friars",
@@ -458,7 +465,7 @@
    "matchup": "UC Santa Barbara Gauchos @ Fresno St Bulldogs",
    "start": "2026-12-23T00:00:00+00:00",
    "books": 9,
-   "odds_age_min": 357.7273274333333,
+   "odds_age_min": 372.56605725000003,
    "sides": [
     {
      "name": "UC Santa Barbara Gauchos",
@@ -489,7 +496,7 @@
    "matchup": "Southern Illinois Salukis @ Drake Bulldogs",
    "start": "2026-12-23T00:00:00+00:00",
    "books": 9,
-   "odds_age_min": 357.7273274333333,
+   "odds_age_min": 372.56605725000003,
    "sides": [
     {
      "name": "Southern Illinois Salukis",
@@ -520,7 +527,7 @@
    "matchup": "Temple Owls @ Princeton Tigers",
    "start": "2026-12-23T00:00:00+00:00",
    "books": 6,
-   "odds_age_min": 357.50232743333333,
+   "odds_age_min": 372.34105725000006,
    "sides": [
     {
      "name": "Temple Owls",
@@ -544,7 +551,7 @@
    "matchup": "Wright St Raiders @ Miami (OH) RedHawks",
    "start": "2026-12-23T00:00:00+00:00",
    "books": 9,
-   "odds_age_min": 357.7273274333333,
+   "odds_age_min": 372.56605725000003,
    "sides": [
     {
      "name": "Wright St Raiders",
@@ -575,7 +582,7 @@
    "matchup": "Elon Phoenix @ Radford Highlanders",
    "start": "2026-12-23T00:00:00+00:00",
    "books": 7,
-   "odds_age_min": 357.6106607666667,
+   "odds_age_min": 372.44939058333335,
    "sides": [
     {
      "name": "Radford Highlanders",
@@ -599,7 +606,7 @@
    "matchup": "Saint Joseph's Hawks @ Penn State Nittany Lions",
    "start": "2026-12-23T00:00:00+00:00",
    "books": 9,
-   "odds_age_min": 357.7273274333333,
+   "odds_age_min": 372.56605725000003,
    "sides": [
     {
      "name": "Penn State Nittany Lions",
@@ -623,7 +630,7 @@
    "matchup": "Longwood Lancers @ Georgia Tech Yellow Jackets",
    "start": "2026-12-23T00:00:00+00:00",
    "books": 7,
-   "odds_age_min": 357.6106607666667,
+   "odds_age_min": 372.44939058333335,
    "sides": [
     {
      "name": "Longwood Lancers",
@@ -647,7 +654,7 @@
    "matchup": "Central Michigan Chippewas @ Arkansas Razorbacks",
    "start": "2026-12-23T00:00:00+00:00",
    "books": 2,
-   "odds_age_min": 357.21899410000003,
+   "odds_age_min": 372.0577239166667,
    "sides": [
     {
      "name": "Central Michigan Chippewas",
@@ -671,7 +678,7 @@
    "matchup": "Furman Paladins @ East Tennessee St Buccaneers",
    "start": "2026-12-23T00:00:00+00:00",
    "books": 9,
-   "odds_age_min": 357.7273274333333,
+   "odds_age_min": 372.56605725000003,
    "sides": [
     {
      "name": "Furman Paladins",
@@ -695,7 +702,7 @@
    "matchup": "Samford Bulldogs @ Chattanooga Mocs",
    "start": "2026-12-23T00:00:00+00:00",
    "books": 9,
-   "odds_age_min": 357.7273274333333,
+   "odds_age_min": 372.56605725000003,
    "sides": [
     {
      "name": "Samford Bulldogs",
@@ -726,7 +733,7 @@
    "matchup": "South Florida Bulls @ Charleston Cougars",
    "start": "2026-12-23T00:00:00+00:00",
    "books": 9,
-   "odds_age_min": 357.7273274333333,
+   "odds_age_min": 372.56605725000003,
    "sides": [
     {
      "name": "South Florida Bulls",
@@ -757,7 +764,7 @@
    "matchup": "Bryant Bulldogs @ George Mason Patriots",
    "start": "2026-12-23T00:00:00+00:00",
    "books": 6,
-   "odds_age_min": 357.66066076666664,
+   "odds_age_min": 372.49939058333337,
    "sides": [
     {
      "name": "George Mason Patriots",
@@ -781,7 +788,7 @@
    "matchup": "Stonehill Skyhawks @ Boston College Eagles",
    "start": "2026-12-23T00:00:00+00:00",
    "books": 2,
-   "odds_age_min": 357.21899410000003,
+   "odds_age_min": 372.0577239166667,
    "sides": [
     {
      "name": "Stonehill Skyhawks",
@@ -805,7 +812,7 @@
    "matchup": "New Jersey Devils @ New York Rangers",
    "start": "2026-12-23T00:07:00+00:00",
    "books": 9,
-   "odds_age_min": 646.5647238500001,
+   "odds_age_min": 661.4022120166667,
    "sides": [
     {
      "name": "New York Rangers",
@@ -836,17 +843,17 @@
    "matchup": "Boston Bruins @ New York Islanders",
    "start": "2026-12-23T00:08:00+00:00",
    "books": 9,
-   "odds_age_min": 646.5647238500001,
+   "odds_age_min": 661.4022120166667,
    "sides": [
     {
      "name": "New York Islanders",
      "fair": 0.4935082019605508,
-     "ask": 0.5
+     "ask": 0.49
     },
     {
      "name": "Boston Bruins",
      "fair": 0.5064917980394493,
-     "ask": 0.51
+     "ask": 0.52
     }
    ],
    "pick": null,
@@ -860,7 +867,7 @@
    "matchup": "Toronto Maple Leafs @ Detroit Red Wings",
    "start": "2026-12-23T00:09:00+00:00",
    "books": 9,
-   "odds_age_min": 646.5647238500001,
+   "odds_age_min": 661.4022120166667,
    "sides": [
     {
      "name": "Toronto Maple Leafs",
@@ -884,7 +891,7 @@
    "matchup": "Toronto Raptors @ Washington Wizards",
    "start": "2026-12-23T00:10:00+00:00",
    "books": 6,
-   "odds_age_min": 646.7389774333333,
+   "odds_age_min": 661.5768159833333,
    "sides": [
     {
      "name": "Washington Wizards",
@@ -894,7 +901,7 @@
     {
      "name": "Toronto Raptors",
      "fair": 0.4856993043689826,
-     "ask": 0.5
+     "ask": 0.49
     }
    ],
    "pick": null,
@@ -908,7 +915,7 @@
    "matchup": "Buffalo Sabres @ Pittsburgh Penguins",
    "start": "2026-12-23T00:10:00+00:00",
    "books": 9,
-   "odds_age_min": 646.5647238500001,
+   "odds_age_min": 661.4022120166667,
    "sides": [
     {
      "name": "Pittsburgh Penguins",
@@ -932,12 +939,12 @@
    "matchup": "Montr\u00e9al Canadiens @ Columbus Blue Jackets",
    "start": "2026-12-23T00:11:00+00:00",
    "books": 9,
-   "odds_age_min": 646.5647238500001,
+   "odds_age_min": 661.4022120166667,
    "sides": [
     {
      "name": "Montr\u00e9al Canadiens",
      "fair": 0.5979635344656675,
-     "ask": 0.6
+     "ask": 0.61
     },
     {
      "name": "Columbus Blue Jackets",
@@ -956,7 +963,7 @@
    "matchup": "St Louis Blues @ Tampa Bay Lightning",
    "start": "2026-12-23T00:12:00+00:00",
    "books": 9,
-   "odds_age_min": 646.5647238500001,
+   "odds_age_min": 661.4022120166667,
    "sides": [
     {
      "name": "Tampa Bay Lightning",
@@ -987,7 +994,7 @@
    "matchup": "UC San Diego Tritons @ San Jos\u00e9 St Spartans",
    "start": "2026-12-23T00:30:00+00:00",
    "books": 9,
-   "odds_age_min": 357.7273274333333,
+   "odds_age_min": 372.56605725000003,
    "sides": [
     {
      "name": "UC San Diego Tritons",
@@ -1011,7 +1018,7 @@
    "matchup": "Mercer Bears @ Tennessee Tech Golden Eagles",
    "start": "2026-12-23T00:30:00+00:00",
    "books": 9,
-   "odds_age_min": 357.7273274333333,
+   "odds_age_min": 372.56605725000003,
    "sides": [
     {
      "name": "Tennessee Tech Golden Eagles",
@@ -1066,7 +1073,7 @@
    "matchup": "St. Thomas (MN) Tommies @ Stanford Cardinal",
    "start": "2026-12-23T01:00:00+00:00",
    "books": 9,
-   "odds_age_min": 357.7273274333333,
+   "odds_age_min": 372.56605725000003,
    "sides": [
     {
      "name": "St. Thomas (MN) Tommies",
@@ -1097,7 +1104,7 @@
    "matchup": "UMBC Retrievers @ Grand Canyon Antelopes",
    "start": "2026-12-23T01:00:00+00:00",
    "books": 2,
-   "odds_age_min": 357.21899410000003,
+   "odds_age_min": 372.0577239166667,
    "sides": [
     {
      "name": "UMBC Retrievers",
@@ -1121,7 +1128,7 @@
    "matchup": "Arkansas-Little Rock Trojans @ Memphis Tigers",
    "start": "2026-12-23T01:00:00+00:00",
    "books": 8,
-   "odds_age_min": 357.66899409999996,
+   "odds_age_min": 372.5077239166667,
    "sides": [
     {
      "name": "Arkansas-Little Rock Trojans",
@@ -1145,7 +1152,7 @@
    "matchup": "Houston Christian Huskies @ TCU Horned Frogs",
    "start": "2026-12-23T01:00:00+00:00",
    "books": 3,
-   "odds_age_min": 357.3939941,
+   "odds_age_min": 372.2327239166667,
    "sides": [
     {
      "name": "TCU Horned Frogs",
@@ -1169,7 +1176,7 @@
    "matchup": "Los Angeles Kings @ Minnesota Wild",
    "start": "2026-12-23T01:08:00+00:00",
    "books": 9,
-   "odds_age_min": 646.5647238500001,
+   "odds_age_min": 661.4022120166667,
    "sides": [
     {
      "name": "Minnesota Wild",
@@ -1193,7 +1200,7 @@
    "matchup": "Winnipeg Jets @ Nashville Predators",
    "start": "2026-12-23T01:09:00+00:00",
    "books": 9,
-   "odds_age_min": 646.5647238500001,
+   "odds_age_min": 661.4022120166667,
    "sides": [
     {
      "name": "Winnipeg Jets",
@@ -1224,7 +1231,7 @@
    "matchup": "Detroit Pistons @ Oklahoma City Thunder",
    "start": "2026-12-23T01:10:00+00:00",
    "books": 8,
-   "odds_age_min": 646.4223107666667,
+   "odds_age_min": 661.2601493166667,
    "sides": [
     {
      "name": "Oklahoma City Thunder",
@@ -1248,7 +1255,7 @@
    "matchup": "Calgary Flames @ Dallas Stars",
    "start": "2026-12-23T01:10:00+00:00",
    "books": 9,
-   "odds_age_min": 646.5647238500001,
+   "odds_age_min": 661.4022120166667,
    "sides": [
     {
      "name": "Dallas Stars",
@@ -1279,7 +1286,7 @@
    "matchup": "Creighton Bluejays @ Xavier Musketeers",
    "start": "2026-12-23T01:30:00+00:00",
    "books": 9,
-   "odds_age_min": 357.7273274333333,
+   "odds_age_min": 372.56605725000003,
    "sides": [
     {
      "name": "Xavier Musketeers",
@@ -1310,24 +1317,24 @@
    "matchup": "Oklahoma Sooners @ SMU Mustangs",
    "start": "2026-12-23T01:30:00+00:00",
    "books": 9,
-   "odds_age_min": 357.7273274333333,
+   "odds_age_min": 372.56605725000003,
    "sides": [
     {
      "name": "SMU Mustangs",
      "fair": 0.5955913202921498,
-     "ask": 0.61
+     "ask": 0.6
     },
     {
      "name": "Oklahoma Sooners",
      "fair": 0.40440867970785016,
-     "ask": 0.4
+     "ask": 0.41
     }
    ],
    "pick": {
     "team": "SMU Mustangs",
     "type": "favorite",
     "prob": 0.5955913202921498,
-    "price": 0.61,
+    "price": 0.6,
     "contracts": null,
     "status": "blocked"
    },
@@ -1341,7 +1348,7 @@
    "matchup": "Arizona State Sun Devils @ Washington Huskies",
    "start": "2026-12-23T01:30:00+00:00",
    "books": 8,
-   "odds_age_min": 646.69651865,
+   "odds_age_min": 661.5346739333332,
    "sides": [
     {
      "name": "Washington Huskies",
@@ -1372,7 +1379,7 @@
    "matchup": "Evansville Purple Aces @ Valparaiso Beacons",
    "start": "2026-12-23T02:00:00+00:00",
    "books": 9,
-   "odds_age_min": 357.7273274333333,
+   "odds_age_min": 372.56605725000003,
    "sides": [
     {
      "name": "Valparaiso Beacons",
@@ -1396,7 +1403,7 @@
    "matchup": "Harvard Crimson @ Saint Mary's Gaels",
    "start": "2026-12-23T02:00:00+00:00",
    "books": 9,
-   "odds_age_min": 357.7273274333333,
+   "odds_age_min": 372.56605725000003,
    "sides": [
     {
      "name": "Saint Mary's Gaels",
@@ -1420,7 +1427,7 @@
    "matchup": "Southern Utah Thunderbirds @ Utah Utes",
    "start": "2026-12-23T02:00:00+00:00",
    "books": 9,
-   "odds_age_min": 357.7273274333333,
+   "odds_age_min": 372.56605725000003,
    "sides": [
     {
      "name": "Utah Utes",
@@ -1444,7 +1451,7 @@
    "matchup": "La Salle Explorers @ BYU Cougars",
    "start": "2026-12-23T02:00:00+00:00",
    "books": 2,
-   "odds_age_min": 357.21899410000003,
+   "odds_age_min": 372.0577239166667,
    "sides": [
     {
      "name": "La Salle Explorers",
@@ -1468,7 +1475,7 @@
    "matchup": "Vegas Golden Knights @ Anaheim Ducks",
    "start": "2026-12-23T02:39:20+00:00",
    "books": 9,
-   "odds_age_min": 646.5647238500001,
+   "odds_age_min": 661.4022120166667,
    "sides": [
     {
      "name": "Vegas Golden Knights",
@@ -1492,7 +1499,7 @@
    "matchup": "San Jose Sharks @ Seattle Kraken",
    "start": "2026-12-23T02:40:00+00:00",
    "books": 9,
-   "odds_age_min": 646.5647238500001,
+   "odds_age_min": 661.4022120166667,
    "sides": [
     {
      "name": "San Jose Sharks",
@@ -1547,7 +1554,7 @@
    "matchup": "UC Davis Aggies @ Seattle Redhawks",
    "start": "2026-12-23T03:00:00+00:00",
    "books": 9,
-   "odds_age_min": 357.7273274333333,
+   "odds_age_min": 372.56605725000003,
    "sides": [
     {
      "name": "UC Davis Aggies",
@@ -1571,7 +1578,7 @@
    "matchup": "Cal Poly Mustangs @ UNLV Rebels",
    "start": "2026-12-23T03:00:00+00:00",
    "books": 9,
-   "odds_age_min": 357.7273274333333,
+   "odds_age_min": 372.56605725000003,
    "sides": [
     {
      "name": "UNLV Rebels",
@@ -1602,7 +1609,7 @@
    "matchup": "Pacific Tigers @ Sacramento St Hornets",
    "start": "2026-12-23T03:00:00+00:00",
    "books": 9,
-   "odds_age_min": 357.7273274333333,
+   "odds_age_min": 372.56605725000003,
    "sides": [
     {
      "name": "Sacramento St Hornets",
@@ -1633,7 +1640,7 @@
    "matchup": "Western Michigan Broncos @ USC Trojans",
    "start": "2026-12-23T03:00:00+00:00",
    "books": 5,
-   "odds_age_min": 357.6106607666667,
+   "odds_age_min": 372.44939058333335,
    "sides": [
     {
      "name": "Western Michigan Broncos",
@@ -1657,7 +1664,7 @@
    "matchup": "Eastern Washington Eagles @ Washington St Cougars",
    "start": "2026-12-23T03:00:00+00:00",
    "books": 9,
-   "odds_age_min": 357.7273274333333,
+   "odds_age_min": 372.56605725000003,
    "sides": [
     {
      "name": "Washington St Cougars",
@@ -1688,7 +1695,7 @@
    "matchup": "Dallas Mavericks @ Golden State Warriors",
    "start": "2026-12-23T03:40:00+00:00",
    "books": 7,
-   "odds_age_min": 646.3806440999999,
+   "odds_age_min": 661.2184826499999,
    "sides": [
     {
      "name": "Golden State Warriors",
@@ -1719,7 +1726,7 @@
    "matchup": "Alabama St Hornets @ Hawai'i Rainbow Warriors",
    "start": "2026-12-23T04:59:00+00:00",
    "books": 3,
-   "odds_age_min": 357.3939941,
+   "odds_age_min": 372.2327239166667,
    "sides": [
     {
      "name": "Hawai'i Rainbow Warriors",
@@ -1747,12 +1754,12 @@
    "sides": [
     {
      "name": "Xavier",
-     "fair": 0.235,
+     "fair": 0.22727272727272727,
      "ask": 0.24
     },
     {
      "name": "Seton Hall",
-     "fair": 0.765,
+     "fair": 0.7727272727272727,
      "ask": 0.77
     }
    ],
@@ -1778,12 +1785,12 @@
    "sides": [
     {
      "name": "Providence",
-     "fair": 0.1708542713567839,
+     "fair": 0.1717171717171717,
      "ask": 0.18
     },
     {
      "name": "Georgetown",
-     "fair": 0.8291457286432161,
+     "fair": 0.8282828282828284,
      "ask": 0.83
     }
    ],
@@ -1864,12 +1871,12 @@
    "sides": [
     {
      "name": "SMU",
-     "fair": 0.9040404040404041,
+     "fair": 0.9045226130653267,
      "ask": 0.91
     },
     {
      "name": "Incarnate Word",
-     "fair": 0.09595959595959597,
+     "fair": 0.09547738693467336,
      "ask": 0.1
     }
    ],
@@ -1977,7 +1984,7 @@
    "matchup": "Louisiana Ragin Cajuns @ Jacksonville State Gamecocks",
    "start": "2026-12-23T19:00:00+00:00",
    "books": 8,
-   "odds_age_min": 646.69651865,
+   "odds_age_min": 661.5346739333332,
    "sides": [
     {
      "name": "Louisiana Ragin Cajuns",
@@ -2063,7 +2070,7 @@
    "matchup": "UTSA Roadrunners @ Air Force Falcons",
    "start": "2026-12-23T22:30:00+00:00",
    "books": 8,
-   "odds_age_min": 646.69651865,
+   "odds_age_min": 661.5346739333332,
    "sides": [
     {
      "name": "UTSA Roadrunners",
@@ -2259,7 +2266,7 @@
    "matchup": "Stanford Cardinal @ Oregon State Beavers",
    "start": "2026-12-24T00:30:00+00:00",
    "books": 8,
-   "odds_age_min": 646.69651865,
+   "odds_age_min": 661.5346739333332,
    "sides": [
     {
      "name": "Stanford Cardinal",
@@ -2287,20 +2294,20 @@
    "sides": [
     {
      "name": "Miami",
-     "fair": 0.73,
-     "ask": 0.74
+     "fair": 0.725,
+     "ask": 0.73
     },
     {
      "name": "Chicago",
-     "fair": 0.27,
+     "fair": 0.275,
      "ask": 0.28
     }
    ],
    "pick": {
     "team": "Miami",
     "type": "favorite",
-    "prob": 0.73,
-    "price": 0.74,
+    "prob": 0.725,
+    "price": 0.73,
     "contracts": null,
     "status": "blocked"
    },
@@ -2318,13 +2325,13 @@
    "sides": [
     {
      "name": "San Antonio",
-     "fair": 0.7860696517412935,
-     "ask": 0.79
+     "fair": 0.815,
+     "ask": 0.82
     },
     {
      "name": "Brooklyn",
-     "fair": 0.21393034825870644,
-     "ask": 0.22
+     "fair": 0.185,
+     "ask": 0.19
     }
    ],
    "pick": {
@@ -2435,12 +2442,12 @@
    "sides": [
     {
      "name": "St. John's",
-     "fair": 0.725,
-     "ask": 0.74
+     "fair": 0.715,
+     "ask": 0.72
     },
     {
      "name": "Seton Hall",
-     "fair": 0.275,
+     "fair": 0.28500000000000003,
      "ask": 0.29
     }
    ],
@@ -2507,12 +2514,12 @@
    "sides": [
     {
      "name": "Minnesota",
-     "fair": 0.7881773399014778,
+     "fair": 0.7871287128712872,
      "ask": 0.79
     },
     {
      "name": "Milwaukee",
-     "fair": 0.21182266009852213,
+     "fair": 0.21287128712871287,
      "ask": 0.21
     }
    ],
@@ -2565,7 +2572,7 @@
    "matchup": "Liberty Flames @ New Mexico Lobos",
    "start": "2026-12-24T02:00:00+00:00",
    "books": 8,
-   "odds_age_min": 646.69651865,
+   "odds_age_min": 661.5346739333332,
    "sides": [
     {
      "name": "New Mexico Lobos",
@@ -2686,12 +2693,12 @@
    "sides": [
     {
      "name": "Los Angeles C",
-     "fair": 0.4129353233830846,
+     "fair": 0.4170854271356784,
      "ask": 0.42
     },
     {
      "name": "Golden State",
-     "fair": 0.5870646766169154,
+     "fair": 0.5829145728643217,
      "ask": 0.59
     }
    ],
