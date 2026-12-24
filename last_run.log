@@ -1,20 +1,23 @@
-Settled 2 paper trade(s); labeled 10 training snapshot(s).
-Scores: 2 of 2 found on ESPN
+Settled 4 paper trade(s); labeled 22 training snapshot(s).
+Scores: 4 of 4 found on ESPN
 RESULTS
-Won: Minnesota (Minnesota vs Milwaukee) +$2.38
-Won: Memphis (Toronto vs Memphis) +$3.58
+Won: Dallas Mavericks (Dallas Mavericks @ Sacramento Kings) +$4.40
+Lost: Los Angeles Lakers (Denver Nuggets @ Los Angeles Lakers) -$9.85
+Lost: Liberty Flames (Liberty Flames @ New Mexico Lobos) -$9.72
+Lost: Phoenix Suns (Indiana Pacers @ Phoenix Suns) -$9.65
 https://seed808.github.io/kalshi-bot/
-Scan: 10000 open markets, 213 pass volume/time filters, 35 flagged
-  KXNBAAST-26DEC23INDPHX-PHXJGOODWIN23-4: spread 0.26 | vol24 11560
-  KXNBAPTS-26DEC23INDPHX-PHXDBOOKER15-45: spread 0.12 | vol24 7939
-  KXNBA3PT-26DEC23INDPHX-PHXKMALUACH10-1: spread 0.47 | vol24 7841
-  KXNBA3PT-26DEC23DENLAL-DENDDEROZAN10-1: spread 0.47 | vol24 5689
-  KXNBAREB-26DEC23INDPHX-PHXJGOODWIN23-6: spread 0.30 | vol24 3951
-  KXNBAPTS-26DEC23GSWLAC-LACYNIEDERHAUSER14-10: spread 0.17 | vol24 2123
-  KXNBAPTS-26DEC23GSWLAC-GSWDGREEN23-5: spread 0.20 | vol24 1993
-  KXITFWDOUBLES-26DEC24DOGNUMBOEYOR-BOEYOR: spread 0.18 | vol24 1897
-  KXNBAREB-26DEC23INDPHX-INDIZUBAC40-10: spread 0.13 | vol24 1888
-  KXNBAPRA-26DEC23DENLAL-LALCSEXTON10-15: spread 0.46 | vol24 1820
+Trained on 6820 samples | model logloss 0.5414 vs consensus 0.5415 -> inactive (using consensus)
+Scan: 10000 open markets, 125 pass volume/time filters, 66 flagged
+  KXNBLSPREAD-26DEC240300PERA36-A367: spread 0.98 | vol24 23824
+  KXITFSETWINNER-26DEC24YAZSAN-1-SAN: spread 0.98 | vol24 22596
+  KXITFSETWINNER-26DEC24YAZSAN-1-YAZ: spread 0.44 | vol24 21387
+  KXNBLTOTAL-26DEC240300PERA36-190: spread 0.94 | vol24 20735
+  KXEBASKETBALLGAME-26DEC240248TYLEWALT-WALT: spread 0.13 | vol24 16895
+  KXCS2GAME-26DEC240700LUNYOU-YOU: spread 0.16 | vol24 10400
+  KXITFWSETWINNER-26DEC24SPATUR-1-SPA: spread 0.29 | vol24 6782
+  KXKBLTOTAL-26DEC240500ANYSON-165: spread 0.47 | vol24 6368
+  KXCS2GAME-26DEC240400WWELI-ELI: spread 0.17 | vol24 5971
+  KXEBASKETBALLGAME-26DEC240248BRANJIMM-JIMM: spread 0.10 | vol24 5827
 [KXCFLGAME] no open markets
 [KXNCAAMBGAME] no open markets
 [KXWNBAGAME] no open markets
@@ -32,14 +35,37 @@ Scan: 10000 open markets, 213 pass volume/time filters, 35 flagged
 [KXATPMATCH] no open markets
 [KXWTAMATCH] no open markets
 [KXNCAAWVMATCH] no open markets
-[KXNCAAFGAME] 58 mkts | 36 odds events | matched 2 | kalshi-only 0 | unmatched 2 | ambiguous 0 | odds: cached 103m
-[KXNBAGAME] 60 mkts | 19 odds events | matched 0 | kalshi-only 0 | unmatched 21 | ambiguous 0 | odds: cached 103m
-[KXNFLGAME] 64 mkts | 32 odds events | matched 1 | kalshi-only 0 | unmatched 0 | ambiguous 0 | odds: cached 103m
+[KXNCAAFGAME] 54 mkts | 34 odds events | matched 2 | kalshi-only 0 | unmatched 2 | ambiguous 0 | odds: fresh, 1 credit(s), 159 left
+[KXNFLGAME] 64 mkts | 32 odds events | matched 3 | kalshi-only 0 | unmatched 0 | ambiguous 0 | odds: fresh, 1 credit(s), 158 left
+[KXNBAGAME] 52 mkts | 5 odds events | matched 2 | kalshi-only 0 | unmatched 21 | ambiguous 0 | odds: fresh, 1 credit(s), 157 left
 [KXEPLGAME] 120 mkts | 0 odds events | matched 0 | kalshi-only 0 | unmatched 40 | ambiguous 0 | odds: no games ending within 36h, no odds bought
-[KXNHLGAME] 78 mkts | 0 odds events | matched 0 | kalshi-only 0 | unmatched 39 | ambiguous 0 | odds: no games ending within 36h, no odds bought
+[KXNHLGAME] 82 mkts | 0 odds events | matched 0 | kalshi-only 0 | unmatched 41 | ambiguous 0 | odds: no games ending within 36h, no odds bought
 [KXNCAAWBGAME] 4 mkts | 0 odds events | matched 0 | kalshi-only 0 | unmatched 2 | ambiguous 0 | odds: no games ending within 36h, no odds bought
 [KXSERIEAGAME] 60 mkts | 0 odds events | matched 0 | kalshi-only 0 | unmatched 20 | ambiguous 0 | odds: no games ending within 36h, no odds bought
 [KXLALIGAGAME] 30 mkts | 0 odds events | matched 0 | kalshi-only 0 | unmatched 10 | ambiguous 0 | odds: no games ending within 36h, no odds bought
 [KXLIGUE1GAME] 27 mkts | 0 odds events | matched 0 | kalshi-only 0 | unmatched 9 | ambiguous 0 | odds: no games ending within 36h, no odds bought
-Clock check: OK, within 1s of Kalshi's server clock
-Wed 12/23 05:43 PM HST | pick mode | 3 games matched, 0 new pick(s), 6 open, 0 skipped
+Clock check: OK, within 0s of Kalshi's server clock
+NEW PICKS (4)
+
+Fri 12/25 07:00 AM HST
+[NBA] San Antonio Spurs to beat New York Knicks
+Favorite. Sportsbooks give San Antonio Spurs 63%.
+Paper: buy YES on "San Antonio" at 65¢, 15 contracts ($9.99). Pays $15.00 if San Antonio Spurs wins.
+
+Fri 12/25 08:00 AM HST
+[NFL] Chicago Bears to beat Green Bay Packers
+Favorite. Sportsbooks give Chicago Bears 62%.
+Paper: buy YES on "Chicago" at 63¢, 15 contracts ($9.69). Pays $15.00 if Chicago Bears wins.
+
+Fri 12/25 09:30 AM HST
+[NBA] Boston Celtics to beat Miami Heat
+Favorite. Sportsbooks give Boston Celtics 67%.
+Paper: buy YES on "Boston" at 70¢, 13 contracts ($9.29). Pays $13.00 if Boston Celtics wins.
+
+Fri 12/25 11:30 AM HST
+[NFL] Buffalo Bills to beat Denver Broncos
+Favorite. Sportsbooks give Buffalo Bills 61%.
+Paper: buy NO on "Denver" (same as backing Buffalo Bills) at 62¢, 15 contracts ($9.55). Pays $15.00 if Buffalo Bills wins.
+
+https://seed808.github.io/kalshi-bot/
+Wed 12/23 11:31 PM HST | pick mode | 7 games matched, 4 new pick(s), 6 open, 0 skipped

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T03:43:02.712480+00:00",
+ "updated": "2026-12-24T09:31:44.899631+00:00",
  "mode": "picks",
  "board": [
   {
@@ -8,17 +8,17 @@
    "matchup": "Wyoming Cowboys @ Tulane Green Wave",
    "start": "2026-12-24T19:30:00+00:00",
    "books": 8,
-   "odds_age_min": 103.497163,
+   "odds_age_min": 0.5677192333333333,
    "sides": [
     {
      "name": "Wyoming Cowboys",
-     "fair": 0.5249036173485955,
-     "ask": 0.53
+     "fair": 0.5189730871975231,
+     "ask": 0.51
     },
     {
      "name": "Tulane Green Wave",
-     "fair": 0.4750963826514046,
-     "ask": 0.48
+     "fair": 0.4810269128024769,
+     "ask": 0.51
     }
    ],
    "pick": null,
@@ -32,16 +32,16 @@
    "matchup": "San Diego State Aztecs @ UNLV Rebels",
    "start": "2026-12-25T00:00:00+00:00",
    "books": 8,
-   "odds_age_min": 103.497163,
+   "odds_age_min": 0.5677192333333333,
    "sides": [
     {
      "name": "UNLV Rebels",
-     "fair": 0.5860214546457445,
+     "fair": 0.5866181968896171,
      "ask": 0.6
     },
     {
      "name": "San Diego State Aztecs",
-     "fair": 0.41397854535425543,
+     "fair": 0.41338180311038286,
      "ask": 0.41
     }
    ],
@@ -63,16 +63,16 @@
    "matchup": "Houston Texans @ Philadelphia Eagles",
    "start": "2026-12-25T01:15:00+00:00",
    "books": 9,
-   "odds_age_min": 103.7236601,
+   "odds_age_min": 0.6227063166666666,
    "sides": [
     {
      "name": "Philadelphia Eagles",
-     "fair": 0.2515456091280157,
+     "fair": 0.2559041781948767,
      "ask": 0.25
     },
     {
      "name": "Houston Texans",
-     "fair": 0.7484543908719843,
+     "fair": 0.7440958218051232,
      "ask": 0.76
     }
    ],
@@ -82,6 +82,130 @@
     "prob": 0.7499182187525775,
     "price": 0.76,
     "contracts": 12,
+    "status": "open"
+   },
+   "why": null,
+   "source": "sportsbooks",
+   "three_way": false
+  },
+  {
+   "series": "KXNBAGAME",
+   "event_ticker": "KXNBAGAME-26DEC25SASNYK",
+   "matchup": "San Antonio Spurs @ New York Knicks",
+   "start": "2026-12-25T17:00:00+00:00",
+   "books": 8,
+   "odds_age_min": 0.61988215,
+   "sides": [
+    {
+     "name": "San Antonio Spurs",
+     "fair": 0.6256047847545707,
+     "ask": 0.65
+    },
+    {
+     "name": "New York Knicks",
+     "fair": 0.3743952152454292,
+     "ask": 0.37
+    }
+   ],
+   "pick": {
+    "team": "San Antonio Spurs",
+    "type": "favorite",
+    "prob": 0.6256047847545707,
+    "price": 0.65,
+    "contracts": 15,
+    "status": "open"
+   },
+   "why": null,
+   "source": "sportsbooks",
+   "three_way": false
+  },
+  {
+   "series": "KXNFLGAME",
+   "event_ticker": "KXNFLGAME-26DEC25GBCHI",
+   "matchup": "Green Bay Packers @ Chicago Bears",
+   "start": "2026-12-25T18:00:00+00:00",
+   "books": 9,
+   "odds_age_min": 0.6227063166666666,
+   "sides": [
+    {
+     "name": "Green Bay Packers",
+     "fair": 0.37864780707664875,
+     "ask": 0.38
+    },
+    {
+     "name": "Chicago Bears",
+     "fair": 0.6213521929233513,
+     "ask": 0.63
+    }
+   ],
+   "pick": {
+    "team": "Chicago Bears",
+    "type": "favorite",
+    "prob": 0.6213521929233513,
+    "price": 0.63,
+    "contracts": 15,
+    "status": "open"
+   },
+   "why": null,
+   "source": "sportsbooks",
+   "three_way": false
+  },
+  {
+   "series": "KXNBAGAME",
+   "event_ticker": "KXNBAGAME-26DEC25MIABOS",
+   "matchup": "Miami Heat @ Boston Celtics",
+   "start": "2026-12-25T19:30:00+00:00",
+   "books": 8,
+   "odds_age_min": 0.61988215,
+   "sides": [
+    {
+     "name": "Miami Heat",
+     "fair": 0.3302485100585876,
+     "ask": 0.33
+    },
+    {
+     "name": "Boston Celtics",
+     "fair": 0.6697514899414123,
+     "ask": 0.7
+    }
+   ],
+   "pick": {
+    "team": "Boston Celtics",
+    "type": "favorite",
+    "prob": 0.6697514899414123,
+    "price": 0.7,
+    "contracts": 13,
+    "status": "open"
+   },
+   "why": null,
+   "source": "sportsbooks",
+   "three_way": false
+  },
+  {
+   "series": "KXNFLGAME",
+   "event_ticker": "KXNFLGAME-26DEC25BUFDEN",
+   "matchup": "Buffalo Bills @ Denver Broncos",
+   "start": "2026-12-25T21:30:00+00:00",
+   "books": 9,
+   "odds_age_min": 0.6227063166666666,
+   "sides": [
+    {
+     "name": "Denver Broncos",
+     "fair": 0.38563509076575664,
+     "ask": 0.38
+    },
+    {
+     "name": "Buffalo Bills",
+     "fair": 0.6143649092342433,
+     "ask": 0.62
+    }
+   ],
+   "pick": {
+    "team": "Buffalo Bills",
+    "type": "favorite",
+    "prob": 0.6143649092342433,
+    "price": 0.62,
+    "contracts": 15,
     "status": "open"
    },
    "why": null,
