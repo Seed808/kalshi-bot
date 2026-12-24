@@ -1,424 +1,32 @@
 {
- "updated": "2026-12-23T23:31:17.537088+00:00",
+ "updated": "2026-12-24T02:00:03.458583+00:00",
  "mode": "picks",
  "board": [
   {
-   "series": "KXNCAAMBGAME",
-   "event_ticker": "KXNCAAMBGAME-26DEC23SELADAY",
-   "matchup": "Southeastern Louisiana vs Dayton",
-   "start": "2026-12-24T00:00:00+00:00",
-   "books": 0,
-   "odds_age_min": null,
-   "sides": [
-    {
-     "name": "Southeastern Louisiana",
-     "fair": 0.065,
-     "ask": 0.07
-    },
-    {
-     "name": "Dayton",
-     "fair": 0.935,
-     "ask": 0.94
-    }
-   ],
-   "pick": null,
-   "why": "underdog under 15%: a long shot, not a pick",
-   "source": "kalshi",
-   "three_way": false
-  },
-  {
    "series": "KXNBAGAME",
-   "event_ticker": "KXNBAGAME-26DEC23CHAORL",
-   "matchup": "Charlotte Hornets @ Orlando Magic",
-   "start": "2026-12-24T00:10:00+00:00",
+   "event_ticker": "KXNBAGAME-26DEC23INDPHX",
+   "matchup": "Indiana Pacers @ Phoenix Suns",
+   "start": "2026-12-24T02:10:00+00:00",
    "books": 9,
-   "odds_age_min": 467.1661978166667,
+   "odds_age_min": 0.6097171666666666,
    "sides": [
     {
-     "name": "Orlando Magic",
-     "fair": 0.5948667541641232,
-     "ask": 0.61
+     "name": "Phoenix Suns",
+     "fair": 0.5484977776511432,
+     "ask": 0.56
     },
     {
-     "name": "Charlotte Hornets",
-     "fair": 0.40513324583587695,
-     "ask": 0.4
+     "name": "Indiana Pacers",
+     "fair": 0.45150222234885695,
+     "ask": 0.45
     }
    ],
    "pick": {
-    "team": "Orlando Magic",
+    "team": "Phoenix Suns",
     "type": "favorite",
-    "prob": 0.5948667541641232,
-    "price": 0.61,
-    "contracts": 15,
-    "status": "open"
-   },
-   "why": null,
-   "source": "sportsbooks",
-   "three_way": false
-  },
-  {
-   "series": "KXNBAGAME",
-   "event_ticker": "KXNBAGAME-26DEC23CLEWAS",
-   "matchup": "Cleveland Cavaliers @ Washington Wizards",
-   "start": "2026-12-24T00:10:00+00:00",
-   "books": 9,
-   "odds_age_min": 467.1661978166667,
-   "sides": [
-    {
-     "name": "Washington Wizards",
-     "fair": 0.2811755971842599,
-     "ask": 0.23
-    },
-    {
-     "name": "Cleveland Cavaliers",
-     "fair": 0.7188244028157401,
-     "ask": 0.78
-    }
-   ],
-   "pick": {
-    "team": "Washington Wizards",
-    "type": "upset",
-    "prob": 0.2811755971842599,
-    "price": 0.23,
-    "contracts": null,
-    "status": "blocked"
-   },
-   "why": "open-pick limit (15) reached",
-   "source": "sportsbooks",
-   "three_way": false
-  },
-  {
-   "series": "KXNBAGAME",
-   "event_ticker": "KXNBAGAME-26DEC23DETATL",
-   "matchup": "Detroit Pistons @ Atlanta Hawks",
-   "start": "2026-12-24T00:10:00+00:00",
-   "books": 9,
-   "odds_age_min": 467.1661978166667,
-   "sides": [
-    {
-     "name": "Detroit Pistons",
-     "fair": 0.4500492085719841,
-     "ask": 0.44
-    },
-    {
-     "name": "Atlanta Hawks",
-     "fair": 0.549950791428016,
-     "ask": 0.57
-    }
-   ],
-   "pick": null,
-   "why": "the upset coin picked the underdog, but it isn't a clear value bet",
-   "source": "sportsbooks",
-   "three_way": false
-  },
-  {
-   "series": "KXNCAAFGAME",
-   "event_ticker": "KXNCAAFGAME-26DEC23STANORST",
-   "matchup": "Stanford Cardinal @ Oregon State Beavers",
-   "start": "2026-12-24T00:30:00+00:00",
-   "books": 8,
-   "odds_age_min": 467.2472731666667,
-   "sides": [
-    {
-     "name": "Stanford Cardinal",
-     "fair": 0.47893027104633557,
-     "ask": 0.48
-    },
-    {
-     "name": "Oregon State Beavers",
-     "fair": 0.5210697289536643,
-     "ask": 0.52
-    }
-   ],
-   "pick": null,
-   "why": "the upset coin picked the underdog, but it isn't a clear value bet",
-   "source": "sportsbooks",
-   "three_way": false
-  },
-  {
-   "series": "KXNBAGAME",
-   "event_ticker": "KXNBAGAME-26DEC23CHIMIA",
-   "matchup": "Chicago Bulls @ Miami Heat",
-   "start": "2026-12-24T00:40:00+00:00",
-   "books": 9,
-   "odds_age_min": 467.1661978166667,
-   "sides": [
-    {
-     "name": "Miami Heat",
-     "fair": 0.7459508574168184,
-     "ask": 0.76
-    },
-    {
-     "name": "Chicago Bulls",
-     "fair": 0.25404914258318156,
-     "ask": 0.25
-    }
-   ],
-   "pick": {
-    "team": "Miami",
-    "type": "favorite",
-    "prob": 0.7336683417085427,
-    "price": 0.74,
-    "contracts": 13,
-    "status": "open"
-   },
-   "why": null,
-   "source": "sportsbooks",
-   "three_way": false
-  },
-  {
-   "series": "KXNBAGAME",
-   "event_ticker": "KXNBAGAME-26DEC23SASBKN",
-   "matchup": "San Antonio Spurs @ Brooklyn Nets",
-   "start": "2026-12-24T00:40:00+00:00",
-   "books": 9,
-   "odds_age_min": 467.1661978166667,
-   "sides": [
-    {
-     "name": "San Antonio Spurs",
-     "fair": 0.8093576681962458,
-     "ask": 0.82
-    },
-    {
-     "name": "Brooklyn Nets",
-     "fair": 0.19064233180375434,
-     "ask": 0.19
-    }
-   ],
-   "pick": {
-    "team": "San Antonio",
-    "type": "favorite",
-    "prob": 0.795,
-    "price": 0.8,
-    "contracts": 12,
-    "status": "open"
-   },
-   "why": null,
-   "source": "sportsbooks",
-   "three_way": false
-  },
-  {
-   "series": "KXNBAGAME",
-   "event_ticker": "KXNBAGAME-26DEC23PORBOS",
-   "matchup": "Portland Trail Blazers @ Boston Celtics",
-   "start": "2026-12-24T00:40:00+00:00",
-   "books": 9,
-   "odds_age_min": 467.1661978166667,
-   "sides": [
-    {
-     "name": "Portland Trail Blazers",
-     "fair": 0.21711583442507731,
-     "ask": 0.21
-    },
-    {
-     "name": "Boston Celtics",
-     "fair": 0.7828841655749227,
-     "ask": 0.8
-    }
-   ],
-   "pick": {
-    "team": "Boston",
-    "type": "favorite",
-    "prob": 0.7783251231527093,
-    "price": 0.78,
-    "contracts": 12,
-    "status": "open"
-   },
-   "why": null,
-   "source": "sportsbooks",
-   "three_way": false
-  },
-  {
-   "series": "KXNBAGAME",
-   "event_ticker": "KXNBAGAME-26DEC23UTANYK",
-   "matchup": "Utah Jazz @ New York Knicks",
-   "start": "2026-12-24T00:40:00+00:00",
-   "books": 9,
-   "odds_age_min": 467.1661978166667,
-   "sides": [
-    {
-     "name": "Utah Jazz",
-     "fair": 0.3122386080605998,
-     "ask": 0.26
-    },
-    {
-     "name": "New York Knicks",
-     "fair": 0.6877613919394001,
-     "ask": 0.74
-    }
-   ],
-   "pick": {
-    "team": "Utah Jazz",
-    "type": "upset",
-    "prob": 0.3122386080605998,
-    "price": 0.26,
-    "contracts": null,
-    "status": "blocked"
-   },
-   "why": "open-pick limit (15) reached",
-   "source": "sportsbooks",
-   "three_way": false
-  },
-  {
-   "series": "KXNBAGAME",
-   "event_ticker": "KXNBAGAME-26DEC23HOUPHI",
-   "matchup": "Houston Rockets @ Philadelphia 76ers",
-   "start": "2026-12-24T00:40:00+00:00",
-   "books": 9,
-   "odds_age_min": 467.1661978166667,
-   "sides": [
-    {
-     "name": "Philadelphia 76ers",
-     "fair": 0.3410411630349048,
-     "ask": 0.34
-    },
-    {
-     "name": "Houston Rockets",
-     "fair": 0.6589588369650952,
-     "ask": 0.67
-    }
-   ],
-   "pick": {
-    "team": "Houston Rockets",
-    "type": "favorite",
-    "prob": 0.6793325588641427,
-    "price": 0.7,
-    "contracts": 13,
-    "status": "open"
-   },
-   "why": null,
-   "source": "sportsbooks",
-   "three_way": false
-  },
-  {
-   "series": "KXNCAAMBGAME",
-   "event_ticker": "KXNCAAMBGAME-26DEC23SJUHALL",
-   "matchup": "St. John's Red Storm @ Seton Hall Pirates",
-   "start": "2026-12-24T01:00:00+00:00",
-   "books": 9,
-   "odds_age_min": 467.36510548333337,
-   "sides": [
-    {
-     "name": "St. John's Red Storm",
-     "fair": 0.7345693492425995,
-     "ask": 0.76
-    },
-    {
-     "name": "Seton Hall Pirates",
-     "fair": 0.2654306507574005,
-     "ask": 0.25
-    }
-   ],
-   "pick": null,
-   "why": "the upset coin picked the underdog, but it isn't a clear value bet",
-   "source": "sportsbooks",
-   "three_way": false
-  },
-  {
-   "series": "KXNCAAMBGAME",
-   "event_ticker": "KXNCAAMBGAME-26DEC23IDHOASU",
-   "matchup": "Idaho Vandals @ Arizona St Sun Devils",
-   "start": "2026-12-24T01:00:00+00:00",
-   "books": 6,
-   "odds_age_min": 467.2901054833334,
-   "sides": [
-    {
-     "name": "Idaho Vandals",
-     "fair": 0.05122116615422071,
-     "ask": 0.03
-    },
-    {
-     "name": "Arizona St Sun Devils",
-     "fair": 0.9487788338457793,
-     "ask": 0.98
-    }
-   ],
-   "pick": null,
-   "why": "priced 98\u00a2: risks $10 to win too little",
-   "source": "sportsbooks",
-   "three_way": false
-  },
-  {
-   "series": "KXNBAGAME",
-   "event_ticker": "KXNBAGAME-26DEC23OKCNOP",
-   "matchup": "Oklahoma City Thunder @ New Orleans Pelicans",
-   "start": "2026-12-24T01:10:00+00:00",
-   "books": 9,
-   "odds_age_min": 467.1661978166667,
-   "sides": [
-    {
-     "name": "Oklahoma City Thunder",
-     "fair": 0.4878426580753313,
-     "ask": 0.57
-    },
-    {
-     "name": "New Orleans Pelicans",
-     "fair": 0.5121573419246688,
-     "ask": 0.44
-    }
-   ],
-   "pick": null,
-   "why": "under 55% win chance, too close to call",
-   "source": "sportsbooks",
-   "three_way": false
-  },
-  {
-   "series": "KXNBAGAME",
-   "event_ticker": "KXNBAGAME-26DEC23MINMIL",
-   "matchup": "Minnesota Timberwolves @ Milwaukee Bucks",
-   "start": "2026-12-24T01:10:00+00:00",
-   "books": 9,
-   "odds_age_min": 467.1661978166667,
-   "sides": [
-    {
-     "name": "Minnesota Timberwolves",
-     "fair": 0.7765478934396413,
-     "ask": 0.83
-    },
-    {
-     "name": "Milwaukee Bucks",
-     "fair": 0.2234521065603587,
-     "ask": 0.18
-    }
-   ],
-   "pick": {
-    "team": "Minnesota",
-    "type": "favorite",
-    "prob": 0.7881773399014778,
-    "price": 0.79,
-    "contracts": 12,
-    "status": "open"
-   },
-   "why": null,
-   "source": "sportsbooks",
-   "three_way": false
-  },
-  {
-   "series": "KXNBAGAME",
-   "event_ticker": "KXNBAGAME-26DEC23TORMEM",
-   "matchup": "Toronto Raptors @ Memphis Grizzlies",
-   "start": "2026-12-24T01:10:00+00:00",
-   "books": 9,
-   "odds_age_min": 467.1661978166667,
-   "sides": [
-    {
-     "name": "Toronto Raptors",
-     "fair": 0.3007499845681698,
-     "ask": 0.31
-    },
-    {
-     "name": "Memphis Grizzlies",
-     "fair": 0.6992500154318302,
-     "ask": 0.69
-    }
-   ],
-   "pick": {
-    "team": "Memphis",
-    "type": "favorite",
-    "prob": 0.7035175879396985,
-    "price": 0.71,
-    "contracts": 13,
+    "prob": 0.5694533226434214,
+    "price": 0.55,
+    "contracts": 17,
     "status": "open"
    },
    "why": null,
@@ -429,19 +37,19 @@
    "series": "KXNCAAFGAME",
    "event_ticker": "KXNCAAFGAME-26DEC23LIBUNM",
    "matchup": "Liberty Flames @ New Mexico Lobos",
-   "start": "2026-12-24T02:00:00+00:00",
-   "books": 8,
-   "odds_age_min": 467.2472731666667,
+   "start": "2026-12-24T02:10:00+00:00",
+   "books": 7,
+   "odds_age_min": 0.47773333333333334,
    "sides": [
     {
      "name": "New Mexico Lobos",
-     "fair": 0.38692787074863605,
-     "ask": 0.42
+     "fair": 0.4768432950125752,
+     "ask": 0.47
     },
     {
      "name": "Liberty Flames",
-     "fair": 0.613072129251364,
-     "ask": 0.59
+     "fair": 0.5231567049874248,
+     "ask": 0.53
     }
    ],
    "pick": {
@@ -458,52 +66,21 @@
   },
   {
    "series": "KXNBAGAME",
-   "event_ticker": "KXNBAGAME-26DEC23INDPHX",
-   "matchup": "Indiana Pacers @ Phoenix Suns",
-   "start": "2026-12-24T02:10:00+00:00",
-   "books": 9,
-   "odds_age_min": 467.1661978166667,
-   "sides": [
-    {
-     "name": "Phoenix Suns",
-     "fair": 0.5694533226434214,
-     "ask": 0.54
-    },
-    {
-     "name": "Indiana Pacers",
-     "fair": 0.4305466773565786,
-     "ask": 0.47
-    }
-   ],
-   "pick": {
-    "team": "Phoenix Suns",
-    "type": "favorite",
-    "prob": 0.5694533226434214,
-    "price": 0.55,
-    "contracts": 17,
-    "status": "open"
-   },
-   "why": null,
-   "source": "sportsbooks",
-   "three_way": false
-  },
-  {
-   "series": "KXNBAGAME",
    "event_ticker": "KXNBAGAME-26DEC23DENLAL",
    "matchup": "Denver Nuggets @ Los Angeles Lakers",
    "start": "2026-12-24T03:10:00+00:00",
    "books": 9,
-   "odds_age_min": 467.1661978166667,
+   "odds_age_min": 0.6097171666666666,
    "sides": [
     {
      "name": "Los Angeles Lakers",
-     "fair": 0.6080798702117212,
-     "ask": 0.6
+     "fair": 0.5813342627538869,
+     "ask": 0.59
     },
     {
      "name": "Denver Nuggets",
-     "fair": 0.39192012978827884,
-     "ask": 0.41
+     "fair": 0.4186657372461131,
+     "ask": 0.42
     }
    ],
    "pick": {
@@ -524,16 +101,16 @@
    "matchup": "Dallas Mavericks @ Sacramento Kings",
    "start": "2026-12-24T03:10:00+00:00",
    "books": 9,
-   "odds_age_min": 467.1661978166667,
+   "odds_age_min": 0.6097171666666666,
    "sides": [
     {
      "name": "Sacramento Kings",
-     "fair": 0.2972381259211605,
-     "ask": 0.3
+     "fair": 0.29843952701983345,
+     "ask": 0.29
     },
     {
      "name": "Dallas Mavericks",
-     "fair": 0.7027618740788396,
+     "fair": 0.7015604729801665,
      "ask": 0.71
     }
    ],
@@ -555,16 +132,16 @@
    "matchup": "Golden State Warriors @ Los Angeles Clippers",
    "start": "2026-12-24T03:40:00+00:00",
    "books": 9,
-   "odds_age_min": 467.1661978166667,
+   "odds_age_min": 0.6097171666666666,
    "sides": [
     {
      "name": "Los Angeles Clippers",
-     "fair": 0.37837072764415475,
+     "fair": 0.3802336042359801,
      "ask": 0.38
     },
     {
      "name": "Golden State Warriors",
-     "fair": 0.6216292723558453,
+     "fair": 0.6197663957640198,
      "ask": 0.63
     }
    ],
@@ -579,16 +156,16 @@
    "matchup": "Wyoming Cowboys @ Tulane Green Wave",
    "start": "2026-12-24T19:30:00+00:00",
    "books": 8,
-   "odds_age_min": 467.2472731666667,
+   "odds_age_min": 0.5027333333333334,
    "sides": [
     {
      "name": "Wyoming Cowboys",
-     "fair": 0.5263335610357398,
+     "fair": 0.5249036173485955,
      "ask": 0.53
     },
     {
      "name": "Tulane Green Wave",
-     "fair": 0.4736664389642602,
+     "fair": 0.4750963826514046,
      "ask": 0.48
     }
    ],
@@ -603,28 +180,28 @@
    "matchup": "San Diego State Aztecs @ UNLV Rebels",
    "start": "2026-12-25T00:00:00+00:00",
    "books": 8,
-   "odds_age_min": 467.2472731666667,
+   "odds_age_min": 0.5027333333333334,
    "sides": [
     {
      "name": "UNLV Rebels",
-     "fair": 0.5645544123444087,
+     "fair": 0.5860214546457445,
      "ask": 0.6
     },
     {
      "name": "San Diego State Aztecs",
-     "fair": 0.43544558765559127,
+     "fair": 0.41397854535425543,
      "ask": 0.41
     }
    ],
    "pick": {
     "team": "UNLV Rebels",
     "type": "favorite",
-    "prob": 0.5645544123444087,
+    "prob": 0.5860214546457445,
     "price": 0.6,
-    "contracts": null,
-    "status": "blocked"
+    "contracts": 16,
+    "status": "open"
    },
-   "why": "open-pick limit (15) reached",
+   "why": null,
    "source": "sportsbooks",
    "three_way": false
   },
@@ -634,16 +211,16 @@
    "matchup": "Houston Texans @ Philadelphia Eagles",
    "start": "2026-12-25T01:15:00+00:00",
    "books": 9,
-   "odds_age_min": 2788.06740555,
+   "odds_age_min": 0.7299229833333333,
    "sides": [
     {
      "name": "Philadelphia Eagles",
-     "fair": 0.25008178124742253,
+     "fair": 0.2515456091280157,
      "ask": 0.25
     },
     {
      "name": "Houston Texans",
-     "fair": 0.7499182187525775,
+     "fair": 0.7484543908719843,
      "ask": 0.76
     }
    ],
