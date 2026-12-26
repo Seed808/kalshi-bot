@@ -1,14 +1,12 @@
-Scan: 10000 open markets, 107 pass volume/time filters, 17 flagged
-  KXNFLREC-26DEC25LARSEA-SEAJMIXON28-2: spread 0.77 | vol24 16557
-  KXNFLRSHYDSPROT-26DEC25LARSEA-SEAJMIXON28-20: spread 0.23 | vol24 13648
-  KXNFLTDPROT-26DEC25LARSEA-SEAJMIXON28-2: spread 0.13 | vol24 10730
-  KXNFLRSHYDSPROT-26DEC25LARSEA-SEAJMIXON28-25: spread 0.41 | vol24 5452
-  KXNBA3PTPROT-26DEC25OKCMIN-MINDDIVINCENZO0-4: spread 0.38 | vol24 3502
-  KXNBA3PTPROT-26DEC25OKCMIN-MINDDIVINCENZO0-5: spread 0.47 | vol24 3315
-  KXNFLRRYDSPROT-26DEC25LARSEA-SEAJMIXON28-80: spread 0.14 | vol24 2904
-  KXNFLRSHYDSPROT-26DEC25LARSEA-SEAJMIXON28-40: spread 0.62 | vol24 2205
-  KXNFLRECYDSPROT-26DEC25LARSEA-SEAJMIXON28-10: spread 0.22 | vol24 2052
-  KXNFLRSHYDSPROT-26DEC25LARSEA-SEAJMIXON28-30: spread 0.43 | vol24 1961
+Settled 1 paper trade(s); labeled 6 training snapshot(s).
+Scores: 1 of 1 found on ESPN
+RESULTS
+Lost: Minnesota Timberwolves (Oklahoma City Thunder @ Minnesota Timberwolves) -$9.60
+https://seed808.github.io/kalshi-bot/
+Scan: 10000 open markets, 98 pass volume/time filters, 3 flagged
+  KXJBLEAGUETOTAL-26DEC260005TOYANH-185: spread 0.36 | vol24 3829
+  KXITFSETWINNER-26DEC26JIAPOP-1-JIA: spread 0.12 | vol24 2297
+  KXITFSETWINNER-26DEC26SHYMAS-1-SHY: spread 0.20 | vol24 531
 [KXCFLGAME] no open markets
 [KXWNBAGAME] no open markets
 [KXMLBGAME] no open markets
@@ -23,21 +21,32 @@ Scan: 10000 open markets, 107 pass volume/time filters, 17 flagged
 [KXATPMATCH] no open markets
 [KXWTAMATCH] no open markets
 [KXNCAAWVMATCH] no open markets
-[KXNBAGAME] 76 mkts | 2 odds events | matched 1 | kalshi-only 8 | unmatched 28 | ambiguous 0 | odds: cached 92m
-[KXNFLGAME] 58 mkts | 25 odds events | matched 2 | kalshi-only 0 | unmatched 4 | ambiguous 0 | odds: cached 92m
-[KXEPLGAME] 120 mkts | 21 odds events | matched 8 | kalshi-only 0 | unmatched 19 | ambiguous 0 | odds: cached 92m
-[KXNCAAFGAME] 50 mkts | 32 odds events | matched 5 | kalshi-only 0 | unmatched 2 | ambiguous 0 | odds: cached 92m
-[KXNHLGAME] 108 mkts | 11 odds events | matched 11 | kalshi-only 0 | unmatched 43 | ambiguous 0 | odds: cached 92m
+[KXEPLGAME] 120 mkts | 21 odds events | matched 10 | kalshi-only 0 | unmatched 19 | ambiguous 0 | odds: fresh, 1 credit(s), 130 left
+[KXNCAAFGAME] 50 mkts | 32 odds events | matched 5 | kalshi-only 0 | unmatched 2 | ambiguous 0 | odds: fresh, 1 credit(s), 129 left
+[KXNBAGAME] 72 mkts | 8 odds events | matched 8 | kalshi-only 0 | unmatched 28 | ambiguous 0 | odds: fresh, 1 credit(s), 128 left
+[KXNFLGAME] 56 mkts | 28 odds events | matched 8 | kalshi-only 0 | unmatched 0 | ambiguous 0 | odds: fresh, 1 credit(s), 127 left
+[KXNHLGAME] 108 mkts | 11 odds events | matched 11 | kalshi-only 0 | unmatched 43 | ambiguous 0 | odds: fresh, 1 credit(s), 126 left
 [KXNCAAWBGAME] 100 mkts | 0 odds events | matched 0 | kalshi-only 0 | unmatched 50 | ambiguous 0 | odds: no games ending within 36h, no odds bought
-[KXNCAAMBGAME] 166 mkts | 0 odds events | matched 0 | kalshi-only 0 | unmatched 83 | ambiguous 0 | odds: no games ending within 36h, no odds bought
+[KXNCAAMBGAME] 180 mkts | 0 odds events | matched 0 | kalshi-only 0 | unmatched 90 | ambiguous 0 | odds: no games ending within 36h, no odds bought
 [KXSERIEAGAME] 69 mkts | 0 odds events | matched 0 | kalshi-only 0 | unmatched 23 | ambiguous 0 | odds: no games ending within 36h, no odds bought
 [KXLALIGAGAME] 42 mkts | 0 odds events | matched 0 | kalshi-only 0 | unmatched 14 | ambiguous 0 | odds: no games ending within 36h, no odds bought
 [KXLIGUE1GAME] 27 mkts | 0 odds events | matched 0 | kalshi-only 0 | unmatched 9 | ambiguous 0 | odds: no games ending within 36h, no odds bought
 [KXBUNDESLIGAGAME] 21 mkts | 0 odds events | matched 0 | kalshi-only 0 | unmatched 7 | ambiguous 0 | odds: no games ending within 36h, no odds bought
 [KXLIGAMXGAME] 12 mkts | 0 odds events | matched 0 | kalshi-only 0 | unmatched 4 | ambiguous 0 | odds: no games ending within 36h, no odds bought
-Clock check: OK, within 0s of Kalshi's server clock
-  not opened Detroit vs Chicago: open-pick limit (15) reached
+Clock check: OK, within 1s of Kalshi's server clock
+  not opened Arsenal @ Crystal Palace: open-pick limit (15) reached
+  not opened Los Angeles Chargers @ Miami Dolphins: open-pick limit (15) reached
+  not opened Detroit Pistons @ Chicago Bulls: open-pick limit (15) reached
   not opened Vegas Golden Knights @ San Jose Sharks: open-pick limit (15) reached
+  not opened Carolina Panthers @ Pittsburgh Steelers: open-pick limit (15) reached
+  not opened New England Patriots @ New York Jets: open-pick limit (15) reached
   not opened Detroit Red Wings @ Nashville Predators: open-pick limit (15) reached
-  not opened New Orleans vs Brooklyn: open-pick limit (15) reached
-Fri 12/25 04:56 PM HST | pick mode | 35 games matched, 0 new pick(s), 15 open, 0 skipped
+NEW PICKS (1)
+
+Sun 12/27 08:00 AM HST
+[NFL] New Orleans Saints to beat Arizona Cardinals
+Favorite. Sportsbooks give New Orleans Saints 71%.
+Paper: buy YES on "New Orleans" at 73¢, 13 contracts ($9.67). Pays $13.00 if New Orleans Saints wins.
+
+https://seed808.github.io/kalshi-bot/
+Fri 12/25 09:33 PM HST | pick mode | 42 games matched, 1 new pick(s), 15 open, 0 skipped
