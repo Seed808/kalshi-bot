@@ -1,14 +1,15 @@
-Scan: 10000 open markets, 215 pass volume/time filters, 11 flagged
-  KXTEMPMIAH-26DEC2610-T64.99: spread 0.25 | vol24 3619
-  KXESOCCERGAME-26DEC260951JULYLUCY-LUCY: spread 0.22 | vol24 1836
+Settled 0 paper trade(s); labeled 2 training snapshot(s).
+Scan: 10000 open markets, 276 pass volume/time filters, 13 flagged
+  KXTSAD-26DEC26-T2800000: spread 0.10 | vol24 1895
   KXEPLSOA-26DEC26IPSBRE-IPSLDAVIS3: spread 0.13 | vol24 1726
-  KXESOCCERGAME-26DEC260951JULYLUCY-JULY: spread 0.71 | vol24 1700
-  KXEPLSOA-26DEC26IPSBRE-BREDOUATT11: spread 0.30 | vol24 1084
-  KXEPLSOA-26DEC26IPSBRE-BREITHIAG9: spread 0.35 | vol24 1020
-  KXDOTA2MAP-26DEC270000TTRES-1-TT: spread 0.14 | vol24 904
-  KXEPLSOA-26DEC26TOTBOU-TOTMKUDUS20: spread 0.20 | vol24 855
-  KXEPLSOA-26DEC26EVESUN-EVETBARRY11: spread 0.28 | vol24 807
-  KXEPLSOA-26DEC26TOTBOU-TOTDSOLAN19: spread 0.22 | vol24 745
+  KXLKLTOTAL-26DEC260950ZALJON-175: spread 0.14 | vol24 1382
+  KXEPLSOA-26DEC26EVESUN-EVETBARRY11: spread 0.21 | vol24 1320
+  KXEPLSOA-26DEC26IPSBRE-BREDOUATT11: spread 0.20 | vol24 1104
+  KXEPLSOA-26DEC26IPSBRE-BREITHIAG9: spread 0.32 | vol24 1070
+  KXDOTA2MAP-26DEC270000TTRES-1-TT: spread 0.13 | vol24 904
+  KXEPLSOA-26DEC26TOTBOU-TOTMKUDUS20: spread 0.16 | vol24 856
+  KXLKLSPREAD-26DEC260950ZALJON-ZAL23: spread 0.19 | vol24 761
+  KXEPLSOA-26DEC26TOTBOU-TOTDSOLAN19: spread 0.19 | vol24 759
 [KXCFLGAME] no open markets
 [KXWNBAGAME] no open markets
 [KXMLBGAME] no open markets
@@ -23,11 +24,11 @@ Scan: 10000 open markets, 215 pass volume/time filters, 11 flagged
 [KXATPMATCH] no open markets
 [KXWTAMATCH] no open markets
 [KXNCAAWVMATCH] no open markets
-[KXEPLGAME] 117 mkts | 20 odds events | matched 5 | kalshi-only 0 | unmatched 19 | ambiguous 0 | odds: fresh, 1 credit(s), 125 left
-[KXNCAAFGAME] 50 mkts | 32 odds events | matched 5 | kalshi-only 0 | unmatched 2 | ambiguous 0 | odds: fresh, 1 credit(s), 124 left
-[KXNBAGAME] 72 mkts | 8 odds events | matched 8 | kalshi-only 12 | unmatched 16 | ambiguous 0 | odds: fresh, 1 credit(s), 123 left
-[KXNFLGAME] 56 mkts | 28 odds events | matched 11 | kalshi-only 0 | unmatched 0 | ambiguous 0 | odds: fresh, 1 credit(s), 122 left
-[KXNHLGAME] 108 mkts | 11 odds events | matched 11 | kalshi-only 7 | unmatched 36 | ambiguous 0 | odds: fresh, 1 credit(s), 121 left
+[KXEPLGAME] 117 mkts | 20 odds events | matched 5 | kalshi-only 0 | unmatched 19 | ambiguous 0 | odds: cached 55m
+[KXNCAAFGAME] 50 mkts | 32 odds events | matched 5 | kalshi-only 0 | unmatched 2 | ambiguous 0 | odds: cached 55m
+[KXNBAGAME] 72 mkts | 8 odds events | matched 8 | kalshi-only 12 | unmatched 16 | ambiguous 0 | odds: cached 55m
+[KXNFLGAME] 56 mkts | 28 odds events | matched 11 | kalshi-only 0 | unmatched 0 | ambiguous 0 | odds: cached 55m
+[KXNHLGAME] 108 mkts | 11 odds events | matched 11 | kalshi-only 7 | unmatched 36 | ambiguous 0 | odds: cached 55m
 [KXNCAAWBGAME] 100 mkts | 0 odds events | matched 0 | kalshi-only 0 | unmatched 50 | ambiguous 0 | odds: basketball_wncaab isn't in season at the sportsbooks
 [KXNCAAMBGAME] 180 mkts | 0 odds events | matched 0 | kalshi-only 0 | unmatched 90 | ambiguous 0 | odds: no games ending within 36h, no odds bought
 [KXSERIEAGAME] 69 mkts | 0 odds events | matched 0 | kalshi-only 0 | unmatched 23 | ambiguous 0 | odds: no games ending within 36h, no odds bought
@@ -35,7 +36,7 @@ Scan: 10000 open markets, 215 pass volume/time filters, 11 flagged
 [KXLIGUE1GAME] 27 mkts | 0 odds events | matched 0 | kalshi-only 0 | unmatched 9 | ambiguous 0 | odds: no games ending within 36h, no odds bought
 [KXBUNDESLIGAGAME] 21 mkts | 0 odds events | matched 0 | kalshi-only 0 | unmatched 7 | ambiguous 0 | odds: no games ending within 36h, no odds bought
 [KXLIGAMXGAME] 12 mkts | 0 odds events | matched 0 | kalshi-only 0 | unmatched 4 | ambiguous 0 | odds: no games ending within 36h, no odds bought
-Clock check: OK, within 1s of Kalshi's server clock
+Clock check: OK, within 0s of Kalshi's server clock
   not opened Washington vs Cleveland: open-pick limit (15) reached
   not opened Miami vs Charlotte: open-pick limit (15) reached
   not opened Orlando vs Milwaukee: open-pick limit (15) reached
@@ -51,13 +52,13 @@ Clock check: OK, within 1s of Kalshi's server clock
   not opened Detroit Pistons @ Chicago Bulls: open-pick limit (15) reached
   not opened Vegas Golden Knights @ San Jose Sharks: open-pick limit (15) reached
   not opened Colorado vs Anaheim: open-pick limit (15) reached
+  not opened Philadelphia vs Chicago: open-pick limit (15) reached
   not opened Carolina Panthers @ Pittsburgh Steelers: open-pick limit (15) reached
   not opened Tennessee Titans @ Las Vegas Raiders: open-pick limit (15) reached
-  not opened Philadelphia vs Chicago: open-pick limit (15) reached
   not opened San Francisco 49ers @ Kansas City Chiefs: open-pick limit (15) reached
   not opened New England Patriots @ New York Jets: open-pick limit (15) reached
   not opened Ottawa vs New York I: open-pick limit (15) reached
   not opened Utah vs Sacramento: open-pick limit (15) reached
   not opened Detroit Red Wings @ Nashville Predators: open-pick limit (15) reached
   not opened New Orleans Pelicans @ Brooklyn Nets: open-pick limit (15) reached
-Sat 12/26 05:00 AM HST | pick mode | 59 games matched, 0 new pick(s), 15 open, 2 skipped
+Sat 12/26 05:55 AM HST | pick mode | 59 games matched, 0 new pick(s), 15 open, 2 skipped
