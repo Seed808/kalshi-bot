@@ -1,52 +1,35 @@
 {
- "updated": "2026-12-26T19:30:33.165690+00:00",
+ "updated": "2026-12-26T20:28:13.822743+00:00",
  "mode": "picks",
  "board": [
-  {
-   "series": "KXEPLGAME",
-   "event_ticker": "KXEPLGAME-26DEC26NEWMCI",
-   "matchup": "Manchester City @ Newcastle United",
-   "start": "2026-12-26T20:00:00+00:00",
-   "books": 9,
-   "odds_age_min": 270.629681,
-   "sides": [
-    {
-     "name": "Newcastle United",
-     "fair": 0.2759438050833412,
-     "ask": 0.26
-    },
-    {
-     "name": "Manchester City",
-     "fair": 0.47730555271559033,
-     "ask": 0.5
-    }
-   ],
-   "pick": null,
-   "why": "under 55% win chance, too close to call",
-   "source": "sportsbooks",
-   "three_way": true
-  },
   {
    "series": "KXNCAAFGAME",
    "event_ticker": "KXNCAAFGAME-26DEC26ILLUNC",
    "matchup": "Illinois Fighting Illini @ North Carolina Tar Heels",
    "start": "2026-12-26T20:30:00+00:00",
    "books": 8,
-   "odds_age_min": 270.7361426,
+   "odds_age_min": 328.4145155166667,
    "sides": [
     {
      "name": "North Carolina Tar Heels",
      "fair": 0.7114587671322071,
-     "ask": 0.74
+     "ask": 0.75
     },
     {
      "name": "Illinois Fighting Illini",
      "fair": 0.28854123286779276,
-     "ask": 0.27
+     "ask": 0.25
     }
    ],
-   "pick": null,
-   "why": "the upset coin picked the underdog, but it isn't a clear value bet",
+   "pick": {
+    "team": "Illinois Fighting Illini",
+    "type": "upset",
+    "prob": 0.28854123286779276,
+    "price": 0.25,
+    "contracts": 38,
+    "status": "open"
+   },
+   "why": null,
    "source": "sportsbooks",
    "three_way": false
   },
@@ -56,17 +39,17 @@
    "matchup": "Charlotte Hornets @ Atlanta Hawks",
    "start": "2026-12-26T20:40:00+00:00",
    "books": 9,
-   "odds_age_min": 270.7454241166667,
+   "odds_age_min": 328.42182856666665,
    "sides": [
     {
      "name": "Charlotte Hornets",
      "fair": 0.340919704295842,
-     "ask": 0.34
+     "ask": 0.33
     },
     {
      "name": "Atlanta Hawks",
      "fair": 0.6590802957041579,
-     "ask": 0.67
+     "ask": 0.68
     }
    ],
    "pick": {
@@ -87,17 +70,17 @@
    "matchup": "Cincinnati Bengals @ Indianapolis Colts",
    "start": "2026-12-26T21:30:00+00:00",
    "books": 9,
-   "odds_age_min": 271.08062993333334,
+   "odds_age_min": 328.75827046666666,
    "sides": [
     {
      "name": "Indianapolis Colts",
      "fair": 0.2080133515279069,
-     "ask": 0.21
+     "ask": 0.2
     },
     {
      "name": "Cincinnati Bengals",
      "fair": 0.7919866484720931,
-     "ask": 0.8
+     "ask": 0.81
     }
    ],
    "pick": {
@@ -118,7 +101,7 @@
    "matchup": "Indiana Pacers @ Utah Jazz",
    "start": "2026-12-26T22:10:00+00:00",
    "books": 9,
-   "odds_age_min": 270.7454241166667,
+   "odds_age_min": 328.42182856666665,
    "sides": [
     {
      "name": "Utah Jazz",
@@ -128,7 +111,7 @@
     {
      "name": "Indiana Pacers",
      "fair": 0.5741968019371436,
-     "ask": 0.58
+     "ask": 0.57
     }
    ],
    "pick": {
@@ -149,7 +132,7 @@
    "matchup": "Marshall Thundering Herd @ Central Michigan Chippewas",
    "start": "2026-12-26T22:30:00+00:00",
    "books": 8,
-   "odds_age_min": 270.7361426,
+   "odds_age_min": 328.4145155166667,
    "sides": [
     {
      "name": "Marshall Thundering Herd",
@@ -180,7 +163,7 @@
    "matchup": "Tampa Bay Lightning @ Florida Panthers",
    "start": "2026-12-26T23:00:00+00:00",
    "books": 9,
-   "odds_age_min": 271.09828368333336,
+   "odds_age_min": 328.7760243833333,
    "sides": [
     {
      "name": "Tampa Bay Lightning",
@@ -204,7 +187,7 @@
    "matchup": "New Orleans Pelicans @ Brooklyn Nets",
    "start": "2026-12-26T23:10:00+00:00",
    "books": 9,
-   "odds_age_min": 270.7454241166667,
+   "odds_age_min": 328.42182856666665,
    "sides": [
     {
      "name": "New Orleans Pelicans",
@@ -214,14 +197,14 @@
     {
      "name": "Brooklyn Nets",
      "fair": 0.5525396806805741,
-     "ask": 0.56
+     "ask": 0.55
     }
    ],
    "pick": {
     "team": "Brooklyn Nets",
     "type": "favorite",
     "prob": 0.5525396806805741,
-    "price": 0.56,
+    "price": 0.55,
     "contracts": null,
     "status": "blocked"
    },
@@ -235,7 +218,7 @@
    "matchup": "Detroit Red Wings @ Nashville Predators",
    "start": "2026-12-27T00:00:00+00:00",
    "books": 9,
-   "odds_age_min": 271.09828368333336,
+   "odds_age_min": 328.7760243833333,
    "sides": [
     {
      "name": "Nashville Predators",
@@ -245,7 +228,7 @@
     {
      "name": "Detroit Red Wings",
      "fair": 0.4386793457824345,
-     "ask": 0.45
+     "ask": 0.46
     }
    ],
    "pick": {
@@ -266,7 +249,7 @@
    "matchup": "New York Islanders @ Boston Bruins",
    "start": "2026-12-27T00:00:00+00:00",
    "books": 9,
-   "odds_age_min": 271.09828368333336,
+   "odds_age_min": 328.7760243833333,
    "sides": [
     {
      "name": "New York Islanders",
@@ -290,7 +273,7 @@
    "matchup": "Winnipeg Jets @ Minnesota Wild",
    "start": "2026-12-27T00:00:00+00:00",
    "books": 9,
-   "odds_age_min": 271.09828368333336,
+   "odds_age_min": 328.7760243833333,
    "sides": [
     {
      "name": "Winnipeg Jets",
@@ -321,7 +304,7 @@
    "matchup": "Pittsburgh Penguins @ Carolina Hurricanes",
    "start": "2026-12-27T00:00:00+00:00",
    "books": 9,
-   "odds_age_min": 271.09828368333336,
+   "odds_age_min": 328.7760243833333,
    "sides": [
     {
      "name": "Pittsburgh Penguins",
@@ -331,7 +314,7 @@
     {
      "name": "Carolina Hurricanes",
      "fair": 0.7464907938879288,
-     "ask": 0.77
+     "ask": 0.78
     }
    ],
    "pick": {
@@ -352,7 +335,7 @@
    "matchup": "Toronto Maple Leafs @ Montr\u00e9al Canadiens",
    "start": "2026-12-27T00:00:00+00:00",
    "books": 9,
-   "odds_age_min": 271.09828368333336,
+   "odds_age_min": 328.7760243833333,
    "sides": [
     {
      "name": "Toronto Maple Leafs",
@@ -383,7 +366,7 @@
    "matchup": "New Jersey Devils @ Buffalo Sabres",
    "start": "2026-12-27T00:00:00+00:00",
    "books": 9,
-   "odds_age_min": 271.09828368333336,
+   "odds_age_min": 328.7760243833333,
    "sides": [
     {
      "name": "New Jersey Devils",
@@ -407,12 +390,12 @@
    "matchup": "Toronto Raptors @ Orlando Magic",
    "start": "2026-12-27T00:10:00+00:00",
    "books": 9,
-   "odds_age_min": 270.7454241166667,
+   "odds_age_min": 328.42182856666665,
    "sides": [
     {
      "name": "Toronto Raptors",
      "fair": 0.4002113766119463,
-     "ask": 0.4
+     "ask": 0.41
     },
     {
      "name": "Orlando Magic",
@@ -431,17 +414,17 @@
    "matchup": "Minnesota Golden Gophers @ UCF Knights",
    "start": "2026-12-27T00:30:00+00:00",
    "books": 8,
-   "odds_age_min": 270.7361426,
+   "odds_age_min": 328.4145155166667,
    "sides": [
     {
      "name": "UCF Knights",
      "fair": 0.620460363270112,
-     "ask": 0.63
+     "ask": 0.62
     },
     {
      "name": "Minnesota Golden Gophers",
      "fair": 0.37953963672988805,
-     "ask": 0.38
+     "ask": 0.39
     }
    ],
    "pick": {
@@ -462,7 +445,7 @@
    "matchup": "Washington Commanders @ Minnesota Vikings",
    "start": "2026-12-27T01:00:00+00:00",
    "books": 9,
-   "odds_age_min": 271.08062993333334,
+   "odds_age_min": 328.75827046666666,
    "sides": [
     {
      "name": "Washington Commanders",
@@ -486,17 +469,17 @@
    "matchup": "Columbus Blue Jackets @ Washington Capitals",
    "start": "2026-12-27T01:00:00+00:00",
    "books": 9,
-   "odds_age_min": 271.09828368333336,
+   "odds_age_min": 328.7760243833333,
    "sides": [
     {
      "name": "Washington Capitals",
      "fair": 0.637495960449235,
-     "ask": 0.65
+     "ask": 0.63
     },
     {
      "name": "Columbus Blue Jackets",
      "fair": 0.36250403955076504,
-     "ask": 0.36
+     "ask": 0.38
     }
    ],
    "pick": {
@@ -517,12 +500,12 @@
    "matchup": "Phoenix Suns @ Dallas Mavericks",
    "start": "2026-12-27T01:10:00+00:00",
    "books": 9,
-   "odds_age_min": 270.7454241166667,
+   "odds_age_min": 328.42182856666665,
    "sides": [
     {
      "name": "Phoenix Suns",
      "fair": 0.4201139837227086,
-     "ask": 0.44
+     "ask": 0.45
     },
     {
      "name": "Dallas Mavericks",
@@ -541,7 +524,7 @@
    "matchup": "Detroit Pistons @ Chicago Bulls",
    "start": "2026-12-27T01:10:00+00:00",
    "books": 9,
-   "odds_age_min": 270.7454241166667,
+   "odds_age_min": 328.42182856666665,
    "sides": [
     {
      "name": "Detroit Pistons",
@@ -572,7 +555,7 @@
    "matchup": "Utah Mammoth @ Los Angeles Kings",
    "start": "2026-12-27T03:00:00+00:00",
    "books": 9,
-   "odds_age_min": 271.09828368333336,
+   "odds_age_min": 328.7760243833333,
    "sides": [
     {
      "name": "Utah Mammoth",
@@ -596,7 +579,7 @@
    "matchup": "Vegas Golden Knights @ San Jose Sharks",
    "start": "2026-12-27T03:00:00+00:00",
    "books": 9,
-   "odds_age_min": 271.09828368333336,
+   "odds_age_min": 328.7760243833333,
    "sides": [
     {
      "name": "Vegas Golden Knights",
@@ -627,7 +610,7 @@
    "matchup": "Vancouver Canucks @ Calgary Flames",
    "start": "2026-12-27T03:00:00+00:00",
    "books": 9,
-   "odds_age_min": 271.09828368333336,
+   "odds_age_min": 328.7760243833333,
    "sides": [
     {
      "name": "Vancouver Canucks",
@@ -651,7 +634,7 @@
    "matchup": "Memphis Grizzlies @ Los Angeles Clippers",
    "start": "2026-12-27T03:40:00+00:00",
    "books": 9,
-   "odds_age_min": 270.7454241166667,
+   "odds_age_min": 328.42182856666665,
    "sides": [
     {
      "name": "Memphis Grizzlies",
@@ -682,7 +665,7 @@
    "matchup": "Chelsea @ Coventry City",
    "start": "2026-12-27T14:00:00+00:00",
    "books": 9,
-   "odds_age_min": 270.629681,
+   "odds_age_min": 328.3072258166667,
    "sides": [
     {
      "name": "Coventry City",
@@ -706,7 +689,7 @@
    "matchup": "Nottingham Forest @ Manchester United",
    "start": "2026-12-27T16:30:00+00:00",
    "books": 9,
-   "odds_age_min": 270.629681,
+   "odds_age_min": 328.3072258166667,
    "sides": [
     {
      "name": "Nottingham Forest",
@@ -730,7 +713,7 @@
    "matchup": "Carolina Panthers @ Pittsburgh Steelers",
    "start": "2026-12-27T18:00:00+00:00",
    "books": 9,
-   "odds_age_min": 271.08062993333334,
+   "odds_age_min": 328.75827046666666,
    "sides": [
     {
      "name": "Pittsburgh Steelers",
@@ -761,7 +744,7 @@
    "matchup": "Tampa Bay Buccaneers @ Atlanta Falcons",
    "start": "2026-12-27T18:00:00+00:00",
    "books": 9,
-   "odds_age_min": 271.08062993333334,
+   "odds_age_min": 328.75827046666666,
    "sides": [
     {
      "name": "Tampa Bay Buccaneers",
@@ -785,7 +768,7 @@
    "matchup": "New England Patriots @ New York Jets",
    "start": "2026-12-27T18:00:00+00:00",
    "books": 9,
-   "odds_age_min": 271.08062993333334,
+   "odds_age_min": 328.75827046666666,
    "sides": [
     {
      "name": "New York Jets",
@@ -816,7 +799,7 @@
    "matchup": "Los Angeles Chargers @ Miami Dolphins",
    "start": "2026-12-27T18:00:00+00:00",
    "books": 9,
-   "odds_age_min": 271.08062993333334,
+   "odds_age_min": 328.75827046666666,
    "sides": [
     {
      "name": "Miami Dolphins",
@@ -847,7 +830,7 @@
    "matchup": "Cleveland Browns @ Baltimore Ravens",
    "start": "2026-12-27T18:00:00+00:00",
    "books": 9,
-   "odds_age_min": 271.08062993333334,
+   "odds_age_min": 328.75827046666666,
    "sides": [
     {
      "name": "Cleveland Browns",
@@ -871,7 +854,7 @@
    "matchup": "Arizona Cardinals @ New Orleans Saints",
    "start": "2026-12-27T18:00:00+00:00",
    "books": 9,
-   "odds_age_min": 271.08062993333334,
+   "odds_age_min": 328.75827046666666,
    "sides": [
     {
      "name": "New Orleans Saints",
@@ -902,7 +885,7 @@
    "matchup": "Arsenal @ Crystal Palace",
    "start": "2026-12-27T19:00:00+00:00",
    "books": 9,
-   "odds_age_min": 270.629681,
+   "odds_age_min": 328.3072258166667,
    "sides": [
     {
      "name": "Crystal Palace",
@@ -937,20 +920,20 @@
    "sides": [
     {
      "name": "Philadelphia",
-     "fair": 0.5829145728643217,
-     "ask": 0.59
+     "fair": 0.5771144278606966,
+     "ask": 0.58
     },
     {
      "name": "Chicago",
-     "fair": 0.4170854271356784,
-     "ask": 0.42
+     "fair": 0.4228855721393035,
+     "ask": 0.43
     }
    ],
    "pick": {
     "team": "Philadelphia",
     "type": "favorite",
-    "prob": 0.5829145728643217,
-    "price": 0.59,
+    "prob": 0.5771144278606966,
+    "price": 0.58,
     "contracts": null,
     "status": "blocked"
    },
@@ -968,19 +951,19 @@
    "sides": [
     {
      "name": "Oklahoma City",
-     "fair": 0.29207920792079206,
-     "ask": 0.29
+     "fair": 0.2985074626865672,
+     "ask": 0.3
     },
     {
      "name": "Houston",
-     "fair": 0.7079207920792079,
+     "fair": 0.7014925373134329,
      "ask": 0.71
     }
    ],
    "pick": {
     "team": "Houston",
     "type": "favorite",
-    "prob": 0.7079207920792079,
+    "prob": 0.7014925373134329,
     "price": 0.71,
     "contracts": null,
     "status": "blocked"
@@ -995,7 +978,7 @@
    "matchup": "Tennessee Titans @ Las Vegas Raiders",
    "start": "2026-12-27T21:05:00+00:00",
    "books": 9,
-   "odds_age_min": 271.08062993333334,
+   "odds_age_min": 328.75827046666666,
    "sides": [
     {
      "name": "Tennessee Titans",
@@ -1026,7 +1009,7 @@
    "matchup": "San Francisco 49ers @ Kansas City Chiefs",
    "start": "2026-12-27T21:25:00+00:00",
    "books": 9,
-   "odds_age_min": 271.08062993333334,
+   "odds_age_min": 328.75827046666666,
    "sides": [
     {
      "name": "San Francisco 49ers",
@@ -1085,19 +1068,19 @@
    "sides": [
     {
      "name": "Miami",
-     "fair": 0.7562189054726369,
+     "fair": 0.755,
      "ask": 0.76
     },
     {
      "name": "Charlotte",
-     "fair": 0.2437810945273632,
+     "fair": 0.245,
      "ask": 0.25
     }
    ],
    "pick": {
     "team": "Miami",
     "type": "favorite",
-    "prob": 0.7562189054726369,
+    "prob": 0.755,
     "price": 0.76,
     "contracts": null,
     "status": "blocked"
@@ -1116,19 +1099,19 @@
    "sides": [
     {
      "name": "New York",
-     "fair": 0.7412935323383085,
+     "fair": 0.745,
      "ask": 0.75
     },
     {
      "name": "Brooklyn",
-     "fair": 0.2587064676616916,
+     "fair": 0.255,
      "ask": 0.26
     }
    ],
    "pick": {
     "team": "New York",
     "type": "favorite",
-    "prob": 0.7412935323383085,
+    "prob": 0.745,
     "price": 0.75,
     "contracts": null,
     "status": "blocked"
@@ -1271,12 +1254,12 @@
    "sides": [
     {
      "name": "Portland",
-     "fair": 0.4207920792079208,
+     "fair": 0.41791044776119407,
      "ask": 0.42
     },
     {
      "name": "Detroit",
-     "fair": 0.5792079207920792,
+     "fair": 0.582089552238806,
      "ask": 0.59
     }
    ],
@@ -1405,20 +1388,20 @@
    "sides": [
     {
      "name": "Indiana",
-     "fair": 0.28140703517587945,
-     "ask": 0.29
+     "fair": 0.2639593908629442,
+     "ask": 0.27
     },
     {
      "name": "Denver",
-     "fair": 0.7185929648241206,
-     "ask": 0.72
+     "fair": 0.7360406091370558,
+     "ask": 0.73
     }
    ],
    "pick": {
     "team": "Denver",
     "type": "favorite",
-    "prob": 0.7185929648241206,
-    "price": 0.72,
+    "prob": 0.7360406091370558,
+    "price": 0.73,
     "contracts": null,
     "status": "blocked"
    },
@@ -1463,7 +1446,7 @@
    "matchup": "Jacksonville Jaguars @ Dallas Cowboys",
    "start": "2026-12-28T01:20:00+00:00",
    "books": 9,
-   "odds_age_min": 271.08062993333334,
+   "odds_age_min": 328.75827046666666,
    "sides": [
     {
      "name": "Jacksonville Jaguars",
@@ -1498,12 +1481,12 @@
    "sides": [
     {
      "name": "Minnesota",
-     "fair": 0.5297029702970297,
-     "ask": 0.53
+     "fair": 0.535,
+     "ask": 0.54
     },
     {
      "name": "Golden State",
-     "fair": 0.47029702970297027,
+     "fair": 0.46499999999999997,
      "ask": 0.47
     }
    ],
@@ -1546,20 +1529,20 @@
    "sides": [
     {
      "name": "Memphis",
-     "fair": 0.3830845771144279,
+     "fair": 0.38,
      "ask": 0.39
     },
     {
      "name": "Los Angeles L",
-     "fair": 0.6169154228855722,
-     "ask": 0.62
+     "fair": 0.62,
+     "ask": 0.63
     }
    ],
    "pick": {
     "team": "Los Angeles L",
     "type": "favorite",
-    "prob": 0.6169154228855722,
-    "price": 0.62,
+    "prob": 0.62,
+    "price": 0.63,
     "contracts": null,
     "status": "blocked"
    },
