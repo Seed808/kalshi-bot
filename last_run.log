@@ -1,25 +1,16 @@
-Settled 7 paper trade(s); labeled 18 training snapshot(s).
-Scores: 7 of 7 found on ESPN
-RESULTS
-Won: Cleveland (Washington vs Cleveland) +$2.49
-Lost: Miami (Miami vs Charlotte) -$9.28
-Won: New York (New York vs Brooklyn) +$2.72
-Won: Orlando (Orlando vs Milwaukee) +$3.07
-Lost: New Jersey Devils (Boston Bruins @ New Jersey Devils) -$9.46
-Lost: Ottawa Senators (Ottawa Senators @ New York Islanders) -$9.99
-Won: Edmonton Oilers (Edmonton Oilers @ Columbus Blue Jackets) +$5.45
-https://seed808.github.io/kalshi-bot/
-Scan: 10000 open markets, 208 pass volume/time filters, 51 flagged
-  KXNBA3PT-26DEC27MINGSW-MINJKUMINGA0-2: spread 0.14 | vol24 22995
-  KXNBA3PT-26DEC27PHILAC-LACKSANDERS4-2: spread 0.47 | vol24 19223
-  KXNBAAST-26DEC27PHILAC-PHIJEMBIID21-4: spread 0.17 | vol24 9136
-  KXNBAPRA-26DEC27MINGSW-MINJKUMINGA0-25: spread 0.38 | vol24 7968
-  KXNCAAMBTOTAL-26DEC28MANVFDU-138: spread 0.11 | vol24 6352
-  KXNCAAMBSPREAD-26DEC28CAIRDREX-DREX41: spread 0.11 | vol24 6077
-  KXNCAAMBSPREAD-26DEC28CAIRDREX-DREX46: spread 0.11 | vol24 5475
-  KXNBAPTS-26DEC27MEMLAL-MEMISTEWART28-10: spread 0.21 | vol24 3508
-  KXNBAPTS-26DEC27PHILAC-LACKSANDERS4-10: spread 0.29 | vol24 3395
-  KXNCAAMBTOTAL-26DEC28CAIRDREX-150: spread 0.15 | vol24 2789
+Settled 0 paper trade(s); labeled 10 training snapshot(s).
+Trained on 6958 samples | model logloss 0.5447 vs consensus 0.5434 -> inactive (using consensus)
+Scan: 10000 open markets, 173 pass volume/time filters, 23 flagged
+  KXNBASTL-26DEC27MINGSW-MINJKUMINGA0-2: spread 0.21 | vol24 30342
+  KXNCAAMBSPREAD-26DEC28TRUENCCU-NCCU12: spread 0.16 | vol24 7290
+  KXNFLTDPROT-26DEC27JACDAL-DALTGOODSON32-1: spread 0.60 | vol24 2524
+  KXNBAPRAPROT-26DEC27MINGSW-MINJKUMINGA0-20: spread 0.69 | vol24 2154
+  KXNCAAMBTOTAL-26DEC28TRUENCCU-134: spread 0.11 | vol24 1817
+  KXNCAAMBSPREAD-26DEC28STUBFAU-FAU31: spread 0.12 | vol24 1522
+  KXNCAAMBTOTAL-26DEC28STUBFAU-142: spread 0.16 | vol24 1513
+  KXNCAAMBTOTAL-26DEC28STUBFAU-145: spread 0.17 | vol24 1496
+  KXNCAAMBSPREAD-26DEC28COBSGRAM-GRAM46: spread 0.21 | vol24 1450
+  KXNCAAMBTOTAL-26DEC28ULYNLONG-142: spread 0.17 | vol24 1174
 [KXCFLGAME] no open markets
 [KXWNBAGAME] no open markets
 [KXMLBGAME] no open markets
@@ -33,12 +24,12 @@ Scan: 10000 open markets, 208 pass volume/time filters, 51 flagged
 [KXATPMATCH] no open markets
 [KXWTAMATCH] no open markets
 [KXNCAAWVMATCH] no open markets
-[KXNBAGAME] 68 mkts | 5 odds events | matched 1 | kalshi-only 3 | unmatched 26 | ambiguous 0 | odds: fresh, 1 credit(s), 105 left
-[KXNHLGAME] 112 mkts | 9 odds events | matched 7 | kalshi-only 0 | unmatched 48 | ambiguous 0 | odds: fresh, 1 credit(s), 104 left
-[KXNFLGAME] 36 mkts | 16 odds events | matched 1 | kalshi-only 0 | unmatched 2 | ambiguous 0 | odds: fresh, 1 credit(s), 103 left
-[KXNCAAMBGAME] 360 mkts | 11 odds events | matched 6 | kalshi-only 3 | unmatched 168 | ambiguous 0 | odds: fresh, 1 credit(s), 102 left
+[KXNBAGAME] 70 mkts | 5 odds events | matched 1 | kalshi-only 3 | unmatched 27 | ambiguous 0 | odds: cached 21m
+[KXNHLGAME] 112 mkts | 9 odds events | matched 7 | kalshi-only 0 | unmatched 48 | ambiguous 0 | odds: cached 21m
+[KXNFLGAME] 36 mkts | 16 odds events | matched 1 | kalshi-only 0 | unmatched 2 | ambiguous 0 | odds: cached 21m
+[KXNCAAMBGAME] 360 mkts | 11 odds events | matched 6 | kalshi-only 3 | unmatched 168 | ambiguous 0 | odds: cached 21m
 [KXNCAAWBGAME] 334 mkts | 0 odds events | matched 0 | kalshi-only 10 | unmatched 157 | ambiguous 0 | odds: basketball_wncaab isn't in season at the sportsbooks
-[KXNCAAFGAME] 40 mkts | 27 odds events | matched 2 | kalshi-only 0 | unmatched 2 | ambiguous 0 | odds: fresh, 1 credit(s), 101 left
+[KXNCAAFGAME] 40 mkts | 27 odds events | matched 2 | kalshi-only 0 | unmatched 2 | ambiguous 0 | odds: cached 21m
 [KXEPLGAME] 90 mkts | 0 odds events | matched 0 | kalshi-only 0 | unmatched 30 | ambiguous 0 | odds: no games ending within 36h, no odds bought
 [KXNCAAHGAME] 10 mkts | 0 odds events | matched 0 | kalshi-only 0 | unmatched 5 | ambiguous 0 | odds: no sportsbook feed for this sport
 [KXSERIEAGAME] 90 mkts | 0 odds events | matched 0 | kalshi-only 0 | unmatched 30 | ambiguous 0 | odds: no games ending within 36h, no odds bought
@@ -51,42 +42,4 @@ Clock check: OK, within 1s of Kalshi's server clock
   not opened Edmonton Oilers @ Washington Capitals: open-pick limit (15) reached
   not opened Vegas Golden Knights @ Minnesota Wild: open-pick limit (15) reached
   not opened Detroit Red Wings @ Buffalo Sabres: open-pick limit (15) reached
-NEW PICKS (7)
-
-Mon 12/28 09:00 AM HST
-[NCAAFB] Army Black Knights to beat Virginia Tech Hokies
-Favorite. Sportsbooks give Army Black Knights 61%.
-Paper: buy NO on "Virginia Tech" (same as backing Army Black Knights) at 61¢, 15 contracts ($9.40). Pays $15.00 if Army Black Knights wins.
-
-Mon 12/28 12:00 PM HST
-[NCAAFB] Arizona Wildcats to beat Duke Blue Devils
-Favorite. Sportsbooks give Arizona Wildcats 75%.
-Paper: buy YES on "Arizona" at 76¢, 12 contracts ($9.27). Pays $12.00 if Arizona Wildcats wins.
-
-Mon 12/28 12:30 PM HST (estimated from Kalshi)
-[NCAA Women's Basketball] Vermont to beat Dartmouth
-Favorite. Kalshi prices give Vermont 70%.
-Paper: buy YES on "Vermont" at 71¢, 13 contracts ($9.42). Pays $13.00 if Vermont wins.
-
-Mon 12/28 02:10 PM HST
-[NHL] Carolina Hurricanes to beat Tampa Bay Lightning
-Favorite. Sportsbooks give Carolina Hurricanes 64%.
-Paper: buy YES on "Carolina" at 66¢, 14 contracts ($9.46). Pays $14.00 if Carolina Hurricanes wins.
-
-Mon 12/28 02:10 PM HST
-[NHL] Florida Panthers to beat Nashville Predators
-Favorite. Sportsbooks give Florida Panthers 61%.
-Paper: buy NO on "Nashville" (same as backing Florida Panthers) at 61¢, 15 contracts ($9.40). Pays $15.00 if Florida Panthers wins.
-
-Mon 12/28 02:40 PM HST
-[NBA] Toronto Raptors to beat New Orleans Pelicans
-Favorite. Sportsbooks give Toronto Raptors 67%.
-Paper: buy YES on "Toronto" at 67¢, 14 contracts ($9.60). Pays $14.00 if Toronto Raptors wins.
-
-Mon 12/28 04:40 PM HST
-[NHL] Los Angeles Kings to beat Vancouver Canucks
-Favorite. Sportsbooks give Los Angeles Kings 68%.
-Paper: buy YES on "Los Angeles" at 70¢, 13 contracts ($9.29). Pays $13.00 if Los Angeles Kings wins.
-
-https://seed808.github.io/kalshi-bot/
-Sun 12/27 04:58 PM HST | pick mode | 33 games matched, 7 new pick(s), 15 open, 29 skipped
+Sun 12/27 05:19 PM HST | pick mode | 33 games matched, 0 new pick(s), 15 open, 29 skipped
