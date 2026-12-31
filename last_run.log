@@ -1,15 +1,27 @@
-Settled 0 paper trade(s); labeled 2 training snapshot(s).
-Scan: 10000 open markets, 429 pass volume/time filters, 30 flagged
-  KXNHLPTS-26DEC30BUFFLA-FLANMIKKOLA77-1: spread 0.51 | vol24 5720
-  KXNHLPTS-26DEC30BUFFLA-FLABMARCHAND63-2: spread 0.35 | vol24 5651
-  KXNHLFIRSTGOAL-26DEC30BUFFLA-BUFTTHOMPSON72: spread 0.32 | vol24 5038
-  KXESOCCERGAME-26DEC301904KROCSKIL-KROC: spread 0.20 | vol24 3928
-  KXNHLFIRSTGOAL-26DEC30BUFFLA-FLAABARKOV16: spread 0.20 | vol24 3335
-  KXNHLPTS-26DEC30BUFFLA-FLABMARCHAND63-1: spread 0.45 | vol24 3223
-  KXNHLPTS-26DEC30BUFFLA-FLAGHATHAWAY21-1: spread 0.63 | vol24 2568
-  KXNHLAST-26DEC30BUFFLA-FLAABARKOV16-2: spread 0.66 | vol24 2451
-  KXNHLFIRSTGOAL-26DEC30BUFFLA-FLAUBALINSKIS26: spread 0.39 | vol24 2167
-  KXNHLAST-26DEC30BUFFLA-FLANMIKKOLA77-1: spread 0.65 | vol24 1943
+Settled 8 paper trade(s); labeled 14 training snapshot(s).
+Scores: 8 of 8 found on ESPN
+RESULTS
+Won: Oklahoma St. (Oklahoma St. vs Arizona) +$1.13
+Won: West Virginia (West Virginia vs Kansas) +$1.23
+Lost: USC Upstate (UNC Asheville vs USC Upstate) -$9.97
+Lost: Richmond (Richmond vs Duquesne) -$9.45
+Won: Dayton Flyers (La Salle Explorers @ Dayton Flyers) +$1.55
+Won: Wright St Raiders (Wright St Raiders @ Cleveland St Vikings) +$1.55
+Won: VCU (VCU vs St. Bonaventure) +$2.03
+Won: Tennessee Tech Golden Eagles (Tennessee Tech Golden Eagles @ Wofford Terriers) +$1.65
+https://seed808.github.io/kalshi-bot/
+Trained on 7198 samples | model logloss 0.5407 vs consensus 0.5404 -> inactive (using consensus)
+Scan: 10000 open markets, 207 pass volume/time filters, 21 flagged
+  KXNHLAST-26DEC30BUFFLA-BUFSCARRICK10-1: spread 0.22 | vol24 17963
+  KXNBABLK-26DEC30WASTOR-WASBCOULIBALY0-1: spread 0.12 | vol24 17094
+  KXNCAAMBSPREAD-26DEC31LPCSDSU-SDSU27: spread 0.13 | vol24 4153
+  KXNBAPRA-26DEC30HOUGSW-HOURSHEPPARD15-25: spread 0.19 | vol24 2205
+  KXNBAAST-26DEC30WASTOR-TORJSHEAD1-12: spread 0.10 | vol24 1715
+  KXNFLRECPROT-26DEC31BALCIN-CINSPERINE34-3: spread 0.12 | vol24 1187
+  KXNBAPTSPROT-26DEC30PHIPHX-PHIDBARLOW25-10: spread 0.42 | vol24 1154
+  KXNBAREBPROT-26DEC30BOSCHI-CHICWILSON8-4: spread 0.68 | vol24 1151
+  KXNBAREB-26DEC30NOPDET-NOPHJONES2-2: spread 0.64 | vol24 865
+  KXNBA3PTPROT-26DEC30BOSCHI-CHICWILSON8-4: spread 0.58 | vol24 828
 [KXCFLGAME] no open markets
 [KXWNBAGAME] no open markets
 [KXMLBGAME] no open markets
@@ -21,99 +33,127 @@ Scan: 10000 open markets, 429 pass volume/time filters, 30 flagged
 [KXUFCFIGHT] no open markets
 [KXBOXINGFIGHT] no open markets
 [KXNCAAWVMATCH] no open markets
-[KXNCAAMBGAME] 504 mkts | 63 odds events | matched 35 | kalshi-only 20 | unmatched 181 | ambiguous 0 | odds: cached 10m
-[KXNCAAWBGAME] 578 mkts | 10 odds events | matched 5 | kalshi-only 76 | unmatched 203 | ambiguous 0 | odds: cached 10m
-[KXNBAGAME] 76 mkts | 9 odds events | matched 8 | kalshi-only 6 | unmatched 23 | ambiguous 0 | odds: cached 10m
-[KXNHLGAME] 104 mkts | 12 odds events | matched 11 | kalshi-only 0 | unmatched 40 | ambiguous 0 | odds: cached 10m
-[KXNCAAFGAME] 26 mkts | 20 odds events | matched 4 | kalshi-only 1 | unmatched 1 | ambiguous 0 | odds: cached 10m
-[KXNCAAHGAME] 10 mkts | 0 odds events | matched 0 | kalshi-only 1 | unmatched 4 | ambiguous 0 | odds: no sportsbook feed for this sport
-[KXNFLGAME] 32 mkts | 16 odds events | matched 1 | kalshi-only 0 | unmatched 0 | ambiguous 0 | odds: cached 10m
+[KXNBAGAME] 80 mkts | 9 odds events | matched 4 | kalshi-only 6 | unmatched 25 | ambiguous 0 | odds: cached 151m
+[KXNHLGAME] 106 mkts | 12 odds events | matched 10 | kalshi-only 0 | unmatched 41 | ambiguous 0 | odds: cached 151m
+[KXNCAAFGAME] 26 mkts | 20 odds events | matched 4 | kalshi-only 0 | unmatched 2 | ambiguous 0 | odds: cached 151m
+[KXNCAAMBGAME] 466 mkts | 63 odds events | matched 25 | kalshi-only 18 | unmatched 181 | ambiguous 0 | odds: cached 151m
+[KXNCAAWBGAME] 532 mkts | 10 odds events | matched 0 | kalshi-only 69 | unmatched 192 | ambiguous 0 | odds: cached 151m
+[KXNCAAHGAME] 34 mkts | 0 odds events | matched 0 | kalshi-only 1 | unmatched 16 | ambiguous 0 | odds: no sportsbook feed for this sport
+[KXNFLGAME] 32 mkts | 16 odds events | matched 1 | kalshi-only 0 | unmatched 0 | ambiguous 0 | odds: cached 151m
 [KXWTAMATCH] 2 mkts | 0 odds events | matched 0 | kalshi-only 1 | unmatched 0 | ambiguous 0 | odds: tennis_wta_* isn't in season at the sportsbooks
-[KXATPMATCH] 2 mkts | 0 odds events | matched 0 | kalshi-only 1 | unmatched 0 | ambiguous 0 | odds: no games ending within 36h, no odds bought
+[KXATPMATCH] 2 mkts | 0 odds events | matched 0 | kalshi-only 1 | unmatched 0 | ambiguous 0 | odds: tennis_atp_* isn't in season at the sportsbooks
 [KXEPLGAME] 60 mkts | 0 odds events | matched 0 | kalshi-only 0 | unmatched 20 | ambiguous 0 | odds: no games ending within 36h, no odds bought
 [KXSERIEAGAME] 90 mkts | 0 odds events | matched 0 | kalshi-only 0 | unmatched 30 | ambiguous 0 | odds: no games ending within 36h, no odds bought
 [KXLALIGAGAME] 60 mkts | 0 odds events | matched 0 | kalshi-only 0 | unmatched 20 | ambiguous 0 | odds: no games ending within 36h, no odds bought
 [KXLIGUE1GAME] 27 mkts | 0 odds events | matched 0 | kalshi-only 0 | unmatched 9 | ambiguous 0 | odds: no games ending within 36h, no odds bought
-[KXBUNDESLIGAGAME] 51 mkts | 0 odds events | matched 0 | kalshi-only 0 | unmatched 17 | ambiguous 0 | odds: no games ending within 36h, no odds bought
+[KXBUNDESLIGAGAME] 54 mkts | 0 odds events | matched 0 | kalshi-only 0 | unmatched 18 | ambiguous 0 | odds: no games ending within 36h, no odds bought
 [KXLIGAMXGAME] 27 mkts | 0 odds events | matched 0 | kalshi-only 0 | unmatched 9 | ambiguous 0 | odds: no games ending within 36h, no odds bought
-Clock check: OK, within 0s of Kalshi's server clock
-  not opened San Diego vs Saint Mary's: open-pick limit (15) reached
-  not opened Stanford vs Clemson: open-pick limit (15) reached
-  not opened Virginia Tech vs Pittsburgh: open-pick limit (15) reached
-  not opened Baltimore Ravens @ Cincinnati Bengals: open-pick limit (15) reached
-  not opened New Orleans vs Los Angeles L: open-pick limit (15) reached
-  not opened Seattle vs Loyola Marymount: open-pick limit (15) reached
-  not opened Utah Valley vs Cal State Bakersfield: open-pick limit (15) reached
-  not opened TCU Horned Frogs @ Iowa State Cyclones: open-pick limit (15) reached
-  not opened Los Angeles Clippers @ Cleveland Cavaliers: open-pick limit (15) reached
+Clock check: OK, within 1s of Kalshi's server clock
   not opened North Texas Mean Green @ Wichita St Shockers: open-pick limit (15) reached
+  not opened Tarleton St. vs Jacksonville: open-pick limit (15) reached
   not opened Northern Colorado vs Montana: open-pick limit (15) reached
   not opened San Jose St. vs Grand Canyon: open-pick limit (15) reached
   not opened UC Irvine Anteaters @ Long Beach St 49ers: open-pick limit (15) reached
   not opened Troy Trojans @ Appalachian St Mountaineers: open-pick limit (15) reached
-  not opened Tarleton St. vs Jacksonville: open-pick limit (15) reached
   not opened Mississippi St. vs Missouri: open-pick limit (15) reached
   not opened UC Santa Barbara vs California Baptist: open-pick limit (15) reached
   not opened Drexel Dragons @ William & Mary Tribe: open-pick limit (15) reached
-  not opened Florida Gulf Coast vs Central Arkansas: open-pick limit (15) reached
   not opened Monmouth Hawks @ Stony Brook Seawolves: open-pick limit (15) reached
   not opened UConn Huskies @ Butler Bulldogs: open-pick limit (15) reached
   not opened San Antonio Spurs @ Charlotte Hornets: open-pick limit (15) reached
-  not opened Stetson Hatters @ Arkansas-Little Rock Trojans: open-pick limit (15) reached
-  not opened Tulsa vs Memphis: open-pick limit (15) reached
+  not opened Florida Gulf Coast vs Central Arkansas: open-pick limit (15) reached
   not opened Northeastern Huskies @ Charleston Cougars: open-pick limit (15) reached
   not opened Northwestern St. vs Nicholls St.: open-pick limit (15) reached
   not opened Tennessee St Tigers @ Southern Indiana Screaming Eagles: open-pick limit (15) reached
   not opened Southern Miss Golden Eagles @ Georgia St Panthers: open-pick limit (15) reached
-  not opened South Florida vs North Texas: open-pick limit (15) reached
   not opened West Georgia vs Lipscomb: open-pick limit (15) reached
-  not opened North Florida vs Abilene Christian: open-pick limit (15) reached
+  not opened Tulsa vs Memphis: open-pick limit (15) reached
   not opened UMass Lowell vs University at Albany: open-pick limit (15) reached
-  not opened Washington Wizards @ Toronto Raptors: open-pick limit (15) reached
-  not opened Vermont vs Maine: open-pick limit (15) reached
+  not opened North Florida vs Abilene Christian: open-pick limit (15) reached
   not opened North Carolina vs Syracuse: open-pick limit (15) reached
-  not opened Jerome Kym vs Hubert Hurkacz: open-pick limit (15) reached
-  not opened West Georgia vs Lipscomb: open-pick limit (15) reached
+  not opened Vermont vs Maine: open-pick limit (15) reached
   not opened Southern Utah Thunderbirds @ Eastern Washington Eagles: open-pick limit (15) reached
   not opened Carolina Hurricanes @ Detroit Red Wings: open-pick limit (15) reached
   not opened Portland St Vikings @ Montana St Bobcats: open-pick limit (15) reached
-  not opened North Alabama vs Bellarmine: open-pick limit (15) reached
-  not opened Kansas St Wildcats @ BYU Cougars: open-pick limit (15) reached
+  not opened Jerome Kym vs Hubert Hurkacz: open-pick limit (15) reached
+  not opened West Georgia vs Lipscomb: open-pick limit (15) reached
+  not opened Northern Iowa vs Indiana St.: open-pick limit (15) reached
   not opened Sacramento St. vs Cal State Northridge: open-pick limit (15) reached
   not opened Utah Tech Trailblazers @ Idaho Vandals: open-pick limit (15) reached
-  not opened Northern Iowa vs Indiana St.: open-pick limit (15) reached
   not opened Southern Miss vs Appalachian St.: open-pick limit (15) reached
-  not opened UT Rio Grande Valley vs Incarnate Word: open-pick limit (15) reached
+  not opened North Alabama vs Bellarmine: open-pick limit (15) reached
   not opened Oklahoma vs Ole Miss: open-pick limit (15) reached
-  not opened New York Knicks @ Utah Jazz: open-pick limit (15) reached
+  not opened UT Rio Grande Valley vs Incarnate Word: open-pick limit (15) reached
   not opened Northern Colorado vs Montana: open-pick limit (15) reached
   not opened Oakland vs Northern Kentucky: open-pick limit (15) reached
-  not opened Sacramento vs Brooklyn: open-pick limit (15) reached
-  not opened Florida Gulf Coast vs Central Arkansas: open-pick limit (15) reached
   not opened Southeast Missouri St. vs Eastern Illinois: open-pick limit (15) reached
   not opened UC Santa Barbara vs California Baptist: open-pick limit (15) reached
-  not opened Maja Chwalinska vs Belinda Bencic: open-pick limit (15) reached
-  not opened Loyola Chicago vs George Washington: open-pick limit (15) reached
-  not opened South Florida Bulls @ Tulsa Golden Hurricane: open-pick limit (15) reached
-  not opened Houston Rockets @ Golden State Warriors: open-pick limit (15) reached
-  not opened Wake Forest vs SMU: open-pick limit (15) reached
+  not opened Sacramento vs Brooklyn: open-pick limit (15) reached
   not opened UT Arlington vs Jacksonville: open-pick limit (15) reached
-  not opened UMBC vs Binghamton: open-pick limit (15) reached
-  not opened St Louis Blues @ Vegas Golden Knights: open-pick limit (15) reached
+  not opened Houston Rockets @ Golden State Warriors: open-pick limit (15) reached
+  not opened Maja Chwalinska vs Belinda Bencic: open-pick limit (15) reached
+  not opened Wake Forest vs SMU: open-pick limit (15) reached
   not opened North Carolina St. vs Miami (FL): open-pick limit (15) reached
+  not opened UMBC vs Binghamton: open-pick limit (15) reached
+  not opened Florida Gulf Coast vs Central Arkansas: open-pick limit (15) reached
+  not opened St Louis Blues @ Vegas Golden Knights: open-pick limit (15) reached
   not opened Arkansas St Red Wolves @ James Madison Dukes: open-pick limit (15) reached
   not opened New York Rangers @ Dallas Stars: open-pick limit (15) reached
   not opened Stephen F. Austin vs McNeese: open-pick limit (15) reached
+  not opened New Hampshire vs Bryant: open-pick limit (15) reached
   not opened Louisiana vs Georgia Southern: open-pick limit (15) reached
   not opened Northern Arizona Lumberjacks @ Weber State Wildcats: open-pick limit (15) reached
-  not opened New Hampshire vs Bryant: open-pick limit (15) reached
   not opened Baylor Bears @ Missouri Tigers: open-pick limit (15) reached
-  not opened Southern Utah vs Eastern Washington: open-pick limit (15) reached
   not opened Charlotte 49ers @ Florida Atlantic Owls: open-pick limit (15) reached
-  not opened Edmonton Oilers @ Boston Bruins: open-pick limit (15) reached
-  not opened Weber St. vs Northern Arizona: open-pick limit (15) reached
+  not opened Southern Utah vs Eastern Washington: open-pick limit (15) reached
   not opened Southeast Missouri St. vs Eastern Illinois: open-pick limit (15) reached
-  not opened Little Rock vs Stetson: open-pick limit (15) reached
-  not opened Winnipeg Jets @ Calgary Flames: open-pick limit (15) reached
+  not opened Oklahoma City vs Miami: open-pick limit (15) reached
+  not opened Weber St. vs Northern Arizona: open-pick limit (15) reached
+  not opened South Dakota vs Boise St.: open-pick limit (15) reached
   not opened South Alabama vs Georgia St.: open-pick limit (15) reached
-Wed 12/30 02:12 PM HST | pick mode | 170 games matched, 0 new pick(s), 15 open, 10 skipped
+  not opened Winnipeg Jets @ Calgary Flames: open-pick limit (15) reached
+  not opened Little Rock vs Stetson: open-pick limit (15) reached
+NEW PICKS (8)
+
+Thu 12/31 09:00 AM HST (estimated from Kalshi)
+[NCAA Women's Basketball] Virginia Tech to beat Pittsburgh
+Favorite. Kalshi prices give Virginia Tech 86%.
+Paper: buy YES on "Virginia Tech" at 86¢, 11 contracts ($9.55). Pays $11.00 if Virginia Tech wins.
+
+Thu 12/31 10:10 AM HST
+[NBA] Cleveland Cavaliers to beat Los Angeles Clippers
+Favorite. Sportsbooks give Cleveland Cavaliers 81%.
+Paper: buy YES on "Cleveland" at 82¢, 12 contracts ($9.96). Pays $12.00 if Cleveland Cavaliers wins.
+
+Thu 12/31 12:00 PM HST (estimated from Kalshi)
+[NCAA Women's Basketball] San Diego to beat Saint Mary's
+Favorite. Kalshi prices give San Diego 87%.
+Paper: buy YES on "San Diego" at 87¢, 11 contracts ($9.66). Pays $11.00 if San Diego wins.
+
+Thu 12/31 12:00 PM HST (estimated from Kalshi)
+[NCAA Women's Basketball] Loyola Marymount to beat Seattle
+Favorite. Kalshi prices give Loyola Marymount 82%.
+Paper: buy YES on "Loyola Marymount" at 83¢, 11 contracts ($9.24). Pays $11.00 if Loyola Marymount wins.
+
+Thu 12/31 01:00 PM HST (estimated from Kalshi)
+[NCAA Women's Basketball] Clemson to beat Stanford
+Favorite. Kalshi prices give Clemson 84%.
+Paper: buy YES on "Clemson" at 85¢, 11 contracts ($9.45). Pays $11.00 if Clemson wins.
+
+Thu 12/31 03:00 PM HST (estimated from Kalshi)
+[NBA] Los Angeles L to beat New Orleans
+Favorite. Kalshi prices give Los Angeles L 84%.
+Paper: buy YES on "Los Angeles L" at 84¢, 11 contracts ($9.34). Pays $11.00 if Los Angeles L wins.
+
+Thu 12/31 03:00 PM HST (estimated from Kalshi)
+[NCAA Women's Basketball] Utah Valley to beat Cal State Bakersfield
+Favorite. Kalshi prices give Utah Valley 83%.
+Paper: buy YES on "Utah Valley" at 84¢, 11 contracts ($9.34). Pays $11.00 if Utah Valley wins.
+
+Thu 12/31 03:16 PM HST
+[NFL] Cincinnati Bengals to beat Baltimore Ravens
+Favorite. Sportsbooks give Cincinnati Bengals 83%.
+Paper: buy YES on "Cincinnati" at 84¢, 11 contracts ($9.34). Pays $11.00 if Cincinnati Bengals wins.
+
+https://seed808.github.io/kalshi-bot/
+Wed 12/30 04:33 PM HST | pick mode | 140 games matched, 8 new pick(s), 15 open, 9 skipped
