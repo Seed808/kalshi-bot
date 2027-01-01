@@ -1,15 +1,26 @@
-Settled 0 paper trade(s); labeled 22 training snapshot(s).
-Scan: 10000 open markets, 127 pass volume/time filters, 10 flagged
-  KXNCAAWBTOTAL-26DEC31TENNTXAM-173: spread 0.16 | vol24 3739
-  KXNCAAWBTOTAL-26DEC31TENNTXAM-177: spread 0.14 | vol24 3632
-  KXNCAAWBTOTAL-26DEC31GASOULL-160: spread 0.16 | vol24 2699
-  KXNCAAWBTOTAL-26DEC31GASOULL-165: spread 0.10 | vol24 2303
-  KXTRUMPAPPROVE-27JAN01-E37.9: spread 0.19 | vol24 2113
-  KXNBAPTS-26DEC31ORLIND-INDOTOPPIN1-5: spread 0.27 | vol24 1560
-  KXNCAAFTEAMRSHYDS-26DEC31USCMISS-USC125: spread 0.38 | vol24 1153
-  KXNCAAFTEAMRSHYDS-27JAN02OKLAWIS-OKLA125: spread 0.14 | vol24 887
-  KXNHL3PTOTAL-26DEC31STLVGK-4: spread 0.17 | vol24 612
-  KXNBAPTSPROT-26DEC31NYKPHX-NYKJALVARADO5-5: spread 0.11 | vol24 528
+Settled 6 paper trade(s); labeled 32 training snapshot(s).
+  no ESPN score yet: Southeastern Louisiana vs Lamar (KXNCAAWBGAME, 2026-12-31T21:00:00+00:00)
+Scores: 5 of 6 found on ESPN
+RESULTS
+Won: Lamar (Southeastern Louisiana vs Lamar) +$1.03
+Won: Portland (Portland vs Pacific) +$1.23
+Won: UC San Diego (UC San Diego vs Cal State Fullerton) +$1.34
+Won: San Diego (San Diego vs Saint Mary's) +$1.34
+Won: Cleveland Cavaliers (Los Angeles Clippers @ Cleveland Cavaliers) +$2.03
+Lost: Santa Clara (Santa Clara vs Denver) -$9.97
+https://seed808.github.io/kalshi-bot/
+Trained on 7334 samples | model logloss 0.5419 vs consensus 0.5415 -> inactive (using consensus)
+Scan: 10000 open markets, 160 pass volume/time filters, 17 flagged
+  KXNBAPTS-26DEC31BKNSAC-SACKMURRAY13-10: spread 0.23 | vol24 11803
+  KXNBAPTS-26DEC31BKNSAC-SACKMURRAY13-15: spread 0.22 | vol24 6419
+  KXNBAREB-26DEC31BKNSAC-SACKMURRAY13-4: spread 0.19 | vol24 4560
+  KXNBAREB-26DEC31BKNSAC-SACKMURRAY13-6: spread 0.23 | vol24 2784
+  KXNBAPRA-26DEC31BKNSAC-SACKMURRAY13-15: spread 0.19 | vol24 1747
+  KXNBAPTSPROT-26DEC31BKNSAC-SACKMURRAY13-10: spread 0.34 | vol24 1456
+  KXNBA3PT-26DEC31BKNSAC-SACPACHIUWA9-1: spread 0.75 | vol24 1148
+  KXNBA3PT-26DEC31BKNSAC-SACKMURRAY13-1: spread 0.50 | vol24 1142
+  KXNBA3PT-26DEC31BKNSAC-SACKMURRAY13-2: spread 0.33 | vol24 1020
+  KXNHLPTS-26DEC31COLUTA-UTAJMARINO6-1: spread 0.11 | vol24 828
 [KXCFLGAME] no open markets
 [KXWNBAGAME] no open markets
 [KXMLBGAME] no open markets
@@ -21,73 +32,94 @@ Scan: 10000 open markets, 127 pass volume/time filters, 10 flagged
 [KXUFCFIGHT] no open markets
 [KXBOXINGFIGHT] no open markets
 [KXNCAAWVMATCH] no open markets
-[KXNBAGAME] 68 mkts | 9 odds events | matched 4 | kalshi-only 6 | unmatched 20 | ambiguous 0 | odds: monthly free odds credits used up — waiting for reset
-[KXNCAAMBGAME] 408 mkts | 40 odds events | matched 7 | kalshi-only 14 | unmatched 170 | ambiguous 0 | odds: monthly free odds credits used up — waiting for reset
-[KXNCAAWBGAME] 438 mkts | 10 odds events | matched 0 | kalshi-only 30 | unmatched 189 | ambiguous 0 | odds: monthly free odds credits used up — waiting for reset
-[KXNHLGAME] 96 mkts | 8 odds events | matched 3 | kalshi-only 5 | unmatched 39 | ambiguous 0 | odds: monthly free odds credits used up — waiting for reset
-[KXNCAAFGAME] 22 mkts | 17 odds events | matched 4 | kalshi-only 0 | unmatched 1 | ambiguous 0 | odds: monthly free odds credits used up — waiting for reset
-[KXNCAAHGAME] 34 mkts | 0 odds events | matched 0 | kalshi-only 3 | unmatched 14 | ambiguous 0 | odds: no sportsbook feed for this sport
-[KXWTAMATCH] 34 mkts | 0 odds events | matched 0 | kalshi-only 16 | unmatched 1 | ambiguous 0 | odds: tennis_wta_* isn't in season at the sportsbooks
-[KXNFLGAME] 32 mkts | 16 odds events | matched 1 | kalshi-only 0 | unmatched 0 | ambiguous 0 | odds: monthly free odds credits used up — waiting for reset
-[KXATPMATCH] 8 mkts | 0 odds events | matched 0 | kalshi-only 4 | unmatched 0 | ambiguous 0 | odds: tennis_atp_* isn't in season at the sportsbooks
-[KXEPLGAME] 60 mkts | 17 odds events | matched 1 | kalshi-only 0 | unmatched 10 | ambiguous 0 | odds: monthly free odds credits used up — waiting for reset
+[KXNCAAMBGAME] 394 mkts | 21 odds events | matched 11 | kalshi-only 5 | unmatched 175 | ambiguous 0 | odds: fresh, 1 credit(s), 499 left
+[KXNCAAWBGAME] 406 mkts | 3 odds events | matched 2 | kalshi-only 22 | unmatched 178 | ambiguous 0 | odds: fresh, 1 credit(s), 498 left
+[KXNBAGAME] 66 mkts | 5 odds events | matched 4 | kalshi-only 5 | unmatched 23 | ambiguous 0 | odds: fresh, 1 credit(s), 497 left
+[KXNHLGAME] 94 mkts | 8 odds events | matched 7 | kalshi-only 0 | unmatched 39 | ambiguous 0 | odds: fresh, 1 credit(s), 496 left
+[KXNCAAHGAME] 44 mkts | 0 odds events | matched 0 | kalshi-only 5 | unmatched 17 | ambiguous 0 | odds: no sportsbook feed for this sport
+[KXWTAMATCH] 34 mkts | 0 odds events | matched 0 | kalshi-only 13 | unmatched 4 | ambiguous 0 | odds: tennis_wta_* isn't in season at the sportsbooks
+[KXNCAAFGAME] 20 mkts | 14 odds events | matched 4 | kalshi-only 0 | unmatched 2 | ambiguous 0 | odds: fresh, 1 credit(s), 495 left
+[KXNFLGAME] 32 mkts | 16 odds events | matched 1 | kalshi-only 0 | unmatched 0 | ambiguous 0 | odds: fresh, 1 credit(s), 494 left
+[KXATPMATCH] 10 mkts | 0 odds events | matched 0 | kalshi-only 5 | unmatched 0 | ambiguous 0 | odds: tennis_atp_* isn't in season at the sportsbooks
+[KXEPLGAME] 60 mkts | 20 odds events | matched 1 | kalshi-only 0 | unmatched 0 | ambiguous 0 | odds: fresh, 1 credit(s), 493 left
 [KXSERIEAGAME] 90 mkts | 0 odds events | matched 0 | kalshi-only 0 | unmatched 30 | ambiguous 0 | odds: no games ending within 36h, no odds bought
 [KXLALIGAGAME] 60 mkts | 0 odds events | matched 0 | kalshi-only 0 | unmatched 20 | ambiguous 0 | odds: no games ending within 36h, no odds bought
 [KXLIGUE1GAME] 27 mkts | 0 odds events | matched 0 | kalshi-only 0 | unmatched 9 | ambiguous 0 | odds: no games ending within 36h, no odds bought
 [KXBUNDESLIGAGAME] 54 mkts | 0 odds events | matched 0 | kalshi-only 0 | unmatched 18 | ambiguous 0 | odds: no games ending within 36h, no odds bought
 [KXLIGAMXGAME] 27 mkts | 0 odds events | matched 0 | kalshi-only 0 | unmatched 9 | ambiguous 0 | odds: no games ending within 36h, no odds bought
-Clock check: OK, within 0s of Kalshi's server clock
-  not opened Washington vs San Antonio: open-pick limit (15) reached
-  not opened Arthur Fils vs Arthur Fery: open-pick limit (15) reached
-  not opened UC Irvine Anteaters @ Long Beach St 49ers: open-pick limit (15) reached
+Clock check: OK, within 1s of Kalshi's server clock
   not opened North Texas Mean Green @ Wichita St Shockers: open-pick limit (15) reached
-  not opened Utah vs Boston: open-pick limit (15) reached
   not opened Siena vs Iona: open-pick limit (15) reached
-  not opened Houston vs Dallas: open-pick limit (15) reached
-  not opened UC Santa Barbara vs California Baptist: open-pick limit (15) reached
-  not opened Aliaksandra Sasnovich vs Maddison Inglis: open-pick limit (15) reached
+  not opened Utah vs Boston: open-pick limit (15) reached
+  not opened Tennessee St Tigers @ Southern Indiana Screaming Eagles: open-pick limit (15) reached
   not opened Valparaiso vs Bradley: open-pick limit (15) reached
   not opened Elizara Yaneva vs Mia Wan: open-pick limit (15) reached
   not opened North Carolina A&T vs Hampton: open-pick limit (15) reached
-  not opened Siena vs Iona: open-pick limit (15) reached
-  not opened Iowa Hawkeyes @ Notre Dame Fighting Irish: open-pick limit (15) reached
   not opened Toronto vs Los Angeles C: open-pick limit (15) reached
-  not opened UConn Huskies @ Butler Bulldogs: open-pick limit (15) reached
-  not opened Tennessee St Tigers @ Southern Indiana Screaming Eagles: open-pick limit (15) reached
+  not opened Iowa Hawkeyes @ Notre Dame Fighting Irish: open-pick limit (15) reached
   not opened UNC Wilmington vs Monmouth: open-pick limit (15) reached
+  not opened Iona Gaels @ Siena Saints: open-pick limit (15) reached
   not opened Princeton vs Oregon St.: open-pick limit (15) reached
-  not opened Anastasia Zakharova vs Irina-Camelia Begu: open-pick limit (15) reached
-  not opened North Carolina vs Syracuse: open-pick limit (15) reached
   not opened Tahlia Kokkinis vs Lucia Bronzetti: open-pick limit (15) reached
+  not opened Denver vs Bowling Green: open-pick limit (15) reached
   not opened Jerome Kym vs Hubert Hurkacz: open-pick limit (15) reached
-  not opened Utah Tech Trailblazers @ Idaho Vandals: open-pick limit (15) reached
   not opened Maria Timofeeva vs Teodora Kostovic: open-pick limit (15) reached
+  not opened Utah Tech Trailblazers @ Idaho Vandals: open-pick limit (15) reached
   not opened Oleksandra Oliynykova vs Olivia Gadecki: open-pick limit (15) reached
-  not opened Southern Miss vs Appalachian St.: open-pick limit (15) reached
-  not opened Oklahoma vs Ole Miss: open-pick limit (15) reached
   not opened Longwood vs Charleston Southern: open-pick limit (15) reached
-  not opened Maria Sakkari vs Linda Noskova: open-pick limit (15) reached
-  not opened Northern Colorado vs Montana: open-pick limit (15) reached
-  not opened Emma Raducanu vs Diane Parry: open-pick limit (15) reached
-  not opened Towson vs Stony Brook: open-pick limit (15) reached
+  not opened Oklahoma Sooners @ Ole Miss Rebels: open-pick limit (15) reached
   not opened Orlando vs Detroit: open-pick limit (15) reached
+  not opened Maria Sakkari vs Linda Noskova: open-pick limit (15) reached
+  not opened Emma Raducanu vs Diane Parry: open-pick limit (15) reached
   not opened Michigan St. vs Iowa: open-pick limit (15) reached
-  not opened Brooklyn Nets @ Sacramento Kings: open-pick limit (15) reached
-  not opened Sacred Heart vs Niagara: open-pick limit (15) reached
+  not opened Towson vs Stony Brook: open-pick limit (15) reached
+  not opened Niagara Purple Eagles @ Sacred Heart Pioneers: open-pick limit (15) reached
+  not opened Maja Chwalinska vs Belinda Bencic: open-pick limit (15) reached
   not opened Elon vs Drexel: open-pick limit (15) reached
   not opened Jil Teichmann vs Katarzyna Kawa: open-pick limit (15) reached
-  not opened Maja Chwalinska vs Belinda Bencic: open-pick limit (15) reached
-  not opened Merrimack vs Manhattan: open-pick limit (15) reached
   not opened Texas Longhorns @ Wake Forest Demon Deacons: open-pick limit (15) reached
   not opened Clara Tauson vs Elisabetta Cocciaretto: open-pick limit (15) reached
-  not opened New York Rangers @ Dallas Stars: open-pick limit (15) reached
+  not opened Baylor Bears @ Missouri Tigers: open-pick limit (15) reached
+  not opened Merrimack Warriors @ Manhattan Jaspers: open-pick limit (15) reached
+  not opened Southern Utah vs Eastern Washington: open-pick limit (15) reached
   not opened Merrimack vs Manhattan: open-pick limit (15) reached
   not opened Northeastern vs Hofstra: open-pick limit (15) reached
-  not opened Southern Utah vs Eastern Washington: open-pick limit (15) reached
-  not opened Chicago vs Boston: open-pick limit (15) reached
-  not opened Baylor Bears @ Missouri Tigers: open-pick limit (15) reached
+  not opened Boston Bruins @ Chicago Blackhawks: open-pick limit (15) reached
   not opened South Alabama vs Georgia St.: open-pick limit (15) reached
   not opened Yale vs Harvard: open-pick limit (15) reached
   not opened Winnipeg Jets @ Calgary Flames: open-pick limit (15) reached
-  not opened Charlotte 49ers @ Florida Atlantic Owls: open-pick limit (15) reached
-Thu 12/31 12:14 PM HST | pick mode | 98 games matched, 0 new pick(s), 15 open, 16 skipped
+  not opened New York Rangers @ Dallas Stars: open-pick limit (15) reached
+NEW PICKS (6)
+
+Thu 12/31 04:00 PM HST (estimated from Kalshi)
+[NCAA Men's Basketball] UC Santa Barbara to beat California Baptist
+Favorite. Kalshi prices give UC Santa Barbara 81%.
+Paper: buy NO on "California Baptist" (same as backing UC Santa Barbara) at 81¢, 12 contracts ($9.85). Pays $12.00 if UC Santa Barbara wins.
+
+Fri 01/01 12:00 PM HST (estimated from Kalshi)
+[NBA] San Antonio to beat Washington
+Favorite. Kalshi prices give San Antonio 87%.
+Paper: buy YES on "San Antonio" at 88¢, 11 contracts ($9.76). Pays $11.00 if San Antonio wins.
+
+Fri 01/01 02:40 PM HST (scheduled; tennis order of play can slip)
+[Tennis (ATP)] Arthur Fils to beat Arthur Fery
+Favorite. Kalshi prices give Arthur Fils 81%.
+Paper: buy YES on "Arthur Fils" at 81¢, 12 contracts ($9.85). Pays $12.00 if Arthur Fils wins.
+
+Fri 01/01 03:40 PM HST
+[NBA] Houston Rockets to beat Dallas Mavericks
+Favorite. Sportsbooks give Houston Rockets 88%.
+Paper: buy YES on "Houston" at 88¢, 11 contracts ($9.76). Pays $11.00 if Houston Rockets wins.
+
+Fri 01/01 11:00 PM HST (scheduled; tennis order of play can slip)
+[Tennis (WTA)] Coco Gauff to beat Yulia Putintseva
+Favorite. Kalshi prices give Coco Gauff 82%.
+Paper: buy YES on "Coco Gauff" at 83¢, 11 contracts ($9.24). Pays $11.00 if Coco Gauff wins.
+
+Sat 01/02 12:10 AM HST (scheduled; tennis order of play can slip)
+[Tennis (ATP)] Ben Shelton to beat Aleksandr Shevchenko
+Favorite. Kalshi prices give Ben Shelton 82%.
+Paper: buy YES on "Ben Shelton" at 85¢, 11 contracts ($9.45). Pays $11.00 if Ben Shelton wins.
+
+https://seed808.github.io/kalshi-bot/
+Thu 12/31 02:22 PM HST | pick mode | 85 games matched, 6 new pick(s), 15 open, 10 skipped
